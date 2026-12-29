@@ -1,7 +1,7 @@
 {
-  "$schema": "node_modules/wrangler/config-schema.json",
+  "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "the-1147",
-  "compatibility_date": "2026-12-08",
+  "compatibility_date": "2026-12-29",
   "observability": {
     "enabled": true
   },
