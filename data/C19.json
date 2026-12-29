@@ -1,0 +1,304 @@
+{
+  "id": "C19",
+  "protagonist": "C",
+  "hour": 19,
+  "title": {
+    "en": "A line that clicks",
+    "ja": "雑音の入る回線"
+  },
+  "summary": {
+    "en": "Mara is asked to hear a horn. She decides whether Nell hears the minute first.",
+    "ja": "マラは汽笛を聞くよう求められる。ネルが先にその時刻を聞くかを決める。"
+  },
+  "start": "C19_01",
+  "nodes": {
+    "C19_01": {
+      "bg": "dispatch",
+      "bgm": "sad",
+      "cast": [
+        "mara"
+      ],
+      "place": {
+        "en": "Dispatch room",
+        "ja": "通信室"
+      },
+      "text": {
+        "en": [
+          "The public log is open to the memorial page. Mara has copied the clean line twice.",
+          "The first card was too neat. The second is neat enough. Neatness is what a crowd mistakes for care.",
+          "The drawer stays shut unless she decides otherwise.",
+          "The second card sits on the blotter. Mara reads it without moving her lips. A practiced minute can be said silently and still do harm.",
+          "Below, someone laughs at a knot in the rope. Laughter on a memorial pier is not cruel. It is only early.",
+          "Below the window, the pier is practicing for a bell. Mara hears rope, not the old horn."
+        ],
+        "ja": [
+          "公表の帳簿は慰霊の頁で開いている。マラはきれいな行を二度写した。",
+          "一枚目は整いすぎた。二枚目は、十分に整っている。整いは、人混みが配慮と取り違えるものだ。",
+          "彼女が別の決定をしない限り、引き出しは閉じたまま。",
+          "二枚目のカードが吸い取り紙の上にある。マラは唇を動かさずに読む。練習した一分は、黙って言っても害をなせる。",
+          "下で、誰かが綱の結び目を笑っている。慰霊の桟橋の笑いは残酷ではない。早いだけだ。",
+          "窓の下で、桟橋が鐘の練習をしている。マラが聞くのは綱で、古い汽笛ではない。"
+        ]
+      },
+      "next": "C19_02"
+    },
+    "C19_02": {
+      "if": "D18.calledMara",
+      "then": "C19_03",
+      "else": "C19_06"
+    },
+    "C19_03": {
+      "cast": [
+        "mara",
+        "cass"
+      ],
+      "text": {
+        "en": [
+          "Cass comes up the stairs without a microphone. That is the first decent thing anyone from the station has done in six years.",
+          "She stops at the door until Mara nods. Radio people usually enter on their own schedule.",
+          "Cass's coat is beaded with pier damp. She has come from the water, not from a studio. Mara lets that count.",
+          "No microphone means the visit can still be a conversation. Mara has had enough of visits that were already broadcasts.",
+          "\"I will not play it on a line that clicks,\" Cass says. \"I brought the file.\""
+        ],
+        "ja": [
+          "キャスはマイクを持たずに階段を上がる。六年、局の人間がした最初のまともなことだ。",
+          "マラが頷くまで、扉で止まる。ラジオの人間はたいてい、自分の予定で入ってくる。",
+          "キャスのコートに桟橋の湿りが玉になっている。スタジオからではなく、水のほうから来た。マラはそれを数に入れる。",
+          "マイクがないということは、訪問はまだ会話でいられるということだ。マラは、すでに放送だった訪問を十分に受けてきた。",
+          "「雑音の入る回線では流さない」とキャスは言う。「ファイルを持ってきた」"
+        ]
+      },
+      "next": "C19_04"
+    },
+    "C19_04": {
+      "if": "D18.keptClip",
+      "then": "C19_05",
+      "else": "C19_06"
+    },
+    "C19_05": {
+      "sfx": "horn",
+      "set": {
+        "C19.heardClip": true
+      },
+      "text": {
+        "en": [
+          "The horn in the recording is the old point horn. Mara knows its cough.",
+          "She counts the fog bell that follows on the tape. The interval is the 23:41 interval. She does not say the number aloud.",
+          "The splash comes later. Mara does not name it. A name would be a finding, and she is not ready to sign another finding.",
+          "The booth machine is not here. Cass has brought a small player and a respect for the clicking line. Mara listens with her eyes on the tide clock.",
+          "She does not confirm the minute aloud. Confirmation would make her a witness on a recording she has not agreed to. Hearing is enough for this hour.",
+          "Cass watches her face and writes HEARD IT. Nothing more."
+        ],
+        "ja": [
+          "録音の汽笛は、古い岬の汽笛だ。マラはその咳を知っている。",
+          "テープで続く霧鐘を数える。間隔は、二十三時四十一分の間隔だ。数字は声に出さない。",
+          "水音はそのあと来る。マラは名を付けない。名を付ければ所見になる。彼女は、もう一つの所見に署名する用意がない。",
+          "ブースの機械はここにはない。キャスは小さな再生機と、雑音の入る回線への敬意を持ってきた。マラは潮時計に目を置いたまま聞く。",
+          "一分を声に出して認めはしない。認めれば、同意していない録音の証人になる。この時間は、聞くだけで足りる。",
+          "キャスは彼女の顔を見て、聞いた、と書く。それ以上は書かない。"
+        ]
+      },
+      "next": "C19_07"
+    },
+    "C19_06": {
+      "set": {
+        "C19.heardClip": false
+      },
+      "text": {
+        "en": [
+          "No one brings her a recording. The room keeps its own quiet.",
+          "The stair stays empty. Mara checks it once, then stops checking. Waiting for a sound is not the same as hearing one.",
+          "Memory plays the horn without a player. Mara distrusts the ease of it. Ease is how a private sound becomes a story she tells herself instead of a fact she can show.",
+          "Mara can still remember the horn. Memory is not a file. She treats it carefully."
+        ],
+        "ja": [
+          "誰も録音を持ってこない。部屋は自分の静けさを保つ。",
+          "階段は空いたまま。マラは一度確かめ、それから確かめるのをやめる。音を待つことと、聞くことは同じではない。",
+          "記憶は、再生機なしで汽笛を鳴らす。マラはその容易さを疑う。容易さは、私的な音を、見せられる事実ではなく、自分に語る話に変える。",
+          "マラはまだ汽笛を覚えている。記憶はファイルではない。丁寧に扱う。"
+        ]
+      },
+      "next": "C19_07"
+    },
+    "C19_07": {
+      "cast": [
+        "mara"
+      ],
+      "text": {
+        "en": [
+          "Nell may come, or she may not. The bakery is close enough that a sister can arrive without being summoned.",
+          "Mara can go down to the bakery and say the boat left early.",
+          "The bakery is close enough that delay is a choice, not a distance.",
+          "Mara can say early without showing the pencil. Early is smaller than the page, and smaller truths can still change a sister's hour.",
+          "Or she can wait until she is willing to show the pencil."
+        ],
+        "ja": [
+          "ネルは来るかもしれないし、来ないかもしれない。パン屋は近く、妹は呼ばれなくても来られる。",
+          "マラはパン屋へ降りて、船が早く出たと言える。",
+          "パン屋は近く、遅れは距離ではなく選択だ。",
+          "マラは鉛筆を見せずに、早いと言える。早いは頁より小さい。小さい真実も、妹の時間は変えられる。",
+          "鉛筆を見せる気になるまで、待つこともできる。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Tell Nell the boat left early",
+            "ja": "船が早く出たとネルに言う"
+          },
+          "next": "C19_08",
+          "set": {
+            "C19.toldNellEarly": true
+          }
+        },
+        {
+          "text": {
+            "en": "Wait until the page can speak",
+            "ja": "頁が話せるまで待つ"
+          },
+          "next": "C19_09",
+          "set": {
+            "C19.toldNellEarly": false
+          }
+        }
+      ]
+    },
+    "C19_08": {
+      "bg": "bakery",
+      "cast": [
+        "mara",
+        "nell"
+      ],
+      "text": {
+        "en": [
+          "Nell listens with flour on her wrist.",
+          "The shop is between customers. Ivy stays at the oven and pretends not to hear, which is a kind of door.",
+          "\"Early,\" she repeats. \"Then he was not late for a boat that had gone.\"",
+          "Nell repeats early as if testing whether the word can stand on a bakery floor.",
+          "Mara leaves before the next customer. A dispatcher who stays too long becomes part of the shop's gossip, and gossip is a kind of ink.",
+          "Mara does not say where he was. Not yet. She says, \"Come back when I can show you a page.\""
+        ],
+        "ja": [
+          "ネルは手首に粉をつけたまま聞く。",
+          "店は客の合間だ。アイビーは窯の前に残り、聞こえないふりをする。それも扉の一種だ。",
+          "「早く」と繰り返す。「なら、彼は出た船に遅れたんじゃない」",
+          "ネルは、早い、を繰り返す。その語がパン屋の床に立てるかを試すみたいに。",
+          "マラは次の客の前に出る。長く残る通信士は、店の噂の一部になる。噂はインクの一種だ。",
+          "マラは彼がどこにいたかを言わない。まだだ。「頁を見せられるようになったら、また来て」と言う。"
+        ]
+      },
+      "next": "C19_10"
+    },
+    "C19_09": {
+      "text": {
+        "en": [
+          "Mara stays at the desk. Waiting is a discipline. It is also how six years happened.",
+          "She writes the public line a third time. The third card is not better. It is only later.",
+          "The third card is identical to the second. Mara stacks them. A stack of identical clean minutes is still one minute."
+        ],
+        "ja": [
+          "マラは机に残る。待つことは規律だ。六年が起きたやり方でもある。",
+          "公表の行を三度目に書く。三枚目は、より良くはない。ただ、より遅い。",
+          "三枚目のカードは二枚目と同じだ。マラは重ねる。同じきれいな一分の束も、一分でしかない。"
+        ]
+      },
+      "next": "C19_10"
+    },
+    "C19_10": {
+      "bg": "dispatch",
+      "cast": [
+        "mara"
+      ],
+      "text": {
+        "en": [
+          "The carbon is still in the drawer, unless the night has already gone wrong. Mara checks the tape on the key.",
+          "The tape holds. She does not open the drawer to prove it.",
+          "The match is wooden and ordinary. Ordinary things are how fires start in rooms that have kept paper too long.",
+          "Mara bins it and washes her hands, though she has not struck anything. Habit is not innocence. It is only habit.",
+          "A match sits beside the tide clock. She does not remember putting it there. She puts it in the bin."
+        ],
+        "ja": [
+          "夜がすでに狂っていない限り、カーボンはまだ引き出しにある。マラは鍵のテープを確かめる。",
+          "テープは持っている。証明のために引き出しは開けない。",
+          "マッチは木で、普通だ。紙を長く持った部屋で火が始まるのは、普通の物からだ。",
+          "マラはそれを捨て、手を洗う。何も擦っていないのに。習慣は潔白ではない。習慣でしかない。",
+          "潮時計の横にマッチがある。置いた覚えはない。ごみ箱へ入れる。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Burn the carbon and be done",
+            "ja": "カーボンを燃やして終わらせる"
+          },
+          "next": "C19_BE1"
+        },
+        {
+          "text": {
+            "en": "Leave the page where it is",
+            "ja": "頁をそのままにする"
+          },
+          "next": "C19_11"
+        }
+      ]
+    },
+    "C19_11": {
+      "text": {
+        "en": [
+          "The page remains. Mara writes the public reading card again, as if neatness could delay a decision.",
+          "The card says 23:47. The drawer says nothing, because drawers do not speak. People do.",
+          "She leaves the drawer shut. The page inside does not need her to look at it every hour. It needs her not to destroy it."
+        ],
+        "ja": [
+          "頁は残る。マラは公表用の朗読カードをもう一度書く。丁寧さが決定を遅らせられるみたいに。",
+          "カードは二十三時四十七分と言う。引き出しは何も言わない。引き出しは話さない。話すのは人だ。",
+          "引き出しは閉じたままにする。中の頁は、毎時間見られる必要はない。壊されない必要がある。"
+        ]
+      },
+      "next": "C19_END"
+    },
+    "C19_BE1": {
+      "bgm": "tense",
+      "text": {
+        "en": [
+          "The carbon takes the flame quickly. Pencil goes first, then ink, then the name.",
+          "Mara opens the window. The ash goes out over the pier.",
+          "The public book remains. It is enough for a reading. It is not enough for a correction.",
+          "The ash is lighter than the paper was. Mara watches it go and feels, for a moment, the false ease of a finished task.",
+          "Then the tide clock ticks. The minute remains. Only the proof has left.",
+          "She can still read 23:47 at the memorial. There is nothing left that can make her honest in public."
+        ],
+        "ja": [
+          "カーボンはすぐに火を取る。先に鉛筆、それからインク、それから名。",
+          "マラは窓を開ける。灰は桟橋の上へ出る。",
+          "公表の帳簿は残る。朗読には足りる。訂正には足りない。",
+          "灰は、紙だったときより軽い。マラはそれが行くのを見て、一瞬、終わった仕事の偽の楽さを感じる。",
+          "それから潮時計が刻む。一分は残る。去ったのは証明だけだ。",
+          "慰霊では、まだ二十三時四十七分を読める。人前で彼女を正直にするものは、もう残っていない。"
+        ]
+      },
+      "badEnd": true,
+      "hint": {
+        "en": "If the only disagreeing page burns, the published minute becomes the only minute.",
+        "ja": "食い違う唯一の頁が燃えれば、公表の一分が唯一の一分になる。"
+      }
+    },
+    "C19_END": {
+      "text": {
+        "en": [
+          "19:59. Tom Rusk's cabin light comes on aboard the Star.",
+          "Mara thinks of the captain who left when he was told, and of the dispatcher who wrote what she was told.",
+          "Two people who kept the published minute can still be asked what they kept underneath it. Mara writes neither name. She only looks at the cabin light until it steadies.",
+          "Both of them can still be asked. Asking is not the same as being answered."
+        ],
+        "ja": [
+          "十九時五十九分。スターでトム・ラスクの船室の灯が点く。",
+          "マラは、言われたときに出た船長と、言われたことを書いた通信士を思う。",
+          "公表の一分を守った二人には、その下に何を守ったかを、まだ聞ける。マラはどちらの名も書かない。船室の灯が落ち着くのを見るだけだ。",
+          "二人とも、まだ聞ける。聞くことと、答えられることは同じではない。"
+        ]
+      },
+      "end": true
+    }
+  }
+}

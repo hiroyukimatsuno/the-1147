@@ -1,0 +1,226 @@
+{
+  "id": "A20",
+  "protagonist": "A",
+  "hour": 20,
+  "title": {
+    "en": "Weather",
+    "ja": "天候"
+  },
+  "summary": {
+    "en": "The captain will talk about weather. Rowan asks what weather cannot hide.",
+    "ja": "船長は天候の話ならする。ローワンは、天候が隠せないことを聞く。"
+  },
+  "start": "A20_01",
+  "nodes": {
+    "A20_01": {
+      "bg": "ferry",
+      "bgm": "night",
+      "cast": [
+        "rowan",
+        "tom"
+      ],
+      "place": {
+        "en": "Marrow Star",
+        "ja": "マロウ・スター"
+      },
+      "text": {
+        "en": [
+          "Tom Rusk is coiling a line that does not need coiling. He nods at the uniform.",
+          "The Star is tied, dark except for one cabin light. The deck smells of rope and old paint. No passengers. No crate.",
+          "\"Pike said you would ask about weather.\"",
+          "The gangway flexes under Rowan's boots. The Star is older than the memorial rope and less interested in being sold than the owner is.",
+          "Tom's hands keep working. A captain who stops coiling has to look at the man asking.",
+          "\"Then we can start there,\" Rowan says."
+        ],
+        "ja": [
+          "トム・ラスクは、巻く必要のない綱を巻いている。制服に頷く。",
+          "スターは舫われ、船室の灯が一つあるだけで暗い。甲板は綱と古い塗料の匂いがする。客はいない。箱もない。",
+          "「パイクが、天候のことを聞くと言っていた」",
+          "歩み板がローワンの靴の下でしなる。スターは慰霊の綱より古く、売られることには持ち主ほど興味がない。",
+          "トムの手は動き続ける。巻くのをやめた船長は、聞く男を見なければならない。",
+          "「なら、そこから始められる」とローワンは言う。"
+        ]
+      },
+      "next": "A20_02"
+    },
+    "A20_02": {
+      "text": {
+        "en": [
+          "Tom says the advisory died at 23:20 that night. He says the owner still wanted the boat gone before the published minute, because a crate had to meet a truck on the far side.",
+          "He does not look at Rowan while he says truck. He looks at the water, where a truck cannot stand.",
+          "Weather is the door Tom is willing to open. Behind it he has already put a truck, a crate, and an order.",
+          "Rowan does not thank him for the weather. He writes 23:20 again, as if the second writing could make the cancellation heavier.",
+          "\"I left when I was ordered. I logged what dispatch confirmed. That is the job.\""
+        ],
+        "ja": [
+          "トムは、その夜の注意報は二十三時二十分に消えたと言う。それでも持ち主は、公表の時刻より前に船を出したかった。箱が向こう岸でトラックと会わなければならなかったからだ。",
+          "トラックと言うあいだ、ローワンを見ない。水を見る。トラックは水に立てない。",
+          "天候は、トムが開けてもよい扉だ。その奥に、彼はすでにトラックと箱と命令を置いている。",
+          "ローワンは天候に礼を言わない。二十三時二十分をもう一度書く。二度書けば、解除が重くなるみたいに。",
+          "「命じられたときに出た。通信が確認したことを記録した。それが仕事だ」"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Ask about the crate",
+            "ja": "箱のことを聞く"
+          },
+          "next": "A20_03",
+          "set": {
+            "A20.askedCrate": true
+          }
+        },
+        {
+          "text": {
+            "en": "Ask only who ordered the early leaving",
+            "ja": "早い出港を命じた者だけを聞く"
+          },
+          "next": "A20_04",
+          "set": {
+            "A20.askedCrate": false
+          }
+        }
+      ]
+    },
+    "A20_03": {
+      "text": {
+        "en": [
+          "Tom looks at the water.",
+          "\"Unmarked. Ned brought it down. I asked no more than that. At the bar the lashings failed. We lost it. The splash you may have heard, if anyone recorded the pier, was cargo.\"",
+          "Rowan writes CARGO. He does not write a body. The captain has not offered one.",
+          "Tom's account stops at the bar. He does not describe the far shore. A lost crate has an end. A locked room, if he knows of one, does not get a sentence.",
+          "Rowan asks whether the crate was on the manifest. Tom says the manifest was dispatch's paper. The sentence is true and incomplete, which is how captains survive owners.",
+          "He does not yet write a name beside the cold store."
+        ],
+        "ja": [
+          "トムは水を見る。",
+          "「印なし。ネッドが降ろしてきた。それ以上は聞かなかった。浅瀬で縛りが切れた。落とした。桟橋を録った者がいるなら、聞こえたかもしれない水音は、荷だった」",
+          "ローワンは荷、と書く。人とは書かない。船長は人を差し出していない。",
+          "トムの話は浅瀬で止まる。向こう岸は語らない。失われた箱には終わりがある。鍵のかかった部屋を知っているとしても、文にはならない。",
+          "ローワンは、箱が積荷表にあったかと聞く。トムは、積荷表は通信の紙だと言う。文は本当で、不完全だ。船長が持ち主のもとで生き残るやり方だ。",
+          "冷蔵室の横に、まだ名は書かない。"
+        ]
+      },
+      "next": "A20_05"
+    },
+    "A20_04": {
+      "text": {
+        "en": [
+          "\"Harlan told me to leave,\" Tom says. \"He said dispatch would write the public time. I did not argue. Work was scarce.\"",
+          "Rowan asks whether the published minute was already on the board when the lines came off. Tom says the board was not his job.",
+          "Work was scarce. Rowan writes that too. Scarcity is not a defense. It is a reason a man can live with.",
+          "The published minute, Tom says, belonged to the board and the book. He kept the boat. Other people kept the story.",
+          "Rowan writes the owner's name and leaves the crate for another hour."
+        ],
+        "ja": [
+          "「ハーランが出ろと言った」とトムは言う。「通信が公表の時刻を書くと言った。逆らわなかった。仕事が少なかった」",
+          "ローワンは、綱が外れたとき公表の一分がすでに掲示にあったかと聞く。トムは、掲示は自分の仕事ではないと言う。",
+          "仕事が少なかった。ローワンはそれも書く。少なさは弁護ではない。人が生きていける理由だ。",
+          "公表の一分は、掲示と帳簿のものだった、とトムは言う。彼は船を持った。話は、別の人たちが持った。",
+          "ローワンは持ち主の名を書き、箱は別の時間に残す。"
+        ]
+      },
+      "next": "A20_05"
+    },
+    "A20_05": {
+      "text": {
+        "en": [
+          "The hold is open for inspection. Tom says the memorial volunteers asked to see that the boat is clean enough to sell.",
+          "A search without a reason will look like a raid on a memorial night.",
+          "The open hold is an invitation with no witness attached. Rowan has already learned what a path without a witness costs.",
+          "Tom does not stop him with a hand. He stops him with the sentence about the volunteers. That is enough of a warning if Rowan is still keeping one thing at a time.",
+          "Rowan can see the ladder down. Seeing is not the same as going."
+        ],
+        "ja": [
+          "船倉は点検のために開いている。トムは、慰霊の手伝いが、売れるほど船がきれいか見たいと言った、と言う。",
+          "理由のない捜索は、慰霊の夜の踏み込みに見える。",
+          "開いた船倉は、証人のつかない招きだ。証人のない道の代価は、ローワンはもう学んでいる。",
+          "トムは手で止めない。手伝いについての文で止める。一度に一つをまだ守っているなら、警告としてはそれで足りる。",
+          "ローワンには下りる梯子が見える。見えることと、行くことは同じではない。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Search the hold alone",
+            "ja": "一人で船倉を探す"
+          },
+          "next": "A20_BE1"
+        },
+        {
+          "text": {
+            "en": "Thank him and leave the boat",
+            "ja": "礼を言って船を降りる"
+          },
+          "next": "A20_06"
+        }
+      ]
+    },
+    "A20_06": {
+      "bg": "pier_night",
+      "cast": [
+        "rowan"
+      ],
+      "text": {
+        "en": [
+          "On the pier the cold-store lock catches the lamp. Rowan tries nothing. A lock is a fact. Opening it needs a better fact.",
+          "He writes the cabin light, the captain's hour, and the question he chose to ask. The notebook is getting heavier than the order.",
+          "The padlock is bright where hands have touched it recently. A lock that is checked often is a lock someone still fears.",
+          "Rowan writes NEW LOCK, OLD DOOR. He does not try the hasp. Trying would make him the man who touched company property on a memorial night."
+        ],
+        "ja": [
+          "桟橋で、冷蔵室の錠が灯を受ける。ローワンは何もしない。錠は事実だ。開けるには、よりよい事実が要る。",
+          "船室の灯、船長の時間、自分が選んで聞いた問いを書く。手帳は、指示書より重くなっていく。",
+          "南京錠は、最近手が触れたところだけ明るい。よく確かめられる錠は、まだ誰かが恐れている錠だ。",
+          "ローワンは新しい錠、古い扉、と書く。掛け金には触れない。触れれば、慰霊の夜に会社の物に触れた男になる。"
+        ]
+      },
+      "next": "A20_END"
+    },
+    "A20_BE1": {
+      "bg": "ferry",
+      "bgm": "tense",
+      "text": {
+        "en": [
+          "Rowan goes below without a witness. Pike arrives with two deckhands and a sentence about trespass on a working vessel.",
+          "The crate is gone. The hold is ordinary. Ordinary is what a hold looks like after six years.",
+          "The constable is walked off the boat in front of the memorial volunteers.",
+          "The hold smells of diesel and wet rope. There is no crate. There is only the sound of Pike's shoes on the ladder, arriving exactly when a search becomes a scene.",
+          "Rowan understands, too late, that the open hatch was not carelessness. It was a door left ready for a constable who liked to see for himself.",
+          "After that, no one on the pier will answer him plainly."
+        ],
+        "ja": [
+          "ローワンは証人なしで下へ降りる。パイクが甲板員を二人連れて来て、稼働中の船への侵入という一文を言う。",
+          "箱はない。船倉は普通だ。普通とは、六年後の船倉の顔だ。",
+          "巡査は、慰霊の手伝いの前で船から降ろされる。",
+          "船倉は軽油と濡れた綱の匂いがする。箱はない。あるのは、捜索が場面になるちょうどそのときに来る、梯子のパイクの靴音だけだ。",
+          "ローワンは遅れて分かる。開いたハッチは不注意ではない。自分の目で見たがる巡査のために、用意された扉だった。",
+          "そのあと、桟橋の誰も、彼にまっすぐ答えない。"
+        ]
+      },
+      "badEnd": true,
+      "hint": {
+        "en": "A hold with nothing left in it will still hold a constable who enters without a reason.",
+        "ja": "何も残っていない船倉でも、理由なく入った巡査は留められる。"
+      }
+    },
+    "A20_END": {
+      "text": {
+        "en": [
+          "20:51. Dispatch still has a lamp.",
+          "Rowan wants the page that agrees with the captain, or the page that does not.",
+          "The dispatch lamp is a small square above the pier. Rowan walks toward it with the captain's sentences still wet in the notebook.",
+          "A captain's sentence and a dispatch page have to meet before either one can be used."
+        ],
+        "ja": [
+          "二十時五十一分。通信室には、まだ灯がある。",
+          "ローワンは、船長と一致する頁か、一致しない頁が欲しい。",
+          "通信室の灯は、桟橋の上の小さな四角だ。ローワンは、船長の文がまだ手帳で乾かないうちに、そこへ歩く。",
+          "船長の文と通信の頁は、どちらも使う前に、出会わなければならない。"
+        ]
+      },
+      "end": true
+    }
+  }
+}

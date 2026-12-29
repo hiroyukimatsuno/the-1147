@@ -1,0 +1,38 @@
+{
+  "Marrow Star": {
+    "en": "The evening ferry. Six years ago its last crossing was logged as sailing 1147, leaving at 11:47.",
+    "ja": "夜の連絡船。六年前、最後の横断は便名1147、十一時四十七分発として記録された。"
+  },
+  "sailing 1147": {
+    "en": "The published number of the 11:47 crossing on November 14, six years ago.",
+    "ja": "六年前の十一月十四日、十一時四十七分の便に付けられた公式の番号。"
+  },
+  "Bell & Salt": {
+    "en": "The bakery on Harbor Street. Nell Ward works the night counter.",
+    "ja": "ハーバー通りのパン屋。ネル・ウォードが夜のカウンターに立つ。"
+  },
+  "Pike Line": {
+    "en": "The ferry company. Harlan Pike is selling the route after tonight's memorial.",
+    "ja": "連絡船の会社。今夜の慰霊のあと、ハーラン・パイクが航路を売る。"
+  },
+  "cold store": {
+    "en": "A padlocked room on the working pier. It has stayed shut since the week after Eli Ward disappeared.",
+    "ja": "作業桟橋の、南京錠の下りた部屋。イーライ・ウォードが消えた翌週から、閉じたままになっている。"
+  },
+  "Night Signal": {
+    "en": "The late program on Marrow FM. Cass Renner hosts it.",
+    "ja": "マロウFMの夜の番組。キャス・レナーが進行する。"
+  },
+  "dispatch log": {
+    "en": "The harbor book that records when a ferry leaves and who is listed aboard.",
+    "ja": "船が何時に出て、誰が乗ったかを書く港の帳簿。"
+  },
+  "return half": {
+    "en": "The unused half of Eli Ward's ticket. Nell has kept it for six years.",
+    "ja": "イーライ・ウォードの切符の、使われなかった帰り半分。ネルが六年持っている。"
+  },
+  "memorial order": {
+    "en": "Tonight's instruction from the harbor office: keep the pier orderly and do not reopen the Ward finding.",
+    "ja": "今夜の港事務所の指示。桟橋を静かに保ち、ウォードの件を蒸し返さないこと。"
+  }
+}

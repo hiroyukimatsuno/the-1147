@@ -1,0 +1,285 @@
+{
+  "id": "C20",
+  "protagonist": "C",
+  "hour": 20,
+  "title": {
+    "en": "Pencil under ink",
+    "ja": "インクの下の鉛筆"
+  },
+  "summary": {
+    "en": "Mara decides whether the true minute will be shown before the reading.",
+    "ja": "マラは、朗読の前に本当の一分を見せるかを決める。"
+  },
+  "start": "C20_01",
+  "nodes": {
+    "C20_01": {
+      "bg": "dispatch",
+      "bgm": "sad",
+      "cast": [
+        "mara"
+      ],
+      "place": {
+        "en": "Dispatch room",
+        "ja": "通信室"
+      },
+      "text": {
+        "en": [
+          "Rehearsal is at 20:30. Pike wants to hear the public line in Mara's voice before the crowd arrives.",
+          "The reading card is already written. 23:47. Mara has said those numbers so often they no longer sound like a night.",
+          "Rehearsal is a kindness with teeth. If Mara stumbles now, Pike can replace her with a smoother reader before the town arrives.",
+          "She sets the card where the lamp will help a voice. Help is not the same as truth. She knows which one the rehearsal is for.",
+          "She can read 23:47 and keep her pension of silence. She can tilt the carbon and show the pencil."
+        ],
+        "ja": [
+          "リハーサルは二十時三十分。パイクは、人が来る前に、マラの声で公表の行を聞きたい。",
+          "朗読のカードはもう書いてある。二十三時四十七分。マラはその数字を何度も言ったので、もう夜のようには聞こえない。",
+          "リハーサルは、歯のある親切だ。いま噛めば、町が来る前に、パイクはより滑らかな読み手に替えられる。",
+          "灯が声を助ける場所にカードを置く。助けることと真実は同じではない。リハーサルがどちらのためかは、知っている。",
+          "二十三時四十七分を読み、沈黙という年金を守ることもできる。カーボンを傾け、鉛筆を見せることもできる。"
+        ]
+      },
+      "next": "C20_02"
+    },
+    "C20_02": {
+      "if": "C18.openedLog",
+      "then": "C20_02A",
+      "else": "C20_02B"
+    },
+    "C20_02A": {
+      "text": {
+        "en": [
+          "She already knows the tilt. At eighteen hundred the pencil came up under the ink, and she put it back.",
+          "Knowing is not the same as showing. Rowan Hale is on the stair. He does not enter until she says he may.",
+          "The tilt is a small motion. Small motions are how a six-year silence begins to end, if she lets them.",
+          "Rowan waits on the stair without calling up. Mara notes the waiting. A constable who can wait can be shown a page."
+        ],
+        "ja": [
+          "傾け方は、もう知っている。十八時に、鉛筆はインクの下から上がり、彼女は戻した。",
+          "知っていることと、見せることは同じではない。ローワン・ヘイルが階段にいる。入ってよいと言われるまで、入らない。",
+          "傾けることは小さな動きだ。許せば、六年の沈黙が終わり始めるのは、小さな動きからだ。",
+          "ローワンは呼び上げずに階段で待つ。マラはその待ちを記す。待てる巡査には、頁を見せられる。"
+        ]
+      },
+      "next": "C20_03"
+    },
+    "C20_02B": {
+      "text": {
+        "en": [
+          "She left the drawer shut at eighteen hundred. The carbon has waited anyway. Waiting does not improve a page.",
+          "Rowan Hale is on the stair. He does not enter until she says he may. The drawer is still a decision, even unopened.",
+          "Not opening the drawer at eighteen hundred did not make the carbon younger. It only postponed the moment when her hands would have to choose.",
+          "Rowan waits. The drawer waits. Mara dislikes being the last of the three to move."
+        ],
+        "ja": [
+          "十八時、引き出しは閉じたままにした。それでもカーボンは待っていた。待つことは、頁を良くしない。",
+          "ローワン・ヘイルが階段にいる。入ってよいと言われるまで、入らない。開けていなくても、引き出しはまだ決定だ。",
+          "十八時に引き出しを開けなかったことは、カーボンを若くしない。手が選ばなければならない瞬間を、延ばしただけだ。",
+          "ローワンが待つ。引き出しが待つ。マラは、三人のうち最後に動くのが自分であることが嫌だ。"
+        ]
+      },
+      "next": "C20_03"
+    },
+    "C20_03": {
+      "text": {
+        "en": [
+          "The drawer opens. The carbon is still there. Six years have not improved the handwriting.",
+          "Mara lays the page where the lamp can reach it. She does not yet tilt it.",
+          "The lamp makes the ink look newer than it is. Pencil, if she tilts, will look older and more honest.",
+          "She can still choose the ink. Choosing the ink would keep the rehearsal easy and the night expensive later."
+        ],
+        "ja": [
+          "引き出しが開く。カーボンはまだある。六年経っても、字は上手くなっていない。",
+          "マラは、灯が届く場所に頁を置く。まだ傾けない。",
+          "灯は、インクを実際より新しく見せる。傾ければ、鉛筆はより古く、より正直に見える。",
+          "まだインクを選べる。インクを選べば、リハーサルは楽になり、夜はあとで高くつく。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Show the pencil line",
+            "ja": "鉛筆の行を見せる"
+          },
+          "next": "C20_04",
+          "set": {
+            "C20.showedPencil": true
+          }
+        },
+        {
+          "text": {
+            "en": "Read only the ink",
+            "ja": "インクだけを読む"
+          },
+          "next": "C20_06",
+          "set": {
+            "C20.showedPencil": false
+          }
+        }
+      ]
+    },
+    "C20_04": {
+      "bg": "cg_log",
+      "cast": [
+        "mara",
+        "rowan"
+      ],
+      "sfx": "page",
+      "text": {
+        "en": [
+          "She tilts the page to the lamp. 23:41 appears under 23:47 like a second thought that was the first truth.",
+          "Rowan does not touch the paper. \"Who told you to write the later time?\"",
+          "\"Harlan,\" Mara says. \"And I wrote it. Both of those sentences are required.\"",
+          "Rowan reads both times without asking her to apologize for either. Mara finds that more difficult than blame. Blame can be refused. A plain question has to be answered.",
+          "She answers with the two sentences she has owed the page for six years. Then she stops. Stopping is part of not making the constable into the reader.",
+          "Rowan writes both sentences. He does not ask her to read them to the town. That is still her hour."
+        ],
+        "ja": [
+          "頁を灯に傾ける。二十三時四十七分の下に二十三時四十一分が現れる。あとからの考えに見えて、最初の真実だったものだ。",
+          "ローワンは紙に触れない。「遅い時刻を書けと言ったのは誰だ」",
+          "「ハーラン」とマラは言う。「そして、わたしが書いた。その二つの文が、両方要る」",
+          "ローワンは二つの時刻を読み、どちらについても謝れとは言わない。マラには、それが責めより難しい。責めは拒める。平たい問いには答えなければならない。",
+          "六年、頁に借りていた二つの文で答える。それから止まる。止まることは、巡査を読み手にしないことの一部だ。",
+          "ローワンは二つの文を書く。町に読めとは言わない。それはまだ、彼女の時間だ。"
+        ]
+      },
+      "next": "C20_05"
+    },
+    "C20_05": {
+      "bg": "dispatch",
+      "text": {
+        "en": [
+          "She puts the carbon back. Showing is not the same as reading it to the town. That choice is still ahead, and she keeps it.",
+          "Rowan leaves the stair without the page. A constable who takes the carbon takes the only witness out of the room.",
+          "The carbon returns to the drawer. Showing a constable is not the same as reading a town. Mara repeats that to herself until it is a rule and not a comfort."
+        ],
+        "ja": [
+          "カーボンを戻す。見せることと、町に読むことは同じではない。その選択はまだ先にあり、彼女が持っている。",
+          "ローワンは頁を持たずに階段を降りる。カーボンを持っていく巡査は、唯一の証人を部屋から出す。",
+          "カーボンは引き出しへ戻る。巡査に見せることと、町に読むことは同じではない。マラは、それが慰めではなく規則になるまで、自分に繰り返す。"
+        ]
+      },
+      "next": "C20_07"
+    },
+    "C20_06": {
+      "cast": [
+        "mara",
+        "pike"
+      ],
+      "text": {
+        "en": [
+          "At rehearsal she reads 23:47. Pike nods. The volunteers nod. The minute stays clean.",
+          "Mara's voice does not shake. That is the problem.",
+          "The volunteers applaud softly after the rehearsal, as if a clean reading were a hymn. Mara does not bow.",
+          "Pike's comfort is a word that wants her to stop. She thanks him because thanks ends conversations. Ending is not agreement.",
+          "Afterward Pike says the reading will comfort the town. Mara thanks him for the word comfort and does not use it."
+        ],
+        "ja": [
+          "リハーサルで、彼女は二十三時四十七分を読む。パイクが頷く。手伝いが頷く。一分はきれいなまま。",
+          "マラの声は震えない。それが問題だ。",
+          "リハーサルのあと、手伝いは小さく拍手する。きれいな朗読が賛美歌であるかのように。マラは会釈しない。",
+          "パイクの慰める、は、彼女を止めたい語だ。礼を言う。礼は会話を終える。終えることは同意ではない。",
+          "あとでパイクは、朗読が町を慰めると言う。マラは慰めるという言葉に礼を言い、自分では使わない。"
+        ]
+      },
+      "next": "C20_07"
+    },
+    "C20_07": {
+      "bg": "memorial",
+      "cast": [
+        "mara"
+      ],
+      "text": {
+        "en": [
+          "The bell rope is new. Mara stands where she will stand tonight and hears the pier.",
+          "The cold store is a darker square beyond the rope. She does not walk to it.",
+          "From the rope she can see the dispatch window. The room looks smaller from the pier. Small rooms have held large minutes before.",
+          "Pike's dignified is a coat he wants the reading to wear. Mara has worn company coats. She knows they button from the outside.",
+          "Pike asks if she is ready to give the town a dignified reading."
+        ],
+        "ja": [
+          "鐘の綱は新しい。マラは今夜立つ場所に立ち、桟橋を聞く。",
+          "綱の向こうで、冷蔵室はより暗い四角だ。そこへは歩かない。",
+          "綱から通信室の窓が見える。桟橋から、部屋は小さく見える。小さい部屋が大きな一分を持ったことは、前にもある。",
+          "パイクの品位ある、は、朗読に着せたい上着だ。マラは会社の上着を着たことがある。外からボタンを留めることを知っている。",
+          "パイクは、町に品位ある朗読をする用意があるかと聞く。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Promise the dignified reading",
+            "ja": "品位ある朗読を約束する"
+          },
+          "next": "C20_BE1"
+        },
+        {
+          "text": {
+            "en": "Say she will read the book",
+            "ja": "帳簿を読むと言う"
+          },
+          "next": "C20_08"
+        }
+      ]
+    },
+    "C20_08": {
+      "text": {
+        "en": [
+          "Pike hears a smaller promise than he wanted. He accepts it for now.",
+          "\"The book,\" he says, as if the word could be kept in one meaning.",
+          "The book can mean the public log or the carbon. Mara leaves the word unnarrowed. Pike hears what he prefers. Preference is not a signature.",
+          "Mara returns to the dispatch room and leaves the lamp on."
+        ],
+        "ja": [
+          "パイクは、望んだより小さい約束を聞く。いまは受け入れる。",
+          "「帳簿を」と彼は言う。その語を、一つの意味に留めておけるかのように。",
+          "帳簿は、公表の記録にもカーボンにもなりうる。マラはその語を狭めない。パイクは好むほうを聞く。好みは署名ではない。",
+          "マラは通信室へ戻り、灯をつけたままにする。"
+        ]
+      },
+      "next": "C20_END"
+    },
+    "C20_BE1": {
+      "bgm": "tense",
+      "text": {
+        "en": [
+          "She promises the dignified reading in front of the volunteers. The promise is witnessed.",
+          "Pike repeats it back to her, kindly, so the witnesses can hear the kindness.",
+          "If she later tries to tilt the page, Pike will call it a betrayal of a public undertaking, and the town will hear that word first.",
+          "The volunteers hear dignified and nod. A witnessed promise is a second ink, laid over whatever she might later tilt.",
+          "Mara understands, as she walks back, that she has rehearsed not only a minute but a cage.",
+          "A rehearsed lie is harder to leave than a private one."
+        ],
+        "ja": [
+          "手伝いの前で、品位ある朗読を約束する。約束には証人がいる。",
+          "パイクは優しく繰り返す。証人が、その優しさを聞けるように。",
+          "あとで頁を傾けようとすれば、パイクは公の約束への裏切りと呼び、町はその言葉を先に聞く。",
+          "手伝いは品位あるを聞いて頷く。証された約束は、あとで傾けるかもしれないものの上に重ねた、二度目のインクだ。",
+          "戻りながら、マラは分かる。リハーサルしたのは一分だけではなく、檻でもある。",
+          "リハーサルした嘘は、私的な嘘より離れにくい。"
+        ]
+      },
+      "badEnd": true,
+      "hint": {
+        "en": "Do not promise a clean minute in a room that can quote you.",
+        "ja": "引用できる部屋で、きれいな一分を約束してはいけない。"
+      }
+    },
+    "C20_END": {
+      "text": {
+        "en": [
+          "20:58. The cold store is a darker square on the pier.",
+          "Mara knows what dawn found there. She has not said it. The hour for saying is close.",
+          "She knows the dawn finding and has not said it. Saying it before the bell would spend a sister's hour. Mara keeps the sentence and lets the lamp stay on.",
+          "The lamp stays on. A lit room is not a confession. It is only a room that can still be entered."
+        ],
+        "ja": [
+          "二十時五十八分。冷蔵室は、桟橋のより暗い四角だ。",
+          "マラは、夜明けがそこで見つけたものを知っている。言っていない。言う時間が近い。",
+          "夜明けの所見を知っていて、言っていない。鐘の前に言えば、妹の時間を使う。マラは文を保ち、灯をつけたままにする。",
+          "灯はついたまま。明るい部屋は自白ではない。まだ入れる部屋でしかない。"
+        ]
+      },
+      "end": true
+    }
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "id": "D18",
+  "protagonist": "D",
+  "hour": 18,
+  "title": {
+    "en": "A file with no name",
+    "ja": "名のないファイル"
+  },
+  "summary": {
+    "en": "Cass receives harbor sound that does not match the published minute.",
+    "ja": "キャスは、公表の時刻と合わない港の音を受け取る。"
+  },
+  "start": "D18_01",
+  "nodes": {
+    "D18_01": {
+      "bg": "booth",
+      "bgm": "radio",
+      "cast": [
+        "cass"
+      ],
+      "sfx": "static",
+      "place": {
+        "en": "Marrow FM",
+        "ja": "マロウFM"
+      },
+      "text": {
+        "en": [
+          "The drive has no label. June left a note: FOUND IN BOX. DO NOT AIR.",
+          "The station mailbox usually holds bills and a church bulletin. Tonight it holds a night that someone recorded and did not sign.",
+          "Cass airs nothing yet. She puts on headphones and lets the pier come into the booth.",
+          "Water. A gull. A horn at a time the board would not have allowed. Then, later, a splash that is heavy for a body and wrong for a wave.",
+          "She counts the gap. Six minutes, if the fog bell on the tape is the same bell the harbor still uses. She does not write a name for the splash.",
+          "The booth clock is a minute fast. Cass leaves it that way. A fast clock keeps a host from starting late. It does not help her place a horn.",
+          "She writes WATER, HORN, GAP, SPLASH on the pad. The splash stays unnamed. Naming would be a finding, and she does not sign findings on first listen.",
+          "June's DO NOT AIR is still taped to the drive. Cass leaves the tape on. Instructions that arrive with a sound should stay visible until the sound is understood.",
+          "She writes the order of the sounds before she writes any meaning. Meaning can wait. Order cannot."
+        ],
+        "ja": [
+          "ドライブにラベルはない。ジューンのメモがある。箱で発見。流すな。",
+          "局の郵便受けには、たいてい請求書と教会の週報が入る。今夜は、誰かが録って署名しなかった夜が入っている。",
+          "キャスはまだ何も流さない。ヘッドホンを着け、桟橋をブースへ入れる。",
+          "水。鴎。掲示が許さない時刻の汽笛。そのあと、体にしては重く、波にしては違う水音。",
+          "間隔を数える。テープの霧鐘が、港がまだ使っている鐘と同じなら、六分。水音に名は書かない。",
+          "ブースの時計は一分進んでいる。キャスはそのままにする。進んだ時計は、進行役を遅れさせない。汽笛の位置を決める助けにはならない。",
+          "控えに、水、汽笛、間隔、水音、と書く。水音は名なしのまま。名を付ければ所見になる。最初の聴取で所見に署名はしない。",
+          "ジューンの流すな、はまだドライブに貼られている。キャスはテープを残す。音と一緒に届いた指示は、音が分かるまで見えていろ。",
+          "意味を書く前に、音の順を書く。意味は待てる。順は待てない。"
+        ]
+      },
+      "next": "D18_02"
+    },
+    "D18_02": {
+      "text": {
+        "en": [
+          "June knocks once on the glass and does not come in. The note was the instruction. The rest is Cass's.",
+          "She can keep the file and check it. She can also decide an anonymous drive is a prank aimed at a memorial, and wipe it.",
+          "Wiping would be clean. Clean is tempting on a night when the station wants warmth.",
+          "Cass has wiped pranks before. Pranks usually come with a laugh attached. This drive came with an instruction to stay quiet. Quiet is not how a joke travels."
+        ],
+        "ja": [
+          "ジューンが硝子を一度叩き、入ってこない。メモが指示だった。残りはキャスのものだ。",
+          "ファイルを残して確かめることができる。無名のドライブは慰霊を狙った悪戯だとして、消すこともできる。",
+          "消せばきれいになる。局が温かさを欲しがる夜には、きれいが誘惑だ。",
+          "キャスは以前にも悪戯を消した。悪戯にはたいてい笑いが付いている。このドライブは、黙っていろという指示と一緒に来た。沈黙は、冗談の旅の仕方ではない。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Keep the clip",
+            "ja": "音を残す"
+          },
+          "next": "D18_03",
+          "set": {
+            "D18.keptClip": true
+          }
+        },
+        {
+          "text": {
+            "en": "Wipe it as a prank",
+            "ja": "悪戯として消す"
+          },
+          "next": "D18_04",
+          "set": {
+            "D18.keptClip": false
+          }
+        }
+      ]
+    },
+    "D18_03": {
+      "text": {
+        "en": [
+          "She copies the file twice. One copy stays in the booth. One goes into her coat.",
+          "She labels neither copy WARD. A name on a file is a promise the sound has not made.",
+          "The second copy in her coat is insurance against a booth that can be locked. Cass has learned that stations have owners.",
+          "June's shake of the head is not a no. It is a not yet. Cass can work with not yet.",
+          "June looks through the glass and shakes her head. Cass lifts a finger: not yet."
+        ],
+        "ja": [
+          "ファイルを二度複製する。一つはブースに残す。一つはコートへ入れる。",
+          "どちらの複製にもウォードとは書かない。ファイルの名は、音がまだしていない約束だ。",
+          "コートの二枚目の複製は、施錠されうるブースへの保険だ。キャスは、局にも持ち主がいると学んでいる。",
+          "ジューンの首振りは、いいえではない。まだだ、だ。キャスはまだだ、と働ける。",
+          "ジューンが硝子越しに首を振る。キャスは指を一本立てる。まだだ。"
+        ]
+      },
+      "next": "D18_05"
+    },
+    "D18_04": {
+      "text": {
+        "en": [
+          "The progress bar runs backward and the pier goes silent.",
+          "Cass feels cleaner for a minute. Then she remembers the horn. Pranks usually want to be heard. This one arrived asking not to be.",
+          "The blank drive is light in her hand. Lightness is not innocence. The count remains: horn, six minutes, weight.",
+          "Cass writes the count from memory and underlines it. A wiped file can still leave a rundown if the host was listening.",
+          "The drive is blank. The order of the sounds is still in her head. Wiping a file does not wipe a count."
+        ],
+        "ja": [
+          "進行バーが戻り、桟橋が黙る。",
+          "一分だけ、気分がきれいになる。それから汽笛を思い出す。悪戯はたいてい、聞かれたがる。これは、聞かないでくれと言って届いた。",
+          "空のドライブは手の中で軽い。軽さは潔白ではない。数は残る。汽笛、六分、重さ。",
+          "キャスは記憶から数を書き、線を引く。消されたファイルも、進行役が聞いていれば進行表を残せる。",
+          "ドライブは空だ。音の順は、まだ頭にある。ファイルを消しても、数えたことは消えない。"
+        ]
+      },
+      "next": "D18_05"
+    },
+    "D18_05": {
+      "text": {
+        "en": [
+          "The old dispatcher still lives above the shuttered room. Mara Quinn took the call that night. Everyone in town knows that and no one asks her about it.",
+          "The booth wall still has the dispatch number, written years ago in a hand that is not Cass's.",
+          "Mara's number on the wall is written in pencil. Pencil, in this station, usually means temporary. This one has outlasted two hosts.",
+          "Calling her would spend a private hour. Not calling would keep the station polite and the sound unmatched.",
+          "Cass can call her. Or she can keep the station out of a private grief until she has a fact."
+        ],
+        "ja": [
+          "古い通信士は、シャッターの下りた部屋の上にまだ住んでいる。あの夜、電話を取ったのはマラ・クインだ。町の誰もが知っていて、誰も聞かない。",
+          "ブースの壁には、まだ通信室の番号がある。何年も前、キャスではない手で書かれた。",
+          "壁のマラの番号は鉛筆だ。この局で鉛筆は、たいてい仮を意味する。この番号は、進行役を二人生き延びた。",
+          "かければ、私的な時間を使う。かけなければ、局は礼儀正しく、音は合わないまま残る。",
+          "キャスはかけられる。事実を持つまで、局を私的な喪から外しておくこともできる。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Call Mara Quinn",
+            "ja": "マラ・クインに電話する"
+          },
+          "next": "D18_06",
+          "set": {
+            "D18.calledMara": true
+          }
+        },
+        {
+          "text": {
+            "en": "Wait until the clip is checked",
+            "ja": "音を確かめるまで待つ"
+          },
+          "next": "D18_07",
+          "set": {
+            "D18.calledMara": false
+          }
+        }
+      ]
+    },
+    "D18_06": {
+      "sfx": "phone",
+      "text": {
+        "en": [
+          "Mara answers with her full name, as if the telephone were still a harbor instrument.",
+          "Cass says she has harbor sound from the old night. She does not play it. The line clicks once, a small dry sound.",
+          "Mara says, \"Then do not play it to me on a line that clicks.\"",
+          "The click on the line is small. Mara treats it as a reason, not as atmosphere. Cass respects a person who can hear a tool.",
+          "They hang up with nothing scheduled. Nothing scheduled is still more than the town has allowed that name and that sound to share for six years.",
+          "They agree nothing. The call still happened."
+        ],
+        "ja": [
+          "マラはフルネームで出る。電話がまだ港の器具であるかのように。",
+          "キャスは、古い夜の港の音があると言う。流さない。回線が一度、小さく乾いた音を立てる。",
+          "マラは言う。「なら、雑音の入る回線で聞かせないで」",
+          "回線の雑音は小さい。マラはそれを雰囲気ではなく理由として扱う。道具を聞ける人を、キャスは尊重する。",
+          "何も予定せずに切る。何も予定しないことも、町が六年、その名とその音に分け合わせなかったことよりは多い。",
+          "何も合意しない。電話は、それでもあった。"
+        ]
+      },
+      "next": "D18_08"
+    },
+    "D18_07": {
+      "text": {
+        "en": [
+          "Cass writes MARA on the rundown and does not circle it.",
+          "A fact first. Then a person.",
+          "MARA without a circle is a reminder, not a plan. Cass leaves it that way so she cannot pretend the call already happened.",
+          "The dispatch number stays on the wall. Not dialing is a choice she can still reverse. She leaves it reversible."
+        ],
+        "ja": [
+          "キャスは進行表にマラと書き、丸では囲まない。",
+          "先に事実。それから人。",
+          "丸のないマラは、計画ではなく覚え書きだ。キャスはそのまま残す。もう電話したふりができないように。",
+          "通信室の番号は壁に残る。かけないことは、まだ戻せる選択だ。戻せるままにしておく。"
+        ]
+      },
+      "next": "D18_08"
+    },
+    "D18_08": {
+      "text": {
+        "en": [
+          "The board clock says 18:28. Night Signal does not start until 21:00. There is a live weather break at 18:30.",
+          "The clip would fit in a weather break. That is the danger.",
+          "The weather break is two minutes long. Two minutes is enough to scare a town and not enough to explain a minute.",
+          "Cass looks at the live light. The live light does not care about memorial week. It only cares whether a fader is open.",
+          "A sound with no minute can be sold as atmosphere. Atmosphere is how a town stops asking."
+        ],
+        "ja": [
+          "ボードの時計は十八時二十八分。ナイト・シグナルは二十一時まで始まらない。十八時三十分に、生の天気枠がある。",
+          "その音は天気枠に入る。危険は、そこだ。",
+          "天気枠は二分だ。二分は町を怖がらせるには足り、一分を説明するには足りない。",
+          "キャスは生の灯を見る。生の灯は慰霊の週を気にしない。気にするのは、フェーダーが開いているかどうかだけだ。",
+          "時刻のない音は、雰囲気として売れる。雰囲気は、町が問うのをやめるやり方だ。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Air the splash in the break",
+            "ja": "天気枠で水音を流す"
+          },
+          "next": "D18_BE1"
+        },
+        {
+          "text": {
+            "en": "Read the weather only",
+            "ja": "天気だけ読む"
+          },
+          "next": "D18_09"
+        }
+      ]
+    },
+    "D18_09": {
+      "sfx": "click",
+      "text": {
+        "en": [
+          "Wind after ten. No small-craft warning. Cass reads it cleanly.",
+          "She does not mention a horn. The mic closes on weather, which is what the hour asked for.",
+          "Wind after ten. Cass gives the numbers and not the harbor. After the mic closes she sits with the clip or with the silence, and writes CHECK before she writes AIR.",
+          "After the mic closes she listens to the clip once more, if she kept it, or to the silence where it was."
+        ],
+        "ja": [
+          "十時過ぎから風。小型船警報はなし。キャスはきれいに読む。",
+          "汽笛には触れない。マイクは天気で閉じる。この時間が求めたのは、それだ。",
+          "十時過ぎから風。キャスは数字を渡し、港は渡さない。マイクを閉じたあと、クリップか沈黙とともに座り、流す、の前に確かめる、と書く。",
+          "マイクを閉じたあと、残していれば音をもう一度聞き、消していれば、そこにあった沈黙を聞く。"
+        ]
+      },
+      "next": "D18_END"
+    },
+    "D18_BE1": {
+      "bgm": "tense",
+      "sfx": "horn",
+      "text": {
+        "en": [
+          "She puts the splash on the air with no name and no date. The town hears a horn and a weight hitting water.",
+          "The phones light before the weather break ends. None of the callers ask for a minute. They ask who allowed the sound.",
+          "By 18:36 Pike Line has called the station owner. By 18:40 Night Signal is cancelled for the memorial evening.",
+          "The phones ask for a culprit, not a time. Cass understands too late that a sound without a minute cannot defend itself.",
+          "When Night Signal is cancelled, the booth still has power. Power without permission is only furniture.",
+          "Cass still has questions. She no longer has a microphone."
+        ],
+        "ja": [
+          "名も日付もなく、水音を電波に乗せる。町は汽笛と、水に落ちる重さを聞く。",
+          "天気枠が終わる前に、電話が点く。かけてきた誰も、時刻は聞かない。誰がその音を許したかを聞く。",
+          "十八時三十六分までに、パイク・ラインが局の持ち主へ電話する。十八時四十分、慰霊の夜のナイト・シグナルは取り消される。",
+          "電話は時刻ではなく犯人を聞く。キャスは遅れて分かる。時刻のない音は、自分を弁護できない。",
+          "ナイト・シグナルが取り消されても、ブースにはまだ電気がある。許可のない電気は、家具でしかない。",
+          "キャスにはまだ問いがある。マイクは、もうない。"
+        ]
+      },
+      "badEnd": true,
+      "hint": {
+        "en": "A sound without a minute is only a scare. Check the horn before you spend the air.",
+        "ja": "時刻のない音は、脅しにしかならない。電波を使う前に、汽笛を確かめよ。"
+      }
+    },
+    "D18_END": {
+      "text": {
+        "en": [
+          "19:00. June tapes a second note to the glass: IF YOU KEPT IT, MATCH THE HORN TO A LOG.",
+          "Cass looks at the dispatch number written on the booth wall in an older hand.",
+          "June's second note is shorter than the first. Match the horn to a log. Cass looks at the dispatch number and understands the next hour will have to leave the booth.",
+          "A log is a public object. A horn without a log is only weather with a memory."
+        ],
+        "ja": [
+          "十九時。ジューンが硝子に二枚目のメモを貼る。残したなら、汽笛を帳簿に合わせろ。",
+          "キャスは、ブースの壁に古い手で書かれた通信室の番号を見る。",
+          "ジューンの二枚目のメモは、一枚目より短い。汽笛を帳簿に合わせろ。キャスは通信室の番号を見て、次の時間がブースを出なければならないと分かる。",
+          "帳簿は公の物だ。帳簿のない汽笛は、記憶を持った天気でしかない。"
+        ]
+      },
+      "end": true
+    }
+  }
+}

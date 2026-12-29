@@ -1,0 +1,256 @@
+{
+  "id": "P00",
+  "protagonist": "P",
+  "hour": 0,
+  "title": {
+    "en": "Six minutes",
+    "ja": "六分"
+  },
+  "summary": {
+    "en": "A horn sounds too early. Six years later, the same night begins again.",
+    "ja": "早すぎる汽笛が鳴る。六年後、同じ夜がもう一度始まる。"
+  },
+  "start": "P00_01",
+  "nodes": {
+    "P00_01": {
+      "bg": "pier_night",
+      "bgm": "night",
+      "sfx": "horn",
+      "place": {
+        "en": "Working pier · six years ago",
+        "ja": "作業桟橋・六年前"
+      },
+      "text": {
+        "en": [
+          "The horn sounds at 23:41.",
+          "It should not. The board on the ticket window still says 11:47. Someone has chalked the number carefully, as if neatness could hold a boat.",
+          "The wind advisory died at 23:20. The water is only ordinary black. A boat that meant to keep the published minute would still be tied.",
+          "Lines come off the bollards anyway. The [[Marrow Star]] eases out with her deck lights low. No announcement. No late whistle for stragglers.",
+          "A crate sits where the manifest board does not look. No company mark. The lashings are new. The boy on the pier sees that before he sees the boat move.",
+          "He has a ticket in his hand. He does not board. He is looking at the crate the way a person looks at a sentence that has been left out of a book.",
+          "Someone speaks to him. The words do not carry over the water. The cold-store door opens, then shuts. The padlock is not new yet. It does not need to be.",
+          "The pier lamps make small yellow rooms on the boards. Beyond those rooms the water keeps its own counsel.",
+          "Eli counts the crate lashings once, then again. He is nineteen and already tired of being told that a clean board is the same thing as a clean night.",
+          "Ned's voice, if it is Ned, is low and practical. The kind of voice that calls a locked door a delay, not a decision.",
+          "The ferry answers the point with one short note and keeps going. On the pier the bell rope is still coiled. Nobody rings anything."
+        ],
+        "ja": [
+          "汽笛が、二十三時四十一分に鳴る。",
+          "鳴ってはいけない。切符窓口の掲示は、まだ十一時四十七分のままだ。誰かが丁寧に数字を書いてある。丁寧さが、船を止められるみたいに。",
+          "強風注意は二十三時二十分に消えた。水は、ただの黒い水だ。公表の一分を守るつもりの船なら、まだ舫われている。",
+          "それでも舫い綱はビットから外れる。[[Marrow Star]]は甲板の灯を落としたまま、桟橋を離れる。案内はない。遅れた客を呼ぶ汽笛もない。",
+          "積荷の掲示が見ない場所に、木箱がある。会社の印はない。縛りは新しい。桟橋の少年は、船が動くより先に、それを見る。",
+          "手に切符がある。乗らない。本から抜けた一文を見るように、木箱を見ている。",
+          "誰かが少年に話しかける。言葉は水面を越えない。冷蔵室の扉が開き、閉まる。南京錠は、まだ新しくない。新しくする必要が、まだない。",
+          "桟橋の灯が、板の上に小さな黄色い部屋を作る。その部屋の外で、水は自分の判断を保っている。",
+          "イーライは箱の縛りを一度数え、もう一度数える。十九歳で、きれいな掲示ときれいな夜が同じものだと言われるのに、もう疲れている。",
+          "ネッドの声なら、低くて実務的だ。鍵のかかった扉を、決定ではなく遅れと呼ぶ種類の声だ。",
+          "船は岬に短い一音で答え、進み続ける。桟橋の鐘の綱は、まだ巻かれたままだ。誰も何も鳴らさない。"
+        ]
+      },
+      "next": "P00_02"
+    },
+    "P00_02": {
+      "bg": "dispatch",
+      "sfx": "phone",
+      "text": {
+        "en": [
+          "In the dispatch room, a pencil writes 23:41.",
+          "The hand that holds it has written this hour for nineteen years. The pencil does not hesitate. The boat left when the boat left.",
+          "The passenger line is still open. The pencil has not yet been asked to invent a boarding.",
+          "A telephone rings. The pencil stops.",
+          "The voice on the line is calm. It wants the public minute. It wants a name aboard. It says the boy walked on. The window is fogged. The dispatcher cannot check the pier from the chair.",
+          "Ink goes over the pencil. The book now says 23:47. The ink is darker than the night requires.",
+          "A name is added to the passenger line. WARD, ELI. ABOARD.",
+          "Mara Quinn blots the page once. She does not look at the pier. The window is fogged. That is the reason she gives herself. It is a good reason. It is not the only one.",
+          "The tide clock ticks as if time were a harbor rule and not a favor.",
+          "Mara knows Harlan's cadence. She has heard it on weather nights and on nights when a crate was late and the published minute was early only on paper.",
+          "She writes the name because a blank passenger line would start a search before dawn. She tells herself a search is kindness. The pencil, still visible under the ink if the lamp is tilted, does not agree.",
+          "She puts the carbon aside. Carbon keeps what the top sheet is willing to show, and what it is not."
+        ],
+        "ja": [
+          "通信室で、鉛筆が二十三時四十一分と書く。",
+          "その手は、十九年この時刻を書いてきた。鉛筆は迷わない。船は、出た時刻に出た。",
+          "乗客の行は、まだ開いている。鉛筆はまだ、乗船を作れとは言われていない。",
+          "電話が鳴る。鉛筆が止まる。",
+          "回線の声は落ち着いている。公表の一分を欲しがる。名簿に名を欲しがる。少年は乗った、と言う。窓は曇っている。通信士は椅子から桟橋を確かめられない。",
+          "鉛筆の上を、インクが渡る。帳簿は、二十三時四十七分になる。インクは、夜が必要とするより濃い。",
+          "乗客の行に、名前が足される。ウォード、イーライ。乗船。",
+          "マラ・クインは頁を一度押さえる。桟橋を見ない。窓が曇っている。自分にそう説明する。いい理由だ。理由は、それだけではない。",
+          "潮時計が刻む。時間が港の規則であって、好意ではないかのように。",
+          "マラはハーランの話し方を知っている。天候の夜にも、箱が遅れ、公表の一分が紙の上だけで早かった夜にも、聞いた。",
+          "乗客の行が空いていれば、夜明け前に捜索が始まる。だから名を書く。捜索は親切だ、と自分に言う。灯を傾ければインクの下に残る鉛筆は、同意しない。",
+          "カーボンを脇へ置く。カーボンは、表の紙が見せるつもりのものと、見せないつもりのものを、両方残す。"
+        ]
+      },
+      "next": "P00_03"
+    },
+    "P00_03": {
+      "bg": "black",
+      "bgm": "sad",
+      "text": {
+        "en": [
+          "At dawn a jacket is found on the rail.",
+          "The town is told the boy went over in the dark. The finding is typed. Sgt. Pell's hand is neat on the signature line. No witness signs beneath it.",
+          "The [[cold store]] is washed. The water from the washing runs between the boards and into the harbor, and no one writes that down.",
+          "The sister keeps the unused return half of a ticket she bought. The going half is not in the house. She is told it went with him.",
+          "Six years pass. The route is sold. A memorial bell is ordered for 11:47.",
+          "The far shore reports no boy. The company reports a completed sailing. Between those two reports the town chooses the one that can be posted.",
+          "Pell does not walk the cold store. The finding does not mention a door. A rail is easier to photograph.",
+          "Nell is fifteen when she learns that a return half can outlive the person it was meant to bring home.",
+          "On November 14, four people begin the same evening without knowing they are holding different pieces of the same six minutes."
+        ],
+        "ja": [
+          "夜明けに、手すりで上着が見つかる。",
+          "町は、少年が暗がりで落ちたと言われる。所見はタイプされる。署名の行に、ペル巡査部長の字はきれいだ。その下に署名する目撃者はいない。",
+          "[[cold store]]は洗われる。洗い水は板の隙間から港へ落ちる。それを書く者はいない。",
+          "妹は、自分で買った切符の、使われなかった帰り半分を残す。行きの半分は家にない。彼と一緒に行った、と言われる。",
+          "六年が過ぎる。航路は売られる。慰霊の鐘が、十一時四十七分に注文される。",
+          "向こう岸は、少年はいないと報告する。会社は、便は完了したと報告する。二つの報告のあいだで、町は掲示できるほうを選ぶ。",
+          "ペルは冷蔵室を歩かない。所見は扉に触れない。手すりのほうが写真にしやすい。",
+          "帰り半分が、家へ連れて帰るはずだった人より長く残ると、ネルが知るのは十五のときだ。",
+          "十一月十四日、四人は同じ夕方を始める。同じ六分の、違う欠片を持っているとは知らずに。"
+        ]
+      },
+      "next": "P00_04"
+    },
+    "P00_04": {
+      "bg": "office",
+      "bgm": "calm",
+      "place": {
+        "en": "Harbor office · 18:00",
+        "ja": "港事務所・十八時"
+      },
+      "cast": [
+        "rowan"
+      ],
+      "text": {
+        "en": [
+          "Rowan Hale lays the memorial order on the desk. Keep the pier quiet. Keep the Pike family visible and unbothered.",
+          "The paper is one page. He reads it twice. The second reading is where a missing sentence usually shows itself. Tonight there is no missing sentence. There is a request wearing the coat of an instruction.",
+          "The old Ward file is in the drawer. He does not open it yet. One thing at a time is not caution. It is how he keeps a night from becoming a story too early.",
+          "The harbor office smells of damp wool and carbon paper. Rowan's notebook is new enough that the first page still has no harbor on it.",
+          "He copies the memorial hour and the places he is meant to be seen. Being seen is part of the order. He writes that too, in smaller letters.",
+          "Outside, the first memorial rope is already going up. New fiber on old posts. The town likes a ceremony that can be finished before questions arrive."
+        ],
+        "ja": [
+          "ローワン・ヘイルは、慰霊の指示書を机に置く。桟橋を静かに。パイク家を人目につかせ、煩わせない。",
+          "紙は一枚だ。二度読む。抜けている一文は、たいてい二度目に姿を見せる。今夜、抜けた文はない。指示の上着を着た依頼がある。",
+          "古いウォードの一件は引き出しにある。まだ開けない。一度に一つ、は用心ではない。夜が早すぎる物語になるのを、彼が止めるやり方だ。",
+          "港事務所は濡れた毛とカーボン紙の匂いがする。ローワンの手帳は新しく、最初の頁にはまだ港がない。",
+          "慰霊の時刻と、見えていろと言われた場所を写す。見えることも指示の一部だ。それも、小さい字で書く。",
+          "外では、最初の慰霊の綱がもう上がっている。古い杭に、新しい繊維。町は、質問が着く前に終えられる式を好む。"
+        ]
+      },
+      "next": "P00_05"
+    },
+    "P00_05": {
+      "bg": "bakery",
+      "cast": [
+        "nell"
+      ],
+      "place": {
+        "en": "Bell & Salt · 18:00",
+        "ja": "ベル＆ソルト・十八時"
+      },
+      "text": {
+        "en": [
+          "Nell Ward slits a donated book for wrapping paper. The library sends unsold books in flour sacks. Fish needs paper. Grief does not get a quieter hour.",
+          "A stub falls out.",
+          "[[sailing 1147]]. The number is printed. The punch is clean. No hole.",
+          "She knows the return half in her drawer. She has kept it for six years. She has never held the going half. Until the book opened.",
+          "The flour sack leaves a pale print on the counter. Nell brushes it away and does not brush the stub away with it.",
+          "Ivy asks if the library has started sending rubbish. Nell says yes, because yes is shorter than the truth and the rolls are burning at the edges of her attention.",
+          "She puts the stub in the pocket of her apron and keeps serving. The customer asks for brown bread. She hears the request. She also hears the absence of a hole."
+        ],
+        "ja": [
+          "ネル・ウォードは、寄付の本を包装紙にするために切る。図書館は売れ残りを粉袋でよこす。魚には紙が要る。喪に、もっと静かな時間は来ない。",
+          "半券が落ちる。",
+          "[[sailing 1147]]。番号は印刷されている。パンチはきれいだ。穴がない。",
+          "引き出しの帰り半分を知っている。六年、持っていた。行きの半分は、持ったことがない。本が開くまで。",
+          "粉袋がカウンターに白い跡を残す。ネルは払い、半券は一緒に払わない。",
+          "アイビーが、図書館はごみを送り始めたのかと聞く。ネルははいと言う。はいのほうが真実より短く、ロールが注意の端で焦げかけているからだ。",
+          "エプロンのポケットに入れ、接客を続ける。客は黒パンを頼む。頼みは聞こえる。穴がないことも、聞こえる。"
+        ]
+      },
+      "next": "P00_06"
+    },
+    "P00_06": {
+      "bg": "dispatch",
+      "cast": [
+        "mara"
+      ],
+      "place": {
+        "en": "Dispatch room · 18:00",
+        "ja": "通信室・十八時"
+      },
+      "text": {
+        "en": [
+          "Mara Quinn is asked to read the log aloud at the memorial.",
+          "The request arrives as courtesy. Courtesy, in this town, is how an order learns to sit down.",
+          "The book is on the shelf. The public line is clean enough to read in a crowd. The carbon is in the drawer she has not opened in six years.",
+          "The dispatch room has been half a museum for six years. The instruments still work. The silence around them is newer.",
+          "Mara sets two cups out of habit, then puts one back. Pike will not stay for tea. He never stayed for the part that came after the writing.",
+          "The tide clock above it is never six minutes wrong. Mara looks at the clock, then at the drawer, and does not touch either."
+        ],
+        "ja": [
+          "マラ・クインは、慰霊で帳簿を読み上げるよう頼まれる。",
+          "頼みは、礼儀として届く。この町で礼儀とは、命令が座り方を覚えるやり方だ。",
+          "帳簿は棚にある。公表の行は、人混みで読むには十分きれいだ。カーボンは、六年開けていない引き出しにある。",
+          "通信室は六年、半分は博物館だ。器具はまだ動く。そのまわりの沈黙のほうが新しい。",
+          "マラは習慣でカップを二つ出し、一つ戻す。パイクは茶のために残らない。書いたあとに来る部分のために残ったことは、一度もない。",
+          "その上の潮時計は、六分狂ったことがない。マラは時計を見て、引き出しを見て、どちらにも触れない。"
+        ]
+      },
+      "next": "P00_07"
+    },
+    "P00_07": {
+      "bg": "booth",
+      "cast": [
+        "cass"
+      ],
+      "place": {
+        "en": "Marrow FM · 18:00",
+        "ja": "マロウFM・十八時"
+      },
+      "text": {
+        "en": [
+          "Cass Renner finds a drive in the station mailbox. No note. One file.",
+          "June Adler has written on a slip: FOUND IN BOX. DO NOT AIR. June writes like an engineer. She does not write like a person asking for a favor.",
+          "Harbor sound. A horn. Six minutes later, a splash.",
+          "The splash is not at 11:47. Cass plays the horn twice, not because she doubts her ears, but because a memorial week is full of people who want a sound to mean something convenient.",
+          "The booth glass holds her reflection and the pier lights behind it. Cass turns the headphones until the horn sits in the center of her hearing.",
+          "June does not explain where the box came from. Cass does not ask yet. A source that arrives unsigned is still a source if the sound is real.",
+          "She writes the order of the sounds before she writes any meaning. Meaning can wait. Order cannot."
+        ],
+        "ja": [
+          "キャス・レナーは、局の郵便受けにドライブを見つける。メモはない。ファイルが一つ。",
+          "ジューン・アドラーの紙がある。箱で発見。流すな。ジューンは技師の書き方をする。頼みごとの書き方はしない。",
+          "港の音。汽笛。六分後、水音。",
+          "水音は、十一時四十七分ではない。キャスは汽笛を二度聞く。耳を疑うからではない。慰霊の週には、都合のいい意味を音に着せたい人が多い。",
+          "ブースの硝子に、自分の影と、その後ろの桟橋の灯が残る。キャスはヘッドホンを回し、汽笛を聴覚の中央に置く。",
+          "ジューンは箱の出所を説明しない。キャスはまだ聞かない。署名なしで届いた出所も、音が本物なら出所だ。",
+          "意味を書く前に、音の順を書く。意味は待てる。順は待てない。"
+        ]
+      },
+      "next": "P00_END"
+    },
+    "P00_END": {
+      "text": {
+        "en": [
+          "18:06. The town clock and the ferry clock do not agree. They have not agreed for six years.",
+          "On the pier the rope is new. In four rooms, four people have already touched a piece of the old night.",
+          "None of them has the whole six minutes. Each of them has something that will not fit the published hour.",
+          "The evening starts."
+        ],
+        "ja": [
+          "十八時六分。町の時計と船の時計は合わない。六年、合っていない。",
+          "桟橋の綱は新しい。四つの部屋で、四人はすでに、古い夜の欠片に触れている。",
+          "誰も六分の全部は持っていない。それぞれが、公表の時間に収まらないものを持っている。",
+          "夕方が始まる。"
+        ]
+      },
+      "end": true
+    }
+  }
+}

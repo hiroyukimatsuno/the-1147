@@ -1,0 +1,279 @@
+{
+  "id": "A19",
+  "protagonist": "A",
+  "hour": 19,
+  "title": {
+    "en": "The window",
+    "ja": "窓口"
+  },
+  "summary": {
+    "en": "Ned Pike is selling memorial cards. Rowan asks about a punch.",
+    "ja": "ネッド・パイクは慰霊カードを売っている。ローワンはパンチのことを聞く。"
+  },
+  "start": "A19_01",
+  "nodes": {
+    "A19_01": {
+      "bg": "window",
+      "bgm": "tense",
+      "cast": [
+        "rowan",
+        "ned"
+      ],
+      "place": {
+        "en": "Ticket window",
+        "ja": "切符窓口"
+      },
+      "text": {
+        "en": [
+          "Ned Pike has a stack of memorial cards and a punch that still works. He demonstrates it on a blank, cheerful as a shopkeeper.",
+          "The blank comes out with a clean hole. Ned holds it up as if a working tool were a character reference.",
+          "\"Constable. Come to keep us decent?\"",
+          "Rowan looks at the punch, then at Ned's hands. They are clean. The window ledge is not. Old ticket dust sits in the groove where stubs used to slide.",
+          "Memorial cards smell of fresh ink. The punch smells of oil. Ned wants both smells to stand for a town that has moved on.",
+          "Rowan buys nothing yet. Buying would make him a customer, and a customer is easier to dismiss than a constable.",
+          "Behind the glass, the old sailing board is gone. In its place is a card that says the route will be offered after the bell."
+        ],
+        "ja": [
+          "ネッド・パイクには慰霊カードの束と、まだ動くパンチがある。白紙で実演する。店主のように陽気だ。",
+          "白紙にはきれいな穴が開く。ネッドは、動く道具が人物証明であるかのように掲げる。",
+          "「巡査。おれたちを行儀よくしに来たのか」",
+          "ローワンはパンチを見て、ネッドの手を見る。手はきれいだ。窓口の縁は、そうではない。半券が滑っていた溝に、古い切符の粉が残っている。",
+          "慰霊カードは新しいインクの匂いがする。パンチは油の匂いがする。ネッドは両方の匂いに、前へ進んだ町を代表させたい。",
+          "ローワンはまだ何も買わない。買えば客になる。客は、巡査より退けやすい。",
+          "硝子の向こうから、古い出港の掲示は消えている。代わりに、鐘のあとで航路を出す、というカードがある。"
+        ]
+      },
+      "next": "A19_02"
+    },
+    "A19_02": {
+      "if": "B18.toldIvy",
+      "then": "A19_03",
+      "else": "A19_04"
+    },
+    "A19_03": {
+      "text": {
+        "en": [
+          "Ivy Bell crossed the street ten minutes ago and said, without being asked, that Eli bought rolls and meant to eat them on the far side.",
+          "She also said Ned was on the window that night. Rowan keeps both sentences. He spends only one.",
+          "Ivy's sentence about rolls is domestic. Domestic facts are harder to laugh off on a pier.",
+          "Rowan does not write Eli's appetite into the question he is about to ask. Appetite is not a punch.",
+          "Rowan does not mention Ivy. He mentions the punch."
+        ],
+        "ja": [
+          "十分前、アイビー・ベルが通りを渡り、聞かれていないのに言った。イーライはロールを買い、向こう岸で食べるつもりだった。",
+          "あの夜、窓口にいたのはネッドだとも言った。ローワンは両方の文を残す。使うのは一つだけだ。",
+          "ロールについてのアイビーの文は家庭的だ。家庭的な事実は、桟橋で笑い飛ばしにくい。",
+          "ローワンは、これからする質問にイーライの食欲を書かない。食欲はパンチではない。",
+          "ローワンはアイビーの名を出さない。パンチの話をする。"
+        ]
+      },
+      "next": "A19_05"
+    },
+    "A19_04": {
+      "text": {
+        "en": [
+          "No one has given Rowan a ticket. He has only the file and the cancelled advisory.",
+          "The cancelled time sits in the notebook under the memorial order. It is not an accusation. It is a narrow place to stand.",
+          "Without a ticket in someone else's hand, he has to keep the question smaller than the suspicion.",
+          "Small questions are not weak. They are the ones a smiling man answers before he has chosen a larger lie.",
+          "It is enough to ask a narrow question."
+        ],
+        "ja": [
+          "誰もローワンに切符を渡していない。手元にあるのは一件と、解除された注意報だけだ。",
+          "解除の時刻は、手帳の慰霊指示の下にある。告発ではない。狭く立てる場所だ。",
+          "他人の手に切符がなければ、問いは疑いより小さく保たなければならない。",
+          "小さい問いは弱くない。笑う男が、より大きな嘘を選ぶ前に答えてしまう問いだ。",
+          "狭い質問をするには、それで足りる。"
+        ]
+      },
+      "next": "A19_05"
+    },
+    "A19_05": {
+      "text": {
+        "en": [
+          "\"On sailing 1147,\" Rowan says, \"did every passenger get a punched ticket?\"",
+          "Ned smiles. \"If they boarded.\"",
+          "Ned's if they boarded is neat enough to hang beside the memorial cards.",
+          "Rowan watches the punch, not the mouth. Hands tell him whether a sentence is finished.",
+          "The answer is shaped like a door that opens only one way. Rowan writes the smile down as behavior, not as fact."
+        ],
+        "ja": [
+          "「便1147で」とローワンは言う。「乗った客は全員、パンチされた切符を持っていたか」",
+          "ネッドは笑う。「乗ったならな」",
+          "ネッドの乗ったなら、は、慰霊カードの横に掛けられるほど整っている。",
+          "ローワンは口ではなくパンチを見る。文が終わったかどうかは、手が教える。",
+          "答えは、一方にしか開かない扉の形をしている。ローワンは笑みを、事実ではなく態度として書く。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Press him on the early horn",
+            "ja": "早い汽笛を問い詰める"
+          },
+          "next": "A19_06",
+          "set": {
+            "A19.pressedNed": true
+          }
+        },
+        {
+          "text": {
+            "en": "Leave with the smile",
+            "ja": "笑顔のまま離れる"
+          },
+          "next": "A19_07",
+          "set": {
+            "A19.pressedNed": false
+          }
+        }
+      ]
+    },
+    "A19_06": {
+      "text": {
+        "en": [
+          "\"The advisory was cancelled at 23:20. Why would a boat leave before 23:47?\"",
+          "Ned's smile stays. His hand covers the punch.",
+          "\"Ask the captain. I sold cards.\"",
+          "He does not say he sold tickets. Rowan notices the smaller noun and writes it.",
+          "The cancelled advisory is a public fact. Ned cannot call the weather a rumor.",
+          "When the hand covers the punch, Rowan writes COVERED. He does not write guilty.",
+          "It is not an answer. It is a direction. Rowan writes both."
+        ],
+        "ja": [
+          "「注意報は二十三時二十分に解除された。なぜ船が二十三時四十七分より前に出る」",
+          "ネッドの笑みは残る。手がパンチを覆う。",
+          "「船長に聞け。おれはカードを売ってた」",
+          "切符を売ったとは言わない。ローワンは、より小さい名詞に気づき、書く。",
+          "解除された注意報は公の事実だ。ネッドは天気を噂とは呼べない。",
+          "手がパンチを覆うと、ローワンは覆った、と書く。有罪とは書かない。",
+          "答えではない。方向だ。ローワンは両方書く。"
+        ]
+      },
+      "next": "A19_08"
+    },
+    "A19_07": {
+      "text": {
+        "en": [
+          "Rowan buys a memorial card he does not want. Ned punches it, neat and late.",
+          "\"See?\" Ned says. \"Still works.\"",
+          "A punched card proves only that a punch still works.",
+          "The memorial card is cheap. The demonstration is not. Ned wants the constable to leave with a hole in paper and no hole in the story.",
+          "Rowan leaves the card where a tourist would forget it. Ned's decision not to pick it up is also a kind of tidiness.",
+          "Rowan pays and leaves the card on the ledge. Ned does not pick it up."
+        ],
+        "ja": [
+          "ローワンは欲しくない慰霊カードを買う。ネッドはそれを、きれいに、遅れてパンチする。",
+          "「ほら」とネッドは言う。「まだ動く」",
+          "パンチされたカードが証明するのは、パンチがまだ動くことだけだ。",
+          "慰霊カードは安い。実演は安くない。ネッドは、紙に穴があり話に穴がない状態で巡査に去ってほしい。",
+          "ローワンは、観光客が忘れる場所にカードを残す。ネッドが拾わないことも、整頓の一種だ。",
+          "ローワンは払い、カードを縁に残す。ネッドは拾わない。"
+        ]
+      },
+      "next": "A19_08"
+    },
+    "A19_08": {
+      "bg": "pier_night",
+      "cast": [
+        "rowan",
+        "pike"
+      ],
+      "text": {
+        "en": [
+          "Harlan Pike is measuring rope for the bell. He greets Rowan by rank.",
+          "The rope is new. Pike runs it through his hands as if length were a moral quality.",
+          "\"If my nephew said something foolish, he is tired. Tonight matters to the town.\"",
+          "Pike measures rope the way some men measure loyalty: by length, and by whether it holds when pulled.",
+          "The volunteers step back without being asked. Rank still clears a small circle on this pier.",
+          "Rowan has not told Pike what Ned said. Pike has supplied the nephew anyway."
+        ],
+        "ja": [
+          "ハーラン・パイクが鐘のための綱を測っている。階級でローワンに挨拶する。",
+          "綱は新しい。パイクは、長さが道徳であるかのように手を通す。",
+          "「甥が愚かなことを言ったなら、疲れているのだ。今夜は町にとって大事だ」",
+          "パイクは綱を、ある種の男が忠誠を測るように測る。長さで、そして引いたときに持つかどうかで。",
+          "手伝いは頼まれずに下がる。この桟橋では、階級がまだ小さな円を空ける。",
+          "ローワンは、ネッドが何を言ったかをパイクに伝えていない。パイクは、それでも甥を出した。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Accuse Pike of changing the log",
+            "ja": "帳簿を変えたとパイクを責める"
+          },
+          "next": "A19_BE1"
+        },
+        {
+          "text": {
+            "en": "Ask only for the captain's hour",
+            "ja": "船長の時間だけ聞く"
+          },
+          "next": "A19_09"
+        }
+      ]
+    },
+    "A19_09": {
+      "text": {
+        "en": [
+          "Pike says Tom Rusk will be aboard from twenty hundred, checking lines.",
+          "\"Ask him about weather. Captains like weather. It does not accuse anyone.\"",
+          "Twenty hundred is a clean hour. Pike likes clean hours. They arrive looking like cooperation.",
+          "Rowan writes TOM 20:00 and does not write the advice about weather.",
+          "Rowan thanks him for the hour and not for the advice. Advice from an owner is still an owner speaking."
+        ],
+        "ja": [
+          "パイクは、トム・ラスクが二十時から船にいて綱を見ると言う。",
+          "「天気を聞け。船長は天気が好きだ。誰も責めない」",
+          "二十時はきれいな時刻だ。パイクはきれいな時刻が好きだ。協力の顔をして着く。",
+          "ローワンはトム二十時と書き、天気についての助言は書かない。",
+          "ローワンは時間に礼を言い、助言には言わない。持ち主の助言は、まだ持ち主の言葉だ。"
+        ]
+      },
+      "next": "A19_END"
+    },
+    "A19_BE1": {
+      "bgm": "tense",
+      "text": {
+        "en": [
+          "Rowan says the log was changed. He has no page in his hand.",
+          "Pike listens, then calls the harbor office while Rowan is still standing there. The memorial order is rewritten in one sentence: Constable Hale is to remain off the pier until the bell.",
+          "Volunteers hear the new sentence before Rowan does. The pier becomes a place he is not allowed to finish walking.",
+          "The new order arrives faster than any boat. Paper moves well in this town when the company wants it to.",
+          "Rowan still has the notebook. A notebook that cannot be opened on the pier is only a private weight.",
+          "A true sentence, spoken without the paper that makes it usable, becomes a charge against the speaker."
+        ],
+        "ja": [
+          "ローワンは帳簿が変えられたと言う。手に頁はない。",
+          "パイクは聞き、ローワンがまだそこに立っているうちに港事務所へ電話する。慰霊の指示は一文に書き換えられる。ヘイル巡査は鐘まで桟橋に上がるな。",
+          "手伝いのほうが、ローワンより先に新しい一文を聞く。桟橋は、歩き終えられない場所になる。",
+          "新しい指示は、どの船より早く届く。会社が望めば、この町で紙はよく動く。",
+          "ローワンにはまだ手帳がある。桟橋で開けない手帳は、私的な重さでしかない。",
+          "使える紙のないまま口にされた真実の文は、話した者への咎になる。"
+        ]
+      },
+      "badEnd": true,
+      "hint": {
+        "en": "Do not accuse a log without the page that disagrees with it.",
+        "ja": "食い違う頁なしに、帳簿を責めてはいけない。"
+      }
+    },
+    "A19_END": {
+      "text": {
+        "en": [
+          "19:48. The Star shows a single cabin light.",
+          "Rowan puts the unpunched question in the notebook under the cancelled advisory. Two times. One boat.",
+          "The cabin light is small. A man who is about to be asked about weather will see the uniform coming and decide how much of the night he still works for.",
+          "The captain's hour is twenty hundred. Until then the notebook has to be enough."
+        ],
+        "ja": [
+          "十九時四十八分。スターに船室の灯が一つ点く。",
+          "ローワンは穴のない問いを、解除された注意報の下に書く。時刻が二つ。船は一艘。",
+          "船室の灯は小さい。これから天候を聞かれる男は、制服が来るのを見て、まだ夜のどこまで働いているかを決める。",
+          "船長の時間は二十時だ。それまで、手帳で足りなければならない。"
+        ]
+      },
+      "end": true
+    }
+  }
+}

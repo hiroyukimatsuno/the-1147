@@ -1,0 +1,256 @@
+{
+  "id": "D19",
+  "protagonist": "D",
+  "hour": 19,
+  "title": {
+    "en": "Match the horn",
+    "ja": "汽笛を合わせる"
+  },
+  "summary": {
+    "en": "Cass tries to pin the recording to a public time.",
+    "ja": "キャスは録音を、公の時刻に留めようとする。"
+  },
+  "start": "D19_01",
+  "after": [
+    "C19"
+  ],
+  "nodes": {
+    "D19_01": {
+      "bg": "booth",
+      "bgm": "radio",
+      "cast": [
+        "cass"
+      ],
+      "place": {
+        "en": "Marrow FM",
+        "ja": "マロウFM"
+      },
+      "text": {
+        "en": [
+          "June spreads the harbor's public horn schedule on the desk. The point horn sounds a test at 19:00 and a night mark at 23:00. On sailing nights it also answers the ferry.",
+          "Cass checks the clock against the schedule. The test at 19:00 is still ahead. A test is not the sound on the clip.",
+          "The public schedule is a clean sheet. Clean sheets are useful. They tell you what the harbor is willing to admit a horn can be.",
+          "Cass copies the test time and the night mark. Neither is 23:41. The clip, if she still has it, will have to disagree with paper or remain weather.",
+          "\"If your horn is the ferry's answer,\" June says, \"the log should show a departure.\""
+        ],
+        "ja": [
+          "ジューンが港の公表汽笛時刻を机に広げる。岬の汽笛は十九時に試し、二十三時に夜の印を鳴らす。出港の夜は、船にも答える。",
+          "キャスは時計を時刻表に合わせる。十九時の試しは、まだ先にある。試しは、クリップの音ではない。",
+          "公表の時刻表はきれいな紙だ。きれいな紙は使える。港が、汽笛について認めてよいことを教える。",
+          "キャスは試しの時刻と夜の印を写す。どちらも二十三時四十一分ではない。クリップがまだあるなら、紙と食い違うか、天気のまま残るかだ。",
+          "「その汽笛が船への返事なら」とジューンは言う。「帳簿に出港があるはず」"
+        ]
+      },
+      "next": "D19_02"
+    },
+    "D19_02": {
+      "if": "C19.heardClip",
+      "then": "D19_03",
+      "else": "D19_04"
+    },
+    "D19_03": {
+      "text": {
+        "en": [
+          "Mara did not give Cass a number. She gave her a silence after the horn. Cass trusts that silence more than a comment.",
+          "\"She knew the cough,\" Cass says. \"That is not proof. It is a direction.\"",
+          "Mara's silence after the horn was longer than politeness. Cass writes that as observation, not as a quote. Quotes can be denied. Observations can be checked.",
+          "June writes DIRECTION on the rundown and does not underline it."
+        ],
+        "ja": [
+          "マラはキャスに数字を渡さなかった。汽笛のあとの沈黙を渡した。キャスはコメントより、その沈黙を信じる。",
+          "「あの咳を知っていた」とキャスは言う。「証明ではない。方向だ」",
+          "汽笛のあとのマラの沈黙は、礼儀より長かった。キャスはそれを引用ではなく観察として書く。引用は否定できる。観察は確かめられる。",
+          "ジューンは進行表に方向と書き、線は引かない。"
+        ]
+      },
+      "next": "D19_05"
+    },
+    "D19_04": {
+      "text": {
+        "en": [
+          "Cass has not put the sound in Mara's room. She will have to match it with paper.",
+          "Paper is slower than a face. It is also harder to deny later.",
+          "Paper is slower. Cass accepts the slowness. A memorial night is long enough for a slow match if she does not spend the sound early."
+        ],
+        "ja": [
+          "キャスはその音をマラの部屋へ持っていない。紙で合わせるしかない。",
+          "紙は顔より遅い。あとから否定するのも、より難しい。",
+          "紙は遅い。キャスはその遅さを受け入れる。音を早く使わなければ、慰霊の夜は遅い一致に足りる長さだ。"
+        ]
+      },
+      "next": "D19_05"
+    },
+    "D19_05": {
+      "if": "D18.keptClip",
+      "then": "D19_06",
+      "else": "D19_08"
+    },
+    "D19_06": {
+      "if": "C18.openedLog",
+      "then": "D19_07",
+      "else": "D19_08"
+    },
+    "D19_07": {
+      "set": {
+        "D19.matchedHorn": true
+      },
+      "text": {
+        "en": [
+          "The public log, which Mara has left on the dispatch shelf for the memorial, says 23:47. The horn interval on the clip does not.",
+          "June times the fog bell. Six minutes short of the published leaving.",
+          "Cass writes the two times side by side. She does not write a cause. A match is not a motive.",
+          "The public log says 23:47 because that is what a memorial is allowed to read. June's timing does not care what a memorial is allowed to read.",
+          "Cass writes both times and leaves a blank where a cause would go. Cause is a later hour. Match is this one.",
+          "Cass writes MATCH on the rundown and does not celebrate. A match is only a door."
+        ],
+        "ja": [
+          "慰霊のためにマラが通信室の棚へ出した公表帳簿は、二十三時四十七分と言う。クリップの汽笛の間隔は、そう言わない。",
+          "ジューンが霧鐘を計る。公表の出港より六分短い。",
+          "キャスは二つの時刻を並べて書く。原因は書かない。一致は動機ではない。",
+          "公表の帳簿が二十三時四十七分と言うのは、慰霊が読んでよいのがそれだからだ。ジューンの計測は、慰霊が読んでよいことを気にしない。",
+          "キャスは両方の時刻を書き、原因が入る場所を空ける。原因はあとの時間だ。一致は、この時間だ。",
+          "キャスは進行表に一致と書き、祝わない。一致は扉でしかない。"
+        ]
+      },
+      "next": "D19_09"
+    },
+    "D19_08": {
+      "set": {
+        "D19.matchedHorn": false
+      },
+      "text": {
+        "en": [
+          "Without the clip, or without a log she is allowed to time against, the horn remains a rumor with good acoustics.",
+          "June can still hear the interval in her head. A head is not a rundown.",
+          "Without a clip or without a log she can time against, Cass cannot put MATCH on the rundown. She writes UNMATCHED and does not dress the word up.",
+          "An unmatched horn can still be true. It cannot yet be spent.",
+          "Cass keeps the rundown blank where the minute should be."
+        ],
+        "ja": [
+          "クリップがないか、合わせてよい帳簿がないとき、汽笛は音響のいい噂のまま残る。",
+          "ジューンはまだ間隔を頭で聞ける。頭は進行表ではない。",
+          "クリップがないか、合わせてよい帳簿がないとき、キャスは進行表に一致とは書けない。不一致と書き、その語を飾らない。",
+          "一致しない汽笛も、真実ではありうる。まだ使えないだけだ。",
+          "キャスは、時刻が入るべき場所を進行表で空けておく。"
+        ]
+      },
+      "next": "D19_09"
+    },
+    "D19_09": {
+      "text": {
+        "en": [
+          "The station owner calls. Pike Line has asked whether Night Signal will mention \"old accidents.\"",
+          "The owner uses the company's phrase. Cass writes the phrase down and does not adopt it.",
+          "Old accidents is a phrase that makes a death into weather. Cass writes it in quotation marks so she will not start saying it by mistake.",
+          "The owner wants a promise. Promises are how stations stay open. Cass has to decide whether open is the same as honest.",
+          "Cass can promise a soft memorial. She can also refuse to promise."
+        ],
+        "ja": [
+          "局の持ち主が電話する。パイク・ラインが、ナイト・シグナルは「古い事故」に触れるのかと聞いた。",
+          "持ち主は会社の言い方を使う。キャスはその言い方を書き、採用しない。",
+          "古い事故、は、死を天気にする言い方だ。キャスは引用符を付けて書く。間違って口にしないために。",
+          "持ち主は約束を欲しがる。約束は、局が開いたままいるやり方だ。キャスは、開いていることと正直であることが同じかを決めなければならない。",
+          "キャスは柔らかい慰霊を約束できる。約束を拒むこともできる。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Confront Pike on the phone",
+            "ja": "電話でパイクに詰め寄る"
+          },
+          "next": "D19_BE1"
+        },
+        {
+          "text": {
+            "en": "Promise only the bell time",
+            "ja": "鐘の時刻だけ約束する"
+          },
+          "next": "D19_10"
+        }
+      ]
+    },
+    "D19_10": {
+      "text": {
+        "en": [
+          "\"We will mark 11:47,\" Cass says. \"That is the published time.\"",
+          "She does not say it is the true one.",
+          "Published time is a phrase the owner can repeat to Pike Line. Cass lets him have the phrase. She keeps the question.",
+          "The owner accepts the sentence because it sounds like cooperation. Cass lets it sound that way."
+        ],
+        "ja": [
+          "「十一時四十七分を記します」とキャスは言う。「公表の時刻です」",
+          "それが本当の時刻だとは言わない。",
+          "公表の時刻、は、持ち主がパイク・ラインに繰り返せる言い方だ。キャスはその言い方を渡し、問いは残す。",
+          "持ち主はその文を受け入れる。協力に聞こえるからだ。キャスは、そう聞こえるままにする。"
+        ]
+      },
+      "next": "D19_END"
+    },
+    "D19_BE1": {
+      "bgm": "tense",
+      "text": {
+        "en": [
+          "Cass tells Pike she has harbor sound that breaks his minute.",
+          "He thanks her for the warning. By twenty hundred the owner has the booth key and a lawyer's letter.",
+          "June is told the booth is closed for maintenance. Maintenance, tonight, means silence.",
+          "Pike's thanks arrives before the lawyer's letter. Thanks is the first lock.",
+          "June tapes a blank sheet to the glass. Blank is what maintenance looks like when the company is finished being polite.",
+          "The clip, if it still exists, is now a private possession in a building she cannot enter."
+        ],
+        "ja": [
+          "キャスはパイクに、彼の時刻を崩す港の音があると告げる。",
+          "彼は警告に礼を言う。二十時までに、持ち主はブースの鍵と弁護士の手紙を持つ。",
+          "ジューンは、ブースは保守のため閉じると言われる。今夜の保守とは、沈黙のことだ。",
+          "パイクの礼は、弁護士の手紙より先に着く。礼は最初の錠だ。",
+          "ジューンが硝子に白紙を貼る。会社が礼儀を終えたとき、保守は白紙の顔をする。",
+          "クリップがまだ存在するなら、それは彼女の入れない建物の私物になった。"
+        ]
+      },
+      "badEnd": true,
+      "hint": {
+        "en": "Tell the man who needs the minute kept that you can break it, and he will break your hour instead.",
+        "ja": "時刻を守りたい男に、崩せると告げれば、代わりにあなたの時間が崩される。"
+      }
+    },
+    "D19_END": {
+      "if": "B19.metCass",
+      "then": "D19_END2",
+      "else": "D19_END3"
+    },
+    "D19_END2": {
+      "text": {
+        "en": [
+          "19:57. Nell's number is on the rundown now. 1147, unpunched.",
+          "Cass does not call her. Not until the horn has a minute she can defend.",
+          "Nell's number stays off the air. Cass writes SISTER beside it and then crosses out SISTER. A relationship is not a segment either.",
+          "A sister's sentence is not a broadcast. Cass leaves it where Nell put it: off the air."
+        ],
+        "ja": [
+          "十九時五十七分。進行表にネルの番号がある。1147、穴なし。",
+          "キャスはかけない。汽笛に、守れる時刻がつくまで。",
+          "ネルの番号は電波の外に残る。キャスはその横に妹と書き、妹を消す。関係もコーナーではない。",
+          "妹の文は放送ではない。キャスは、ネルが置いた場所に残す。電波の外に。"
+        ]
+      },
+      "end": true
+    },
+    "D19_END3": {
+      "text": {
+        "en": [
+          "19:57. The pier is only lights from this height.",
+          "Cass writes HOLD CLIP in the margin, whether she still has it or not.",
+          "From the booth the pier is only lights. Lights cannot tell her whether a sister spoke. The rundown will have to wait for paper, not for rumor.",
+          "If the clip is gone, the margin still remembers that there was something to hold."
+        ],
+        "ja": [
+          "十九時五十七分。この高さから、桟橋は灯でしかない。",
+          "キャスは余白にクリップ保留と書く。まだ持っているかどうかにかかわらず。",
+          "ブースから、桟橋は灯でしかない。灯は、妹が話したかどうかを教えない。進行表は噂ではなく、紙を待たなければならない。",
+          "クリップがなくても、余白は、保留すべきものがあったことを覚えている。"
+        ]
+      },
+      "end": true
+    }
+  }
+}

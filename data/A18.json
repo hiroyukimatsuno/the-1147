@@ -1,0 +1,320 @@
+{
+  "id": "A18",
+  "protagonist": "A",
+  "hour": 18,
+  "title": {
+    "en": "One thing at a time",
+    "ja": "一度に一つ"
+  },
+  "summary": {
+    "en": "Rowan is told to keep the memorial quiet. The pier is already not quiet.",
+    "ja": "ローワンは慰霊を静かに保てと言われる。桟橋は、すでに静かではない。"
+  },
+  "start": "A18_01",
+  "tips": {
+    "memorial order": {
+      "en": "Tonight's instruction from the harbor office: keep the pier orderly and do not reopen the Ward finding.",
+      "ja": "今夜の港事務所の指示。桟橋を静かに保ち、ウォードの件を蒸し返さないこと。"
+    }
+  },
+  "nodes": {
+    "A18_01": {
+      "bg": "office",
+      "bgm": "calm",
+      "cast": [
+        "rowan"
+      ],
+      "place": {
+        "en": "Harbor office",
+        "ja": "港事務所"
+      },
+      "text": {
+        "en": [
+          "The [[memorial order]] is one page. Rowan reads it twice, because the second reading is where the missing sentence usually is.",
+          "There is no missing sentence. There is only a request dressed as an instruction. Harlan Pike wants the bell at 11:47 and no questions before it.",
+          "The carbon copy of the order smells of the company office, not the harbor. Rowan notices that and does not write it down. Smell is not a fact he can use yet.",
+          "A second sheet lists the patrol: ticket window, bakery corner, working pier, dispatch stair. The cold store is not on the list. A locked room that is not on a list is still a room.",
+          "The office stove ticks as it cools. Rowan prefers a room that is slightly too cold. Warm rooms make people talk before the facts arrive.",
+          "He notes the Pike watermark on the second sheet. A harbor order printed on company paper is still an order. It is also a return address.",
+          "He puts the old Ward file on the desk and does not open it. One thing at a time."
+        ],
+        "ja": [
+          "[[memorial order]]は一枚だ。ローワンは二度読む。抜けている一文は、たいてい二度目に見つかる。",
+          "抜けた文はない。指示の顔をした依頼があるだけだ。ハーラン・パイクは、十一時四十七分の鐘と、その前に質問がないことを望んでいる。",
+          "指示書の写しは、港ではなく会社の事務所の匂いがする。ローワンはそれに気づき、書かない。匂いは、まだ使える事実ではない。",
+          "二枚目に巡回がある。切符窓口、パン屋の角、作業桟橋、通信室の階段。冷蔵室は一覧にない。一覧にない鍵付きの部屋も、部屋だ。",
+          "事務所のストーブが冷めるときに鳴る。ローワンは、少し寒すぎる部屋を好む。暖かい部屋は、事実が着く前に人をしゃべらせる。",
+          "二枚目にパイクの透かしがある。会社の紙に刷られた港の指示も、指示だ。返送先でもある。",
+          "古いウォードの一件を机に置き、開けない。一度に一つ。"
+        ]
+      },
+      "next": "A18_02"
+    },
+    "A18_02": {
+      "text": {
+        "en": [
+          "The radio on the shelf mutters weather. Wind after ten. No storm worth an early sailing.",
+          "Rowan writes the forecast under the order. Weather is a fact the office is willing to keep.",
+          "The weather voice is bored. Bored weather is usually honest. Rowan writes the wind time and underlines after ten, not before.",
+          "If he walks now, the file waits in a drawer that other people can open. If he reads now, the pier fills with people who will later say they saw nothing.",
+          "The file and the pier are both waiting. He has to choose which one the first hour belongs to."
+        ],
+        "ja": [
+          "棚の無線が天気をつぶやく。十時過ぎから風。早出しを正当化する嵐ではない。",
+          "ローワンは予報を指示書の下に書く。天気は、事務所が進んで残す事実だ。",
+          "天気の声は退屈そうだ。退屈な天気は、たいてい正直だ。ローワンは風の時刻を書き、十時過ぎに線を引く。前ではない。",
+          "いま歩けば、一件は他人が開けられる引き出しで待つ。いま読めば、桟橋は、あとで何も見なかったと言う人で埋まる。",
+          "一件と桟橋が、両方待っている。最初の一時間をどちらへ使うか、決めなければならない。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Walk the pier now",
+            "ja": "いま桟橋を歩く"
+          },
+          "next": "A18_03",
+          "set": {
+            "A18.walkedPier": true
+          }
+        },
+        {
+          "text": {
+            "en": "Read the old file first",
+            "ja": "先に古い一件を読む"
+          },
+          "next": "A18_05",
+          "set": {
+            "A18.walkedPier": false
+          }
+        }
+      ]
+    },
+    "A18_03": {
+      "bg": "pier_dusk",
+      "cast": [
+        "rowan",
+        "nell"
+      ],
+      "bgm": "night",
+      "place": {
+        "en": "Harbor Street",
+        "ja": "ハーバー通り"
+      },
+      "text": {
+        "en": [
+          "The pier is dressed for a ceremony it has not earned. New rope. Old posts. Volunteers measuring where the bell will stand.",
+          "The working path is still open. A crate truck is not due. The cold-store door is shut, and the padlock catches the last of the day.",
+          "Nell Ward is locking the bakery side door. Flour is on her wrist. She sees the uniform and does not smile.",
+          "The volunteers laugh when a length of rope is short. Ceremony makes people practical about inches and careless about years.",
+          "Nell's key sticks. She does not ask Rowan to hold the door. He notices the not-asking and keeps his hands visible.",
+          "\"If you are here about the bell,\" she says, \"my brother is not a bell.\""
+        ],
+        "ja": [
+          "桟橋は、まだ得ていない式のために着飾っている。新しい綱。古い杭。鐘の立つ場所を測る手伝い。",
+          "作業の道はまだ開いている。箱のトラックは来ない。冷蔵室の扉は閉じ、南京錠が昼の残りを受ける。",
+          "ネル・ウォードがパン屋の横扉に鍵をかけている。手首に粉がある。制服を見て、笑わない。",
+          "綱が短いと、手伝いは笑う。式典は、人を寸法には実務的にし、年月にはぞんざいにする。",
+          "ネルの鍵が引っかかる。ローワンに扉を持ってくれとは頼まない。彼は頼まないことに気づき、手を見える位置に置く。",
+          "「鐘のことで来たなら」と彼女は言う。「兄は鐘じゃない」"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Ask what she wants kept quiet",
+            "ja": "何を伏せたいのか聞く"
+          },
+          "next": "A18_04",
+          "set": {
+            "A18.askedNell": true
+          }
+        },
+        {
+          "text": {
+            "en": "Tell her only the route",
+            "ja": "巡回の道順だけ伝える"
+          },
+          "next": "A18_06",
+          "set": {
+            "A18.askedNell": false
+          }
+        }
+      ]
+    },
+    "A18_04": {
+      "text": {
+        "en": [
+          "She looks at the ticket window, not at him.",
+          "\"Ask Ned Pike why the punch is still clean on a ticket from a dead boy.\"",
+          "Rowan waits for the object. She does not show him anything. Her hand stays in the apron pocket, closed.",
+          "The ticket window is lit. Ned is not in it yet. Absence can be as loud as a smile.",
+          "Rowan asks nothing about the pocket. A pocket that stays closed is a fact. Opening it by force would turn a sister into a witness who did not volunteer.",
+          "She goes back inside. Rowan writes the sentence anyway. A sentence without the object is still a direction."
+        ],
+        "ja": [
+          "彼女は彼ではなく、切符窓口を見る。",
+          "「ネッド・パイクに聞いて。死んだ子の切符のパンチが、なぜまだきれいなのか」",
+          "ローワンは物を待つ。彼女は何も見せない。手はエプロンのポケットに入ったまま、閉じている。",
+          "切符窓口は灯っている。ネッドはまだいない。不在も、笑みと同じくらい大きく聞こえることがある。",
+          "ローワンはポケットのことを聞かない。閉じたままのポケットは事実だ。力で開ければ、妹は志願していない証人になる。",
+          "中へ戻る。ローワンはその一文を書く。物のない文でも、方向にはなる。"
+        ]
+      },
+      "next": "A18_07"
+    },
+    "A18_05": {
+      "bg": "office",
+      "text": {
+        "en": [
+          "The file is thin. Jacket on the rail. No witness who will sign. Sgt. Pell's hand is neat.",
+          "The typed finding says the boy went over in the dark. It does not say who found the jacket, or how long the rail had been wet.",
+          "A weather note is stapled behind the finding. Wind advisory. Issued at 22:10. Cancelled at 23:20.",
+          "The ferry was logged out at 23:47. The advisory was already dead.",
+          "The file smells of the same damp as the office. Six years have not made the finding thicker.",
+          "Rowan looks for a second signature and finds only the staple. He writes NO SECOND HAND. The sentence is plain. Plain sentences are the ones that survive a later argument.",
+          "Rowan copies the cancelled time. He does not yet know what it costs. He knows only that a cancelled warning and a late log can sit in the same file and pretend not to see each other."
+        ],
+        "ja": [
+          "一件は薄い。手すりの上着。署名する目撃者はいない。ペル巡査部長の字はきれいだ。",
+          "タイプされた所見は、少年が暗がりで落ちたと言う。上着を誰が見つけたか、手すりがどれだけ濡れていたかは書かない。",
+          "所見の裏に、天候の紙が留めてある。強風注意。二十二時十分発令。二十三時二十分解除。",
+          "船の出港は二十三時四十七分と記録されている。注意報は、すでに死んでいた。",
+          "一件は事務所と同じ湿りの匂いがする。六年経っても、所見は厚くなっていない。",
+          "ローワンは二番目の署名を探し、留め金だけを見つける。第二の手なし、と書く。文は平たい。あとからの言い争いで残るのは、平たい文だ。",
+          "ローワンは解除の時刻を写す。それが何の代価になるかは、まだ知らない。知っているのは、解除された警報と遅い記録が、同じ一件の中で互いを見ないふりができる、ということだけだ。"
+        ]
+      },
+      "next": "A18_07"
+    },
+    "A18_06": {
+      "text": {
+        "en": [
+          "He gives her the patrol route and the time of the bell. He does not ask about her brother.",
+          "She nods as if he has told her the weather.",
+          "\"Then keep your route,\" she says. \"I will keep mine.\"",
+          "He keeps his voice at the volume of a route. She answers at the volume of a closed shop.",
+          "After the door shuts, flour hangs in the air for a moment. Rowan does not write flour. He writes the time she went in.",
+          "The bakery door shuts. Rowan writes only the route. The question he did not ask stays off the page."
+        ],
+        "ja": [
+          "彼は巡回の道順と鐘の時刻を伝える。兄のことは聞かない。",
+          "彼女は、天気を聞かされたように頷く。",
+          "「じゃあ、あなたの道を守って」と彼女は言う。「わたしはわたしの道を守る」",
+          "彼の声は道順の大きさに留まる。彼女は閉じた店の大きさで答える。",
+          "扉が閉まったあと、粉が一瞬空気に残る。ローワンは粉とは書かない。彼女が入った時刻を書く。",
+          "パン屋の扉が閉まる。ローワンは道順だけを書く。聞かなかった問いは、頁に載らない。"
+        ]
+      },
+      "next": "A18_07"
+    },
+    "A18_07": {
+      "bg": "pier_night",
+      "cast": [
+        "rowan"
+      ],
+      "text": {
+        "en": [
+          "Under the pier a figure moves where the public path ends. A coat. No lamp.",
+          "The tide is low enough to show the wet ladder. Rowan hears water under the boards, and nothing that sounds like a person who wants to be found.",
+          "The memorial volunteers are on the far side, arguing about rope. They are not looking down.",
+          "The figure stops when Rowan stops. That is not proof of guilt. It is proof that someone below knows the sound of a uniform on boards.",
+          "A gull cuts across the lamp. For a second the coat is only a darker piece of dark.",
+          "His first thought is the easy one. Go down and see."
+        ],
+        "ja": [
+          "桟橋の下、公道の尽きるところで人影が動く。コート。灯はない。",
+          "潮は低く、濡れた梯子が見える。板の下で水が鳴る。見つかれたい人間の音はしない。",
+          "慰霊の手伝いは向こうで、綱のことで言い合っている。下は見ていない。",
+          "ローワンが止まると、人影も止まる。罪の証明ではない。下の誰かが、板の上の制服の音を知っているという証明だ。",
+          "鴎が灯を横切る。一瞬、コートは暗がりのより暗い一片でしかない。",
+          "最初に浮かぶのは、楽な考えだ。降りて確かめる。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Go under the pier alone",
+            "ja": "ひとりで桟橋の下へ降りる"
+          },
+          "next": "A18_BE1"
+        },
+        {
+          "text": {
+            "en": "Call it in and stay on the path",
+            "ja": "連絡して道に残る"
+          },
+          "next": "A18_08"
+        }
+      ],
+      "sfx": "gull"
+    },
+    "A18_08": {
+      "sfx": "door",
+      "text": {
+        "en": [
+          "Rowan calls the office and stays where the path is lit. He gives the time, the place, and the fact that he has not gone down.",
+          "The figure is gone before the second unit answers. What remains is a smear of cold water on the ladder and a smell of rope.",
+          "Rowan writes the time. 18:41.",
+          "The second unit asks if he wants a search of the ladder. Rowan says the ladder is wet and the path is the report.",
+          "Ned's wave is practiced. Rowan writes PRACTICED and then crosses it out. Behavior can wait until he has heard the man speak.",
+          "Ned Pike is in the ticket window, counting unsold memorial cards. He lifts a hand as if they are friends."
+        ],
+        "ja": [
+          "ローワンは事務所へ連絡し、道の明るいところに残る。時刻と場所と、降りていないことを伝える。",
+          "二番手が応答する前に、人影は消えている。残っているのは、梯子の冷たい水の跡と、綱の匂いだけだ。",
+          "ローワンは時刻を書く。十八時四十一分。",
+          "二番手は、梯子を探すかと聞く。ローワンは、梯子は濡れていて、報告は道だと言う。",
+          "ネッドの手振りは練習されている。ローワンは練習済みと書き、消す。態度は、男が話すのを聞いてからでいい。",
+          "ネッド・パイクが切符窓口で、売れ残りの慰霊カードを数えている。友人であるかのように、手を上げる。"
+        ]
+      },
+      "next": "A18_END"
+    },
+    "A18_BE1": {
+      "bg": "under",
+      "bgm": "tense",
+      "cast": [],
+      "text": {
+        "en": [
+          "The ladder is wet. The second rung is not a rung. Rowan catches the post and keeps the notebook, and loses the radio to the water.",
+          "Under the boards the coat is already gone. What he has instead is a wet uniform and no witness to the minute he left the path.",
+          "By the time he climbs back, the figure has had the length of the pier to leave.",
+          "The water takes the radio with a small, ordinary sound. Ordinary is worse. It means the night will not even mark the mistake as dramatic.",
+          "When he reaches the path again, the memorial rope is still being measured. No one looks down. That, too, is a kind of finding.",
+          "The memorial order is still in his pocket. The night is no longer his to keep quiet."
+        ],
+        "ja": [
+          "梯子は濡れている。二段目は、段ではない。ローワンは杭を掴み、手帳は残し、無線を水に落とす。",
+          "板の下で、コートはもういない。代わりにあるのは濡れた制服と、道を離れた一分の証人の不在だ。",
+          "這い上がる頃には、人影は桟橋の長さぶん逃げている。",
+          "水は小さく普通の音で無線を取る。普通のほうが悪い。夜は、その失敗を劇的だと記してくれない。",
+          "道へ戻ると、慰霊の綱はまだ測られている。誰も下を見ない。それも所見の一種だ。",
+          "慰霊の指示書はまだポケットにある。夜を静かに保つ役は、もう彼のものではない。"
+        ]
+      },
+      "badEnd": true,
+      "hint": {
+        "en": "A constable who goes under the pier alone gives the dark the first report.",
+        "ja": "ひとりで桟橋の下へ降りる巡査は、最初の報告を暗がりに渡す。"
+      }
+    },
+    "A18_END": {
+      "text": {
+        "en": [
+          "19:00 is close. The ticket window will still be lit.",
+          "Ned's wave is still in the corner of Rowan's eye. A friendly hand is not a statement.",
+          "He checks the notebook for the cancelled advisory and the sentence about a clean punch, if he has it. Two small facts. Enough to walk toward a window.",
+          "Rowan decides that one thing at a time now includes the man behind the glass."
+        ],
+        "ja": [
+          "十九時が近い。切符窓口は、まだ灯っているだろう。",
+          "ネッドの手振りが、まだローワンの視界の端にある。親しい手は、供述ではない。",
+          "手帳で、解除された注意報と、持っていればきれいなパンチの一文を確かめる。小さな事実が二つ。窓口へ歩くには足りる。",
+          "ローワンは決める。一度に一つ、の中に、いまは硝子の向こうの男も入る。"
+        ]
+      },
+      "end": true
+    }
+  }
+}

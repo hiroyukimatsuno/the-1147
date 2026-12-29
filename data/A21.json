@@ -1,0 +1,236 @@
+{
+  "id": "A21",
+  "protagonist": "A",
+  "hour": 21,
+  "title": {
+    "en": "The lock",
+    "ja": "錠"
+  },
+  "summary": {
+    "en": "The cold store can be opened if the night has earned a reason.",
+    "ja": "夜が理由を得ていれば、冷蔵室は開けられる。"
+  },
+  "start": "A21_01",
+  "keepOut": {
+    "cond": "C20.showedPencil||A20.askedCrate",
+    "hint": {
+      "en": "The store stays shut until the pencil line or the lost crate gives a reason to open it.",
+      "ja": "鉛筆の行か、失われた箱が開ける理由を出すまで、部屋は閉じたままになる。"
+    }
+  },
+  "nodes": {
+    "A21_01": {
+      "bg": "store",
+      "bgm": "tense",
+      "cast": [
+        "rowan"
+      ],
+      "sfx": "step",
+      "place": {
+        "en": "Cold store",
+        "ja": "冷蔵室"
+      },
+      "text": {
+        "en": [
+          "Ned has the key ring. Pike has the spare. Rowan has a reason now, and a reason is not yet a right.",
+          "The padlock is newer than the door. Rowan writes that. A new lock on an old door is a sentence.",
+          "He asks for the store to be opened before the bell, with a witness.",
+          "The store door sweats a thin line of cold onto the boards. Rowan stands where the lamp reaches the lock and not where a volunteer can call this a raid.",
+          "A reason, in his notebook, is now a page: pencil or crate, and a captain who will stand still long enough to see a door open.",
+          "Tom is still aboard. A captain is a witness the pier will recognize."
+        ],
+        "ja": [
+          "ネッドが鍵束を持つ。パイクが予備を持つ。ローワンにはいま理由がある。理由は、まだ権利ではない。",
+          "南京錠は扉より新しい。ローワンはそれを書く。古い扉の新しい錠は、一文だ。",
+          "鐘の前に、証人つきで部屋を開けるよう求める。",
+          "冷蔵室の扉は、板へ細い冷たさを汗のように出す。ローワンは、灯が錠に届く場所に立ち、手伝いが踏み込みと呼べる場所には立たない。",
+          "手帳の中で、理由はいまや一頁だ。鉛筆か箱か、そして扉が開くのを見るあいだ立っていられる船長。",
+          "トムはまだ船にいる。船長は、桟橋が認める証人だ。"
+        ]
+      },
+      "next": "A21_02"
+    },
+    "A21_02": {
+      "text": {
+        "en": [
+          "Tom can be called down from the Star. A witness is slower than a broken lock, and slower is what a record needs."
+        ],
+        "ja": [
+          "トムをスターから呼べる。証人は壊れた錠より遅い。記録が必要とするのは、その遅さだ。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Open it with Tom as witness",
+            "ja": "トムを証人にして開ける"
+          },
+          "next": "A21_03",
+          "set": {
+            "A21.openedStore": true
+          }
+        },
+        {
+          "text": {
+            "en": "Force the lock alone",
+            "ja": "一人で錠をこじ開ける"
+          },
+          "next": "A21_BE1",
+          "set": {
+            "A21.openedStore": false
+          }
+        }
+      ]
+    },
+    "A21_03": {
+      "bg": "store_in",
+      "cast": [
+        "rowan",
+        "tom"
+      ],
+      "sfx": "lock",
+      "text": {
+        "en": [
+          "The air inside is ordinary cold. The walls are not ordinary. Someone has scratched numbers at shoulder height.",
+          "The numbers are a time. Rowan photographs them before he lets himself read them as a name.",
+          "Tom swears once, quietly. \"I was told the boy boarded.\"",
+          "The room is empty of cargo. Emptiness is not innocence. Someone cleaned this place and left the one thing cleaning could not take: a time written where a boy could reach.",
+          "Rowan does not say Eli. He says shoulder height, and the minute, and the fact that the door was locked from outside. Tom looks at the wall and then at the pier, as if the boat might still be waiting for an order that was never honest.",
+          "The photograph is for the notebook. The wall itself stays. A scratch that is moved becomes a claim.",
+          "Rowan photographs the scratch and does not say the name yet."
+        ],
+        "ja": [
+          "中の空気は、普通の冷たさだ。壁は普通ではない。肩の高さに、誰かが数字を引っかいている。",
+          "数字は時刻だ。ローワンは、それを名として読む前に撮る。",
+          "トムは一度だけ、静かに悪態をつく。「あの子は乗ったと聞いた」",
+          "部屋に荷はない。空虚は潔白ではない。誰かがここを洗い、洗いでは取れないものを一つ残した。少年の手が届く場所に書かれた時刻だ。",
+          "ローワンはイーライとは言わない。肩の高さ、一分、そして扉が外から施錠されていたことを言う。トムは壁を見て、それから桟橋を見る。船がまだ、正直でなかった命令を待っているかのように。",
+          "写真は手帳のためだ。壁そのものは残る。動かされた傷は、主張になる。",
+          "ローワンは引っかき傷を撮り、まだ名は言わない。"
+        ]
+      },
+      "next": "A21_04"
+    },
+    "A21_04": {
+      "cast": [
+        "rowan",
+        "ned"
+      ],
+      "text": {
+        "en": [
+          "Ned arrives with the spare key and a face ready for outrage.",
+          "\"That room is company property,\" he says. \"Tonight is a memorial.\"",
+          "Ned's outrage arrives before his questions. Men who arrive with outrage first usually already know what the room contains.",
+          "Rowan asks who held the key six years ago. Ned says company property again. The repetition is useful. A repeated noun is a place a later question can stand.",
+          "Rowan can hold him on the pier until the bell, or let him walk back to the window."
+        ],
+        "ja": [
+          "ネッドが予備鍵と、怒る用意のできた顔で来る。",
+          "「あの部屋は会社の物だ」と彼は言う。「今夜は慰霊だ」",
+          "ネッドの怒りは、質問より先に着く。怒りを先に持ってくる男は、たいてい部屋に何があるかをすでに知っている。",
+          "ローワンは、六年前に鍵を持っていたのは誰かと聞く。ネッドはまた会社の物だと言う。繰り返しは使える。繰り返された名詞は、あとの問いが立てる場所だ。",
+          "ローワンは、鐘まで彼を桟橋に留めることも、窓口へ歩いて戻すこともできる。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Hold Ned until the bell",
+            "ja": "鐘までネッドを留める"
+          },
+          "next": "A21_05",
+          "set": {
+            "A21.heldNed": true
+          }
+        },
+        {
+          "text": {
+            "en": "Let him return to the window",
+            "ja": "窓口へ戻す"
+          },
+          "next": "A21_06",
+          "set": {
+            "A21.heldNed": false
+          }
+        }
+      ]
+    },
+    "A21_05": {
+      "text": {
+        "en": [
+          "Ned calls it a memorial outrage. Rowan calls it a hold for questioning. Tom stays as witness.",
+          "The key ring goes into an evidence bag that is only a paper sack from the bakery. It will do.",
+          "The bakery sack is ridiculous and therefore honest. Rowan writes the contents: keys, count, time.",
+          "Ned looks at the open door as if the wall might speak before he can. Rowan does not help the wall. The wall has already done its work.",
+          "Ned looks at the open door and stops talking. Silence from him is new. Rowan writes the time."
+        ],
+        "ja": [
+          "ネッドは慰霊への暴挙だと言う。ローワンは事情聴取のための留め置きだと言う。トムは証人として残る。",
+          "鍵束は、パン屋の紙袋でしかない証拠袋に入る。それで足りる。",
+          "パン屋の袋は滑稽で、だから正直だ。ローワンは中身を書く。鍵、数、時刻。",
+          "ネッドは、壁が自分より先に話すかもしれないという顔で開いた扉を見る。ローワンは壁を助けない。壁はもう仕事を終えている。",
+          "ネッドは開いた扉を見て、話すのをやめる。彼の沈黙は新しい。ローワンは時刻を書く。"
+        ]
+      },
+      "next": "A21_END"
+    },
+    "A21_06": {
+      "text": {
+        "en": [
+          "Ned smiles and leaves. The open door remains. So does the chance that the window will close around a better story before 23:47.",
+          "Rowan does not chase him. A chase on a memorial pier becomes the story the volunteers repeat.",
+          "Ned's smile returns on the third step away. A smile that returns that quickly was never gone. It was only waiting for the door to be someone else's problem.",
+          "Rowan writes LET WALK. The sentence feels unfinished. Unfinished is still better than a chase the volunteers can retell."
+        ],
+        "ja": [
+          "ネッドは笑って去る。開いた扉は残る。二十三時四十七分の前に、窓口がより都合のいい話で閉じる余地も残る。",
+          "ローワンは追わない。慰霊の桟橋での追跡は、手伝いが繰り返す話になる。",
+          "三歩離れたところで、ネッドの笑みが戻る。そんなに早く戻る笑みは、消えていなかった。扉が他人の問題になるのを待っていただけだ。",
+          "ローワンは歩かせた、と書く。文は未完に感じる。未完でも、手伝いが語り直せる追跡よりはいい。"
+        ]
+      },
+      "next": "A21_END"
+    },
+    "A21_BE1": {
+      "bgm": "tense",
+      "text": {
+        "en": [
+          "The lock breaks. So does the chain of custody. Pike arrives and finds a constable inside a company room with no witness.",
+          "The scratch is called vandalism. Rowan is removed from the pier. The store is locked with a newer lock.",
+          "The broken lock lies on the boards like a small confession that points the wrong way.",
+          "Pike does not look at the wall. He looks at the constable's hands. The night rearranges itself around that preference.",
+          "What the wall held is now a claim about a broken door."
+        ],
+        "ja": [
+          "錠が壊れる。証拠の連鎖も壊れる。パイクが来て、証人のいない会社の部屋の中に巡査を見つける。",
+          "引っかき傷は器物損壊と呼ばれる。ローワンは桟橋から外される。部屋は、より新しい錠で閉じられる。",
+          "壊れた錠は、間違った方向を指す小さな自白のように板の上にある。",
+          "パイクは壁を見ない。巡査の手を見る。夜は、その好みのまわりに組み直される。",
+          "壁が持っていたものは、壊れた扉についての主張になる。"
+        ]
+      },
+      "badEnd": true,
+      "hint": {
+        "en": "A broken lock makes the man who broke it the subject, not the room.",
+        "ja": "壊れた錠は、部屋ではなく、壊した男を主題にする。"
+      }
+    },
+    "A21_END": {
+      "text": {
+        "en": [
+          "21:50. Nell is on the path, waiting to be told whether she may look.",
+          "Rowan will not describe the scratch to her in a doorway. She should see it, or not, on her own feet.",
+          "Nell's coat is buttoned to the throat. She has come as far as the path and no farther, which is how she has survived six years of other people's doors.",
+          "He tells her only that the door is open, and that he will stand outside."
+        ],
+        "ja": [
+          "二十一時五十分。ネルが道にいて、見てよいかどうか告げられるのを待っている。",
+          "ローワンは戸口で、傷の説明をしない。自分の足で見るか、見ないかだ。",
+          "ネルのコートは喉まで留められている。道まで来て、それより先へは来ない。他人の扉が六年続いても、彼女がそうして残ったやり方だ。",
+          "扉が開いていることと、自分が外に立つことだけを伝える。"
+        ]
+      },
+      "end": true
+    }
+  }
+}

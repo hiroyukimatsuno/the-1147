@@ -1,0 +1,183 @@
+{
+  "id": "D21",
+  "protagonist": "D",
+  "hour": 21,
+  "title": {
+    "en": "Playout",
+    "ja": "送出"
+  },
+  "summary": {
+    "en": "Cass decides whether the station will still have a feed at the bell.",
+    "ja": "キャスは、鐘のときにも局が回線を持っているかを決める。"
+  },
+  "start": "D21_01",
+  "nodes": {
+    "D21_01": {
+      "bg": "booth",
+      "bgm": "radio",
+      "cast": [
+        "cass"
+      ],
+      "place": {
+        "en": "Marrow FM",
+        "ja": "マロウFM"
+      },
+      "text": {
+        "en": [
+          "June has the levels. The owner has the key. Cass has the rundown.",
+          "Night Signal is close. The memorial feed to the pier speakers is already patched, waiting for a voice.",
+          "The pier feed hisses once and settles. June calls the hiss acceptable. Cass calls it a reminder that a feed can be cut by someone who is not in the booth.",
+          "Safety is the word the owner uses for the password. Cass has heard safety used for silence before.",
+          "At 21:20 the owner asks for the playout password, \"for safety.\""
+        ],
+        "ja": [
+          "ジューンがレベルを持つ。持ち主が鍵を持つ。キャスが進行表を持つ。",
+          "ナイト・シグナルは近い。桟橋のスピーカーへの慰霊回線はすでに繋がり、声を待っている。",
+          "桟橋の回線が一度鳴り、落ち着く。ジューンはその音を許容と呼ぶ。キャスは、ブースにいない誰かにも回線は切れる、という覚え書きと呼ぶ。",
+          "安全は、持ち主がパスワードに使う語だ。キャスは、安全が沈黙に使われるのを前にも聞いた。",
+          "二十一時二十分、持ち主が「安全のため」送出のパスワードを求める。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Give the owner the password",
+            "ja": "持ち主にパスワードを渡す"
+          },
+          "next": "D21_BE1"
+        },
+        {
+          "text": {
+            "en": "Keep the password with June",
+            "ja": "パスワードはジューンに残す"
+          },
+          "next": "D21_02"
+        }
+      ]
+    },
+    "D21_02": {
+      "if": "D20.heldClip",
+      "then": "D21_03",
+      "else": "D21_05"
+    },
+    "D21_03": {
+      "text": {
+        "en": [
+          "The held clip is still labeled FOG. Cass can arm the feed so the pier speakers and the radio carry the same minute.",
+          "June checks the patch twice. A memorial feed that fails is worse than a feed that never promised anything.",
+          "Arming the feed means the pier and the radio can hear the same horn. Not arming it means the program can stay warm and the minute can stay unpublished.",
+          "June waits with her hand off the cut switch. Waiting is her way of asking Cass to choose."
+        ],
+        "ja": [
+          "保留したクリップは、まだ霧とラベルされている。キャスは回線を構え、桟橋のスピーカーとラジオが同じ一分を運ぶようにできる。",
+          "ジューンは接続を二度確かめる。失敗する慰霊回線は、何も約束しなかった回線より悪い。",
+          "回線を構えるとは、桟橋とラジオが同じ汽笛を聞けるということだ。構えなければ、番組は温かいまま、一分は公表されないまま残れる。",
+          "ジューンは切断スイッチから手を離して待つ。待つことが、キャスに選べという彼女の聞き方だ。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Arm the feed for the bell",
+            "ja": "鐘のために回線を構える"
+          },
+          "next": "D21_04",
+          "set": {
+            "D21.feedReady": true
+          }
+        },
+        {
+          "text": {
+            "en": "Keep the program to the published bell",
+            "ja": "番組を公表の鐘に留める"
+          },
+          "next": "D21_05",
+          "set": {
+            "D21.feedReady": false
+          }
+        }
+      ]
+    },
+    "D21_04": {
+      "cast": [
+        "cass"
+      ],
+      "text": {
+        "en": [
+          "June nods. \"If someone on the pier says a different time, I will not cut you.\"",
+          "Cass writes 23:41 in pencil on the rundown, under the printed 23:47.",
+          "Pencil under the printed time is a small rebellion the rundown can hold. Cass does not say 23:41 on the air yet. She only makes a place where the true minute can arrive.",
+          "Pencil, she thinks, is a better instrument than ink when a minute may still have to change."
+        ],
+        "ja": [
+          "ジューンが頷く。「桟橋で誰かが違う時刻を言っても、切らない」",
+          "キャスは進行表の、印刷された二十三時四十七分の下に、鉛筆で二十三時四十一分と書く。",
+          "印刷された時刻の下の鉛筆は、進行表が持てる小さな反抗だ。キャスはまだ二十三時四十一分を電波に出さない。本当の一分が着ける場所を作るだけだ。",
+          "一分がまだ変わりうるとき、鉛筆はインクよりよい道具だ、と彼女は思う。"
+        ]
+      },
+      "next": "D21_END"
+    },
+    "D21_05": {
+      "set": {
+        "D21.feedReady": false
+      },
+      "text": {
+        "en": [
+          "The program will mark 11:47 and stop. Cass tells herself this is caution. It is also a closed door.",
+          "June leaves the FOG label where it is, if the file still exists. A label is not a broadcast.",
+          "11:47 will be easy to say. Ease is the warning. Cass says the published time to herself and hears how finished it sounds.",
+          "If the file still exists, FOG remains a label. A label is not a feed. She knows the difference and chooses the smaller hour anyway."
+        ],
+        "ja": [
+          "番組は十一時四十七分を記して終わる。キャスは、これを慎重さだと言い聞かせる。閉じた扉でもある。",
+          "ファイルがまだあるなら、ジューンは霧のラベルをそのままにする。ラベルは放送ではない。",
+          "十一時四十七分は言いやすい。言いやすさが警告だ。キャスは公表の時刻を自分に言い、どれほど終わったように聞こえるかを聞く。",
+          "ファイルがまだあるなら、霧はラベルのまま残る。ラベルは回線ではない。違いを知っていて、それでもより小さい時間を選ぶ。"
+        ]
+      },
+      "next": "D21_END"
+    },
+    "D21_BE1": {
+      "bgm": "tense",
+      "text": {
+        "en": [
+          "The owner takes the password and calls it stewardship. At 21:40 the pier feed is switched to a recorded hymn.",
+          "Night Signal will still speak. It will not be able to carry a horn, a wall, or a correction.",
+          "The hymn starts early on the pier speakers. A hymn can fill a minute so completely that no question fits beside it.",
+          "Cass still has the microphone. The town will hear her voice and not the harbor. That is what safety has purchased.",
+          "Cass has a voice and no path to the town."
+        ],
+        "ja": [
+          "持ち主はパスワードを取り、管理と呼ぶ。二十一時四十分、桟橋の回線は録音の賛美歌に切り替わる。",
+          "ナイト・シグナルはまだ話す。汽笛も、壁も、訂正も運べない。",
+          "桟橋のスピーカーで、賛美歌が早く始まる。賛美歌は一分を完全に埋め、問いがその横に入れなくなる。",
+          "キャスにはまだマイクがある。町は彼女の声を聞き、港は聞かない。安全が買ったのは、それだ。",
+          "キャスには声があり、町へ届く道がない。"
+        ]
+      },
+      "badEnd": true,
+      "hint": {
+        "en": "A password given away for safety will be used to keep the minute safe from you.",
+        "ja": "安全のために渡したパスワードは、一分をあなたから守るために使われる。"
+      }
+    },
+    "D21_END": {
+      "text": {
+        "en": [
+          "21:59. The booth clock and the pier clock agree for once.",
+          "The disagreement is older than tonight. It is six minutes wide, and it is waiting for the bell.",
+          "For one minute the clocks agree. The older disagreement does not. Cass puts the rundown where her eyes can find it without leaving the mic. The bell will not offer a rehearsal.",
+          "Cass puts the rundown where she can see it from the mic. The bell will not wait for a second reading."
+        ],
+        "ja": [
+          "二十一時五十九分。ブースの時計と桟橋の時計が、一度だけ一致する。",
+          "食い違いは今夜より古い。幅は六分で、鐘を待っている。",
+          "一分だけ、時計が一致する。より古い食い違いは、一致しない。キャスは、マイクを離れずに目が見つけられる場所へ進行表を置く。鐘はリハーサルをくれない。",
+          "キャスは、マイクから見える場所に進行表を置く。鐘は、二度目の読みを待たない。"
+        ]
+      },
+      "end": true
+    }
+  }
+}

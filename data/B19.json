@@ -1,0 +1,319 @@
+{
+  "id": "B19",
+  "protagonist": "B",
+  "hour": 19,
+  "title": {
+    "en": "Thirty steps",
+    "ja": "三十歩"
+  },
+  "summary": {
+    "en": "Nell takes the stub as far as the pier and no farther than she can return from.",
+    "ja": "ネルは半券を桟橋まで持っていく。戻れる距離より先へは行かない。"
+  },
+  "start": "B19_01",
+  "nodes": {
+    "B19_01": {
+      "bg": "pier_night",
+      "bgm": "night",
+      "cast": [
+        "nell"
+      ],
+      "place": {
+        "en": "Working pier",
+        "ja": "作業桟橋"
+      },
+      "text": {
+        "en": [
+          "The stub is in her coat. The return half is in the drawer. She does not like splitting them, and she does it anyway.",
+          "A ticket in a drawer can be called private. A ticket on the pier can be taken.",
+          "Memorial rope blocks the ceremonial path. The working path is still open. That is where Eli would have stood.",
+          "The working path smells of tar and fish ice. Ceremony has not reached this side yet. Nell prefers it.",
+          "She keeps the stub against her ribs, where a bump would tell her if it moved. Objects are more reliable than speeches.",
+          "Nell walks the working path and counts nothing this time. Counting would make the pier into a shop."
+        ],
+        "ja": [
+          "半券はコートにある。帰り半分は引き出しにある。分けるのは嫌で、それでも分ける。",
+          "引き出しの切符は、私的だと言える。桟橋の切符は、取られる。",
+          "慰霊の綱が式の道を塞いでいる。作業の道はまだ開いている。イーライが立ったはずの場所だ。",
+          "作業の道はタールと魚の氷の匂いがする。式典はまだこちら側へ来ていない。ネルはそれを好む。",
+          "半券を肋骨に当てて持つ。動けば、ぶつかった感触で分かる。物は演説より頼りになる。",
+          "ネルは作業の道を歩く。今度は数えない。数えたら、桟橋が店になる。"
+        ]
+      },
+      "next": "B19_02"
+    },
+    "B19_02": {
+      "if": "A18.askedNell",
+      "then": "B19_03",
+      "else": "B19_04"
+    },
+    "B19_03": {
+      "cast": [
+        "nell",
+        "rowan"
+      ],
+      "text": {
+        "en": [
+          "Rowan is on the path, writing. He sees her and does not come closer than the rope.",
+          "\"You said the punch was clean,\" he says. \"If you have the ticket, I can keep it as a found object. I cannot keep it as a feeling.\"",
+          "Nell keeps her hand in her pocket. \"Then find it without taking it.\"",
+          "Rowan's notebook is open. He does not turn it toward her. She is grateful for a page that does not demand to be fed.",
+          "If she showed the stub now, it would become his object. She is not ready for her brother to become evidence before he is allowed to remain a person.",
+          "He nods. He does not reach. She respects the not-reaching more than the sentence."
+        ],
+        "ja": [
+          "ローワンが道で書いている。彼女を見て、綱より近くへは来ない。",
+          "「パンチはきれいだと言った」と彼は言う。「切符があるなら、拾得物として預かれる。気持ちとしては預かれない」",
+          "ネルは手をポケットに入れたまま言う。「なら、取らずに見つけて」",
+          "ローワンの手帳は開いている。彼女のほうへは向けない。食べさせろと要求しない頁に、彼女は感謝する。",
+          "いま半券を見せれば、それは彼の物になる。兄が人のままでいることを許される前に、証拠になるのはまだ早い。",
+          "彼は頷く。手は伸ばさない。彼女は、文より、伸ばさないことを尊重する。"
+        ]
+      },
+      "next": "B19_05"
+    },
+    "B19_04": {
+      "text": {
+        "en": [
+          "No constable stops her. The pier is full of people who came to look at a bell that is not yet hung.",
+          "They talk about rope and weather. No one talks about a ticket.",
+          "The new padlock has a brighter face than the hinges. Nell looks at both. New metal on old wood is a sentence even a baker can read.",
+          "Someone has swept the boards in front of the store. Sweeping is what people do when they want a place to look unused.",
+          "Nell walks to the cold-store door. The padlock is new. The hinges are not."
+        ],
+        "ja": [
+          "止める巡査はいない。桟橋は、まだ掛かっていない鐘を見に来た人で埋まっている。",
+          "人は綱と天気の話をする。切符の話はしない。",
+          "新しい南京錠は、蝶番より顔が明るい。ネルは両方を見る。古い木の新しい金は、パン屋にも読める文だ。",
+          "部屋の前の板が掃かれている。使われていないように見せたいとき、人は掃く。",
+          "ネルは冷蔵室の扉まで歩く。南京錠は新しい。蝶番は、そうではない。"
+        ]
+      },
+      "next": "B19_05"
+    },
+    "B19_05": {
+      "if": "C18.calledNell",
+      "then": "B19_06",
+      "else": "B19_07"
+    },
+    "B19_06": {
+      "text": {
+        "en": [
+          "Mara's warning sits in her ear. If anyone asks about the log, come to me.",
+          "No one on the pier has asked. The warning still changes the way Nell looks up.",
+          "Mara's voice was not warm. Warmth would have been a kind of claim. The warning was only a direction, and Nell can use a direction.",
+          "Nell looks up at the dispatch window. A lamp is on."
+        ],
+        "ja": [
+          "マラの警告が耳に残っている。帳簿のことを聞かれたら、わたしのところへ。",
+          "桟橋の誰も、まだ聞いていない。それでも警告は、ネルの見上げ方を変える。",
+          "マラの声は温かくなかった。温かさは、主張の一種になっただろう。警告は方向でしかなく、ネルは方向を使える。",
+          "ネルは通信室の窓を見上げる。灯が点いている。"
+        ]
+      },
+      "next": "B19_08"
+    },
+    "B19_07": {
+      "text": {
+        "en": [
+          "The dispatch window is dark. Nell has no invitation and does not invent one.",
+          "A dark window is not a refusal. It is only a room that has not asked her in.",
+          "Nell does not invent a reason to climb the dispatch stair. A dark window is allowed to stay dark."
+        ],
+        "ja": [
+          "通信室の窓は暗い。ネルに招きはなく、招きを作りもしない。",
+          "暗い窓は拒絶ではない。まだ中へ呼んでいない部屋でしかない。",
+          "ネルは通信室の階段を上る理由を作らない。暗い窓は、暗いままでいていい。"
+        ]
+      },
+      "next": "B19_08"
+    },
+    "B19_08": {
+      "text": {
+        "en": [
+          "Cass Renner is on the pier with a recorder that is not running. She lifts it in a question.",
+          "The recorder's light is off. Nell checks that before she decides anything.",
+          "Cass's coat is too thin for the pier wind. The recorder is the warmer object. Nell checks the dark light twice.",
+          "Radio can make a brother into a segment before a sister has decided what the stub is for.",
+          "Nell can speak to the radio. She can also keep the hour small."
+        ],
+        "ja": [
+          "キャス・レナーが、回していない録音機を持って桟橋にいる。問うように、それを上げる。",
+          "録音機の灯は消えている。ネルは何かを決める前に、それを確かめる。",
+          "キャスのコートは桟橋の風には薄い。録音機のほうが暖かい物だ。ネルは消えた灯を二度確かめる。",
+          "ラジオは、妹が半券の用途を決める前に、兄をコーナーにできる。",
+          "ネルはラジオに話せる。この時間を小さく保つこともできる。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Tell Cass about the stub",
+            "ja": "キャスに半券の話をする"
+          },
+          "next": "B19_09",
+          "set": {
+            "B19.metCass": true
+          }
+        },
+        {
+          "text": {
+            "en": "Keep walking",
+            "ja": "歩き続ける"
+          },
+          "next": "B19_10",
+          "set": {
+            "B19.metCass": false
+          }
+        }
+      ]
+    },
+    "B19_09": {
+      "cast": [
+        "nell",
+        "cass"
+      ],
+      "text": {
+        "en": [
+          "Nell does not hand the stub over. She says the number, and that it was never punched.",
+          "Cass writes 1147 and underlines it. \"If this is true, the passenger list is a story.\"",
+          "\"It is my brother,\" Nell says. \"Do not make him a segment yet.\"",
+          "Cass repeats the number once, quietly, as if practicing not to put music under it.",
+          "Nell gives her the fact and not the paper. A fact can be refused later. Paper, once handed over, starts belonging to the person who holds it.",
+          "Cass lowers the recorder, which was never on. \"Then I will keep the number off the air until you say otherwise.\""
+        ],
+        "ja": [
+          "ネルは半券を渡さない。番号と、一度もパンチされなかったことを言う。",
+          "キャスは1147と書いて線を引く。「それが本当なら、乗客名簿は物語だ」",
+          "「兄だ」とネルは言う。「まだコーナーにしないで」",
+          "キャスは番号を一度、静かに繰り返す。その下に音楽を置かない練習をするみたいに。",
+          "ネルは事実を渡し、紙は渡さない。事実はあとで拒める。紙は、渡した瞬間から、持っている人のものになり始める。",
+          "キャスは、一度も入っていなかった録音機を下ろす。「なら、あなたが違うと言うまで、番号は電波に乗せない」"
+        ]
+      },
+      "next": "B19_11"
+    },
+    "B19_10": {
+      "text": {
+        "en": [
+          "Cass lets her pass. The recorder stays dark. Nell respects that more than she expected.",
+          "A question that does not follow you is still a question. Nell keeps walking anyway.",
+          "Behind her, Cass does not call a second time. Nell counts that as a kind of manners the station does not always have."
+        ],
+        "ja": [
+          "キャスは通す。録音機は暗いままだ。ネルは、思ったよりそれを尊重する。",
+          "追ってこない問いも、問いだ。それでもネルは歩き続ける。",
+          "後ろで、キャスは二度目を呼ばない。ネルはそれを、局がいつも持っているとは限らない礼儀として数える。"
+        ]
+      },
+      "next": "B19_11"
+    },
+    "B19_11": {
+      "cast": [
+        "nell",
+        "ned"
+      ],
+      "text": {
+        "en": [
+          "Ned comes off the window steps with a ring of keys. He stops at the cold store as if checking a lock he already trusts.",
+          "The keys sound ordinary. Ordinary is what a lock wants to sound like.",
+          "The key ring has more keys than a memorial night should need. Nell looks at the cold-store key without knowing which one it is. Not knowing is safer than guessing.",
+          "Ned's lost is a small word. It tries to make her a tourist on her own pier.",
+          "\"Lost?\" he asks Nell."
+        ],
+        "ja": [
+          "ネッドが鍵束を持って窓口の段を降りる。すでに信じている錠を確かめるように、冷蔵室で止まる。",
+          "鍵の音は普通だ。錠は、普通の音をしたがる。",
+          "鍵束は、慰霊の夜が必要とするより多い。ネルは、どれがそうか分からないまま冷蔵室の鍵を見る。当て推量より、分からないほうが安全だ。",
+          "ネッドの迷ったかは小さな語だ。自分の桟橋で、彼女を観光客にしようとする。",
+          "「迷ったか」とネルに聞く。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Follow him if he opens it",
+            "ja": "開けたらついて入る"
+          },
+          "next": "B19_BE1"
+        },
+        {
+          "text": {
+            "en": "Go back to the bakery",
+            "ja": "パン屋へ戻る"
+          },
+          "next": "B19_12"
+        }
+      ]
+    },
+    "B19_12": {
+      "bg": "bakery",
+      "cast": [
+        "nell"
+      ],
+      "text": {
+        "en": [
+          "Ivy has left the oven on low. Nell stands in the heat until her hands shake for an ordinary reason.",
+          "The stub is still in the coat. She checks it without taking it out.",
+          "The oven heat finds the place in her coat where the stub sits. She moves a step back. Paper and ovens are a bad pair.",
+          "Under the till, 1147 looks like a price. She leaves it there anyway. A price can be a reminder.",
+          "She writes 1147 on a flour ticket and hides it under the till."
+        ],
+        "ja": [
+          "アイビーは窯を弱火のままにしている。ネルは熱の中に立ち、手が普通の理由で震えるまでいる。",
+          "半券はまだコートにある。出さずに、あることを確かめる。",
+          "窯の熱が、コートの半券のある場所を見つける。一歩下がる。紙と窯は悪い組み合わせだ。",
+          "レジの下で、1147は値段に見える。それでもそこに残す。値段は、覚え書きにもなる。",
+          "粉の伝票に1147と書き、レジの下へ隠す。"
+        ]
+      },
+      "next": "B19_END"
+    },
+    "B19_BE1": {
+      "bg": "store_in",
+      "bgm": "tense",
+      "cast": [],
+      "sfx": "lock",
+      "text": {
+        "en": [
+          "Ned opens the store to show there is nothing inside. Nell steps in because nothing is what she has been told for six years.",
+          "The air is cold and ordinary. The door is not ordinary once it shuts.",
+          "The door shuts. The padlock is new. Her phone has no signal between cold walls.",
+          "The store is ordinary only while the door is open. Nell understands that one second too late.",
+          "She does not scream at once. Screaming would make the lock into a story Ned could tell first. By the time she decides, the signal is already gone.",
+          "When the door opens again, it is not Ned who looks sorry. It is the night, and the night does not help."
+        ],
+        "ja": [
+          "ネッドは、中に何もないと見せるために冷蔵室を開ける。ネルは入る。六年、何もないと言われてきたからだ。",
+          "空気は冷たく、普通だ。扉は、閉まると普通ではなくなる。",
+          "扉が閉まる。南京錠は新しい。冷たい壁のあいだで、電話に電波はない。",
+          "部屋が普通なのは、扉が開いているあいだだけだ。ネルはそれを一秒遅れて知る。",
+          "すぐには叫ばない。叫べば、錠はネッドが先に語れる話になる。決める頃には、電波はもうない。",
+          "再び扉が開いたとき、申し訳なさそうなのはネッドではない。夜だ。夜は助けない。"
+        ]
+      },
+      "badEnd": true,
+      "hint": {
+        "en": "A locked room that has already kept one Ward is not a place to inspect alone.",
+        "ja": "すでにウォードを一人留めた鍵付きの部屋を、ひとりで確かめてはいけない。"
+      }
+    },
+    "B19_END": {
+      "text": {
+        "en": [
+          "19:55. The library is still lit across the square.",
+          "Nell decides the tide table has a history, and histories are kept on shelves.",
+          "The library windows are yellow. Yellow windows look like permission. Nell knows better. A shelf keeps paper. It does not keep a night.",
+          "She leaves the stub in the coat. The library can have the question. It cannot have the ticket yet."
+        ],
+        "ja": [
+          "十九時五十五分。広場の向こうで、図書館はまだ灯っている。",
+          "ネルは決める。潮汐表には来歴がある。来歴は棚に残る。",
+          "図書館の窓は黄色い。黄色い窓は許可に見える。ネルはそうは思わない。棚は紙を守る。夜は守らない。",
+          "半券はコートに残す。図書館には問いを渡せる。切符は、まだ渡せない。"
+        ]
+      },
+      "end": true
+    }
+  }
+}

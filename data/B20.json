@@ -1,0 +1,193 @@
+{
+  "id": "B20",
+  "protagonist": "B",
+  "hour": 20,
+  "title": {
+    "en": "The holding fee",
+    "ja": "保管料"
+  },
+  "summary": {
+    "en": "The library kept Eli's tide table until the fee ran out.",
+    "ja": "図書館は、料金が切れるまでイーライの潮汐表を預かっていた。"
+  },
+  "start": "B20_01",
+  "nodes": {
+    "B20_01": {
+      "bg": "library",
+      "bgm": "calm",
+      "cast": [
+        "nell"
+      ],
+      "place": {
+        "en": "Harbor library",
+        "ja": "港の図書館"
+      },
+      "text": {
+        "en": [
+          "The clerk finds the card. TIDE TABLES, WARD. Held after the finding because no one signed for the estate box.",
+          "The card is older than the memorial posters. The handwriting is a librarian's, not a family's.",
+          "\"It was released this month,\" the clerk says. \"A man paid the fee in cash and asked us to donate the contents. He did not give a name.\"",
+          "The library is warmer than the pier and quieter than the bakery. Nell keeps her voice at the height of a request, not a search.",
+          "The clerk's card has a rubber-band stain. Six years of waiting leave marks that are not dramatic. Nell copies the card number anyway.",
+          "Nell asks whether the man looked like anyone from the pier. The clerk says cash looks like cash."
+        ],
+        "ja": [
+          "係がカードを見つける。潮汐表、ウォード。所見のあと、遺品の箱に署名する者がいなかったので預かっていた。",
+          "カードは慰霊のポスターより古い。字は司書の字で、家族の字ではない。",
+          "「今月、出した」と係は言う。「男が現金で料金を払い、中身を寄付してくれと言った。名は言わなかった」",
+          "図書館は桟橋より暖かく、パン屋より静かだ。ネルの声は、捜索ではなく頼みの高さに留まる。",
+          "係のカードに輪ゴムの染みがある。六年の待ちは、劇的でない跡を残す。それでもネルはカード番号を写す。",
+          "ネルは、その男が桟橋の誰かに似ていたかと聞く。係は、現金は現金に似ていると言う。"
+        ]
+      },
+      "next": "B20_02"
+    },
+    "B20_02": {
+      "if": "C19.toldNellEarly",
+      "then": "B20_03",
+      "else": "B20_04"
+    },
+    "B20_03": {
+      "text": {
+        "en": [
+          "Mara's word sits under the clerk's. Early. Nell asks whether the box listed a jacket. The clerk shakes her head.",
+          "\"Only books. And a rubber band. The stub may have been inside the tide table all along.\"",
+          "Early is still only a word Mara gave her. Nell does not spend it on the clerk. A word spent in the wrong room becomes gossip.",
+          "If the stub lived inside the tide table, then the going half never went to the far shore either. Nell holds that possibility and does not say it aloud among the shelves.",
+          "Early, and a book that waited six years. Nell holds both facts and does not yet join them."
+        ],
+        "ja": [
+          "係の言葉の下に、マラの言葉がある。早く。ネルは、箱に上着があったかと聞く。係は首を振る。",
+          "「本だけ。それと輪ゴム。半券は、ずっと潮汐表の中にあったのかもしれない」",
+          "早いは、まだマラが渡した語でしかない。ネルはそれを係に使わない。間違った部屋で使われた語は噂になる。",
+          "半券が潮汐表の中にいたなら、行きの半分も向こう岸へは行かなかった。ネルはその可能性を持ち、棚のあいだでは声に出さない。",
+          "早い、ということと、六年待った本。ネルは両方の事実を持ち、まだ結ばない。"
+        ]
+      },
+      "next": "B20_05"
+    },
+    "B20_04": {
+      "text": {
+        "en": [
+          "Nell does not mention Mara. She asks who may see the holding record. The clerk turns the card around.",
+          "The cash payment is dated November 2. Someone wanted the book moving before the memorial.",
+          "November 2 is twelve days before the anniversary. Someone wanted the donation to look like ordinary library weather, not like a memorial.",
+          "Nell writes the date on the back of a library slip. Dates survive better than descriptions of men who pay cash.",
+          "Nell copies the date. A date is smaller than a name, and easier to keep."
+        ],
+        "ja": [
+          "ネルはマラの名を出さない。保管の記録を誰が見られるかと聞く。係はカードを裏返す。",
+          "現金の支払いは十一月二日。誰かが、慰霊の前に本を動かしたかった。",
+          "十一月二日は、命日の十二日前だ。誰かが、寄付を慰霊ではなく普通の図書館の天気に見せたかった。",
+          "ネルは図書館の控えの裏に日付を書く。現金を払う男の人相より、日付のほうが残る。",
+          "ネルは日付を写す。日付は名より小さく、残しやすい。"
+        ]
+      },
+      "next": "B20_05"
+    },
+    "B20_05": {
+      "text": {
+        "en": [
+          "Outside, a man Nell does not know offers to buy \"any old ferry paper\" for the memorial display.",
+          "He names a price that is too clean for a souvenir. He smiles like Ned. That is enough.",
+          "The man names ferry paper as if paper were a category and not a brother's ticket.",
+          "His coat is dry. People who have just come from the pier are not dry. Nell notices that and does not tell him.",
+          "Nell keeps her hand on the coat pocket. The stub is still there."
+        ],
+        "ja": [
+          "外で、ネルの知らない男が、慰霊の展示のために「古い連絡船の紙なら何でも」買うと言う。",
+          "土産にはきれいすぎる値を言う。ネッドのような笑い方をする。それで足りる。",
+          "男は、紙が分類であって兄の切符ではないかのように、連絡船の紙と言う。",
+          "男のコートは乾いている。桟橋から来たばかりの人は乾いていない。ネルはそれに気づき、彼には言わない。",
+          "ネルはコートのポケットに手を置く。半券はまだそこにある。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Sell him the stub",
+            "ja": "半券を売る"
+          },
+          "next": "B20_BE1"
+        },
+        {
+          "text": {
+            "en": "Keep the stub and the return",
+            "ja": "半券と帰り半分を残す"
+          },
+          "next": "B20_06",
+          "set": {
+            "B20.keptReturn": true
+          }
+        }
+      ]
+    },
+    "B20_06": {
+      "bg": "bakery",
+      "cast": [
+        "nell"
+      ],
+      "text": {
+        "en": [
+          "She puts both halves on the bakery table after closing the front blind. Going and returning. One punched by life, one never punched at all.",
+          "The return half has her own handwriting on the envelope she kept it in. The stub has only the printed number.",
+          "The return half is softer at the fold. Nell has opened that envelope on other November nights. The going half has never been opened by her until the book.",
+          "Ivy wipes the table first. A clean table is not ceremony. It is how a bakery makes room for a fact.",
+          "Ivy looks and says nothing useful, which is a kindness."
+        ],
+        "ja": [
+          "表のブラインドを下ろしてから、両方の半分をパン屋の台に置く。行きと帰り。片方は人生に使い切られ、片方は一度もパンチされていない。",
+          "帰り半分には、しまっていた封筒に彼女自身の字がある。半券には、印刷された番号だけがある。",
+          "帰り半分は折り目が柔らかい。ネルは別の十一月の夜にも、その封筒を開けた。行きの半分を彼女が開けたのは、本まで一度もない。",
+          "アイビーは先に台を拭く。きれいな台は式典ではない。パン屋が事実のために場所を作るやり方だ。",
+          "アイビーは見て、役に立つことは言わない。それが親切だ。"
+        ]
+      },
+      "next": "B20_END"
+    },
+    "B20_BE1": {
+      "bg": "library",
+      "bgm": "tense",
+      "text": {
+        "en": [
+          "The money is clean. The stub leaves her hand. The man thanks her for helping the display.",
+          "By morning the memorial case holds a punched ticket numbered 1147. The punch is fresh. The town will be shown a boarding that never happened.",
+          "Nell still has the return half. It now contradicts a public object.",
+          "The notes are new. New money on memorial week is a kind of hurry.",
+          "Nell puts the money in the bakery tin and hates the sound it makes. By morning the display case will hold a punched lie, and the tin will still close.",
+          "A contradiction that arrives after the display is already believed is only a private grief."
+        ],
+        "ja": [
+          "金はきれいだ。半券は手を離れる。男は、展示を助けてくれてありがとうと言う。",
+          "朝までに、慰霊のケースにはパンチ済みの1147が入る。パンチは新しい。町は、起きなかった乗船を見せられる。",
+          "ネルにはまだ帰り半分がある。それは、公の物と食い違う。",
+          "紙幣は新しい。慰霊の週の新しい金は、急ぎの一種だ。",
+          "ネルは金をパン屋の缶に入れ、その音を憎む。朝までに展示ケースはパンチされた嘘を持ち、缶はそれでも閉まる。",
+          "展示がすでに信じられたあとで届く食い違いは、私的な喪でしかない。"
+        ]
+      },
+      "badEnd": true,
+      "hint": {
+        "en": "A buyer who wants old ferry paper on memorial week is not collecting souvenirs.",
+        "ja": "慰霊の週に古い連絡船の紙を欲しがる買い手は、土産を集めているのではない。"
+      }
+    },
+    "B20_END": {
+      "text": {
+        "en": [
+          "20:44. The cold store is still locked.",
+          "Nell understands that a ticket can prove a boy meant to travel. It cannot prove where he stood when the boat left.",
+          "She puts both halves back, separately. A ticket can say he meant to go. The locked door on the pier is still the thing that will have to say where he stood.",
+          "The library card can prove the book waited. Waiting is not the same as arriving."
+        ],
+        "ja": [
+          "二十時四十四分。冷蔵室はまだ施錠されている。",
+          "ネルは分かる。切符は、少年が旅をするつもりだったことを証明できる。船が出たとき、彼がどこに立っていたかは証明できない。",
+          "両方の半分を、別々に戻す。切符は、彼が行くつもりだったと言える。彼がどこに立っていたかを言わなければならないのは、まだ桟橋の鍵のかかった扉だ。",
+          "図書館のカードは、本が待ったことを証明できる。待つことと、着くことは同じではない。"
+        ]
+      },
+      "end": true
+    }
+  }
+}

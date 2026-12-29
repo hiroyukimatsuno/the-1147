@@ -1,0 +1,358 @@
+{
+  "A20": {
+    "A20_01": {
+      "en": [
+        "The gangway flexes under Rowan's boots. The Star is older than the memorial rope and less interested in being sold than the owner is.",
+        "Tom's hands keep working. A captain who stops coiling has to look at the man asking."
+      ],
+      "ja": [
+        "歩み板がローワンの靴の下でしなる。スターは慰霊の綱より古く、売られることには持ち主ほど興味がない。",
+        "トムの手は動き続ける。巻くのをやめた船長は、聞く男を見なければならない。"
+      ]
+    },
+    "A20_02": {
+      "en": [
+        "Weather is the door Tom is willing to open. Behind it he has already put a truck, a crate, and an order.",
+        "Rowan does not thank him for the weather. He writes 23:20 again, as if the second writing could make the cancellation heavier."
+      ],
+      "ja": [
+        "天候は、トムが開けてもよい扉だ。その奥に、彼はすでにトラックと箱と命令を置いている。",
+        "ローワンは天候に礼を言わない。二十三時二十分をもう一度書く。二度書けば、解除が重くなるみたいに。"
+      ]
+    },
+    "A20_03": {
+      "en": [
+        "Tom's account stops at the bar. He does not describe the far shore. A lost crate has an end. A locked room, if he knows of one, does not get a sentence.",
+        "Rowan asks whether the crate was on the manifest. Tom says the manifest was dispatch's paper. The sentence is true and incomplete, which is how captains survive owners."
+      ],
+      "ja": [
+        "トムの話は浅瀬で止まる。向こう岸は語らない。失われた箱には終わりがある。鍵のかかった部屋を知っているとしても、文にはならない。",
+        "ローワンは、箱が積荷表にあったかと聞く。トムは、積荷表は通信の紙だと言う。文は本当で、不完全だ。船長が持ち主のもとで生き残るやり方だ。"
+      ]
+    },
+    "A20_04": {
+      "en": [
+        "Work was scarce. Rowan writes that too. Scarcity is not a defense. It is a reason a man can live with.",
+        "The published minute, Tom says, belonged to the board and the book. He kept the boat. Other people kept the story."
+      ],
+      "ja": [
+        "仕事が少なかった。ローワンはそれも書く。少なさは弁護ではない。人が生きていける理由だ。",
+        "公表の一分は、掲示と帳簿のものだった、とトムは言う。彼は船を持った。話は、別の人たちが持った。"
+      ]
+    },
+    "A20_05": {
+      "en": [
+        "The open hold is an invitation with no witness attached. Rowan has already learned what a path without a witness costs.",
+        "Tom does not stop him with a hand. He stops him with the sentence about the volunteers. That is enough of a warning if Rowan is still keeping one thing at a time."
+      ],
+      "ja": [
+        "開いた船倉は、証人のつかない招きだ。証人のない道の代価は、ローワンはもう学んでいる。",
+        "トムは手で止めない。手伝いについての文で止める。一度に一つをまだ守っているなら、警告としてはそれで足りる。"
+      ]
+    },
+    "A20_06": {
+      "en": [
+        "The padlock is bright where hands have touched it recently. A lock that is checked often is a lock someone still fears.",
+        "Rowan writes NEW LOCK, OLD DOOR. He does not try the hasp. Trying would make him the man who touched company property on a memorial night."
+      ],
+      "ja": [
+        "南京錠は、最近手が触れたところだけ明るい。よく確かめられる錠は、まだ誰かが恐れている錠だ。",
+        "ローワンは新しい錠、古い扉、と書く。掛け金には触れない。触れれば、慰霊の夜に会社の物に触れた男になる。"
+      ]
+    },
+    "A20_BE1": {
+      "en": [
+        "The hold smells of diesel and wet rope. There is no crate. There is only the sound of Pike's shoes on the ladder, arriving exactly when a search becomes a scene.",
+        "Rowan understands, too late, that the open hatch was not carelessness. It was a door left ready for a constable who liked to see for himself."
+      ],
+      "ja": [
+        "船倉は軽油と濡れた綱の匂いがする。箱はない。あるのは、捜索が場面になるちょうどそのときに来る、梯子のパイクの靴音だけだ。",
+        "ローワンは遅れて分かる。開いたハッチは不注意ではない。自分の目で見たがる巡査のために、用意された扉だった。"
+      ]
+    },
+    "A20_END": {
+      "en": [
+        "The dispatch lamp is a small square above the pier. Rowan walks toward it with the captain's sentences still wet in the notebook."
+      ],
+      "ja": [
+        "通信室の灯は、桟橋の上の小さな四角だ。ローワンは、船長の文がまだ手帳で乾かないうちに、そこへ歩く。"
+      ]
+    }
+  },
+  "A21": {
+    "A21_01": {
+      "en": [
+        "The store door sweats a thin line of cold onto the boards. Rowan stands where the lamp reaches the lock and not where a volunteer can call this a raid.",
+        "A reason, in his notebook, is now a page: pencil or crate, and a captain who will stand still long enough to see a door open."
+      ],
+      "ja": [
+        "冷蔵室の扉は、板へ細い冷たさを汗のように出す。ローワンは、灯が錠に届く場所に立ち、手伝いが踏み込みと呼べる場所には立たない。",
+        "手帳の中で、理由はいまや一頁だ。鉛筆か箱か、そして扉が開くのを見るあいだ立っていられる船長。"
+      ]
+    },
+    "A21_02": {
+      "en": [
+        "Forcing the lock would be faster. Speed is what the night is selling. Rowan does not buy it."
+      ],
+      "ja": [
+        "錠をこじ開ければ早い。速さは、この夜が売っているものだ。ローワンは買わない。"
+      ]
+    },
+    "A21_03": {
+      "en": [
+        "The room is empty of cargo. Emptiness is not innocence. Someone cleaned this place and left the one thing cleaning could not take: a time written where a boy could reach.",
+        "Rowan does not say Eli. He says shoulder height, and the minute, and the fact that the door was locked from outside. Tom looks at the wall and then at the pier, as if the boat might still be waiting for an order that was never honest.",
+        "The photograph is for the notebook. The wall itself stays. A scratch that is moved becomes a claim."
+      ],
+      "ja": [
+        "部屋に荷はない。空虚は潔白ではない。誰かがここを洗い、洗いでは取れないものを一つ残した。少年の手が届く場所に書かれた時刻だ。",
+        "ローワンはイーライとは言わない。肩の高さ、一分、そして扉が外から施錠されていたことを言う。トムは壁を見て、それから桟橋を見る。船がまだ、正直でなかった命令を待っているかのように。",
+        "写真は手帳のためだ。壁そのものは残る。動かされた傷は、主張になる。"
+      ]
+    },
+    "A21_04": {
+      "en": [
+        "Ned's outrage arrives before his questions. Men who arrive with outrage first usually already know what the room contains.",
+        "Rowan asks who held the key six years ago. Ned says company property again. The repetition is useful. A repeated noun is a place a later question can stand."
+      ],
+      "ja": [
+        "ネッドの怒りは、質問より先に着く。怒りを先に持ってくる男は、たいてい部屋に何があるかをすでに知っている。",
+        "ローワンは、六年前に鍵を持っていたのは誰かと聞く。ネッドはまた会社の物だと言う。繰り返しは使える。繰り返された名詞は、あとの問いが立てる場所だ。"
+      ]
+    },
+    "A21_05": {
+      "en": [
+        "The bakery sack is ridiculous and therefore honest. Rowan writes the contents: keys, count, time.",
+        "Ned looks at the open door as if the wall might speak before he can. Rowan does not help the wall. The wall has already done its work."
+      ],
+      "ja": [
+        "パン屋の袋は滑稽で、だから正直だ。ローワンは中身を書く。鍵、数、時刻。",
+        "ネッドは、壁が自分より先に話すかもしれないという顔で開いた扉を見る。ローワンは壁を助けない。壁はもう仕事を終えている。"
+      ]
+    },
+    "A21_06": {
+      "en": [
+        "Ned's smile returns on the third step away. A smile that returns that quickly was never gone. It was only waiting for the door to be someone else's problem.",
+        "Rowan writes LET WALK. The sentence feels unfinished. Unfinished is still better than a chase the volunteers can retell."
+      ],
+      "ja": [
+        "三歩離れたところで、ネッドの笑みが戻る。そんなに早く戻る笑みは、消えていなかった。扉が他人の問題になるのを待っていただけだ。",
+        "ローワンは歩かせた、と書く。文は未完に感じる。未完でも、手伝いが語り直せる追跡よりはいい。"
+      ]
+    },
+    "A21_BE1": {
+      "en": [
+        "The broken lock lies on the boards like a small confession that points the wrong way.",
+        "Pike does not look at the wall. He looks at the constable's hands. The night rearranges itself around that preference."
+      ],
+      "ja": [
+        "壊れた錠は、間違った方向を指す小さな自白のように板の上にある。",
+        "パイクは壁を見ない。巡査の手を見る。夜は、その好みのまわりに組み直される。"
+      ]
+    },
+    "A21_END": {
+      "en": [
+        "Nell's coat is buttoned to the throat. She has come as far as the path and no farther, which is how she has survived six years of other people's doors."
+      ],
+      "ja": [
+        "ネルのコートは喉まで留められている。道まで来て、それより先へは来ない。他人の扉が六年続いても、彼女がそうして残ったやり方だ。"
+      ]
+    }
+  },
+  "B18": {
+    "B18_01": {
+      "en": [
+        "The tide table is swollen at the edges from years of damp. The stub was dry. Someone kept the paper better than the book.",
+        "Nell turns the stub once. No name. No hole. The printed minute is 11:47, which is the minute the town has practiced until it sounds like weather.",
+        "She serves the rolls. Her hands know the price. The rest of her is standing on a pier that is six years away."
+      ],
+      "ja": [
+        "潮汐表は、何年もの湿りで端が腫れている。半券は乾いていた。誰かが本より紙をよく守った。",
+        "ネルは半券を一度返す。名はない。穴もない。刷られた一分は十一時四十七分で、町が天気のように聞こえるまで練習した一分だ。",
+        "ロールを出す。手は値段を知っている。ほかの彼女は、六年先の桟橋に立っている。"
+      ]
+    },
+    "B18_02": {
+      "en": [
+        "The shop bell rings and no one comes in. Even the door seems to wait.",
+        "Nell could hide the stub in the flour. Flour keeps secrets until someone sifts them. She does not want a secret that needs sifting."
+      ],
+      "ja": [
+        "店の鈴が鳴り、誰も入ってこない。扉まで待っているみたいだ。",
+        "半券を粉に隠すこともできる。粉は、誰かがふるうまで秘密を守る。ふるいの要る秘密は、ほしくない。"
+      ]
+    },
+    "B18_03": {
+      "en": [
+        "Ivy remembers the two rolls because Eli paid in coins and counted them twice. He was always exact with small money and careless with goodbyes.",
+        "Nell thanks her. The thanks is for the rolls, and for Ned's name, and for the finger that did not smear the number."
+      ],
+      "ja": [
+        "アイビーがロール二つを覚えているのは、イーライが硬貨で払い、二度数えたからだ。彼は小さい金にはいつも正確で、別れにはぞんざいだった。",
+        "ネルは礼を言う。ロールへの礼であり、ネッドの名への礼であり、番号を汚さなかった指への礼だ。"
+      ]
+    },
+    "B18_04": {
+      "en": [
+        "The lie sits between them like a tray that has been set down too hard.",
+        "Nell wraps the next fish as if paper could cover a number. Ivy goes back to the string. Some kindnesses are only the refusal to ask again."
+      ],
+      "ja": [
+        "嘘は、強く置かれすぎた盆のように、二人のあいだにある。",
+        "ネルは、紙が番号を覆えるみたいに次の魚を包む。アイビーは紐へ戻る。親切の中には、もう聞かないことだけの親切がある。"
+      ]
+    },
+    "B18_05": {
+      "en": [
+        "Thirty steps is also the distance between a shop that knows her and a window that knew her brother.",
+        "Ned's question about a card is a kind of punch. It tries to put Eli into the memorial inventory, priced and available."
+      ],
+      "ja": [
+        "三十歩は、彼女を知る店と、兄を知っていた窓口との距離でもある。",
+        "カードについてのネッドの問いは、パンチの一種だ。イーライを慰霊の在庫に入れようとする。値段がつき、買えるものとして。"
+      ]
+    },
+    "B18_06": {
+      "en": [
+        "The library clerk asks if she wants the rest of the Ward box. Nell says no. A box that waited six years can wait one more night for a person who is allowed to open it.",
+        "She hangs up and writes HOLDING FEE on the flour ticket, then crosses out the amount. Money is not the point. The wish to make the book ordinary is the point."
+      ],
+      "ja": [
+        "図書館の係は、ウォードの箱の残りが要るかと聞く。ネルはいいえと言う。六年待った箱は、開ける資格のある人のために、もう一夜待てる。",
+        "電話を切り、粉の伝票に保管料と書き、金額を消す。金が要点ではない。本を普通のものにしたかった意志が要点だ。"
+      ]
+    },
+    "B18_BE1": {
+      "en": [
+        "The stub disappears under the wood with a small dry sound. Nell hears the punch more loudly than the disappearance. The tool is still ready. The paper is not hers.",
+        "On the walk back the thirty steps feel longer. A ticket can be taken without a struggle if the hand that takes it is already smiling."
+      ],
+      "ja": [
+        "半券は小さく乾いた音で木の下へ消える。ネルには、消える音よりパンチのほうが大きく聞こえる。道具はまだ用意ができている。紙は、もう彼女のものではない。",
+        "戻る三十歩は、より長く感じる。取る手がすでに笑っていれば、切符は争わずに取られる。"
+      ]
+    },
+    "B18_END": {
+      "en": [
+        "In the drawer the two halves do not touch. Nell leaves a finger of space between them. A crossing that never happened does not need to be forced into a pair."
+      ],
+      "ja": [
+        "引き出しの中で、二つの半分は触れない。ネルは指一本ぶんの隙間を残す。起きなかった横断を、無理に対にする必要はない。"
+      ]
+    }
+  },
+  "B19": {
+    "B19_01": {
+      "en": [
+        "The working path smells of tar and fish ice. Ceremony has not reached this side yet. Nell prefers it.",
+        "She keeps the stub against her ribs, where a bump would tell her if it moved. Objects are more reliable than speeches."
+      ],
+      "ja": [
+        "作業の道はタールと魚の氷の匂いがする。式典はまだこちら側へ来ていない。ネルはそれを好む。",
+        "半券を肋骨に当てて持つ。動けば、ぶつかった感触で分かる。物は演説より頼りになる。"
+      ]
+    },
+    "B19_03": {
+      "en": [
+        "Rowan's notebook is open. He does not turn it toward her. She is grateful for a page that does not demand to be fed.",
+        "If she showed the stub now, it would become his object. She is not ready for her brother to become evidence before he is allowed to remain a person."
+      ],
+      "ja": [
+        "ローワンの手帳は開いている。彼女のほうへは向けない。食べさせろと要求しない頁に、彼女は感謝する。",
+        "いま半券を見せれば、それは彼の物になる。兄が人のままでいることを許される前に、証拠になるのはまだ早い。"
+      ]
+    },
+    "B19_04": {
+      "en": [
+        "The new padlock has a brighter face than the hinges. Nell looks at both. New metal on old wood is a sentence even a baker can read.",
+        "Someone has swept the boards in front of the store. Sweeping is what people do when they want a place to look unused."
+      ],
+      "ja": [
+        "新しい南京錠は、蝶番より顔が明るい。ネルは両方を見る。古い木の新しい金は、パン屋にも読める文だ。",
+        "部屋の前の板が掃かれている。使われていないように見せたいとき、人は掃く。"
+      ]
+    },
+    "B19_06": {
+      "en": [
+        "Mara's voice was not warm. Warmth would have been a kind of claim. The warning was only a direction, and Nell can use a direction."
+      ],
+      "ja": [
+        "マラの声は温かくなかった。温かさは、主張の一種になっただろう。警告は方向でしかなく、ネルは方向を使える。"
+      ]
+    },
+    "B19_07": {
+      "en": [
+        "Nell does not invent a reason to climb the dispatch stair. A dark window is allowed to stay dark."
+      ],
+      "ja": [
+        "ネルは通信室の階段を上る理由を作らない。暗い窓は、暗いままでいていい。"
+      ]
+    },
+    "B19_08": {
+      "en": [
+        "Cass's coat is too thin for the pier wind. The recorder is the warmer object. Nell checks the dark light twice.",
+        "Radio can make a brother into a segment before a sister has decided what the stub is for."
+      ],
+      "ja": [
+        "キャスのコートは桟橋の風には薄い。録音機のほうが暖かい物だ。ネルは消えた灯を二度確かめる。",
+        "ラジオは、妹が半券の用途を決める前に、兄をコーナーにできる。"
+      ]
+    },
+    "B19_09": {
+      "en": [
+        "Cass repeats the number once, quietly, as if practicing not to put music under it.",
+        "Nell gives her the fact and not the paper. A fact can be refused later. Paper, once handed over, starts belonging to the person who holds it."
+      ],
+      "ja": [
+        "キャスは番号を一度、静かに繰り返す。その下に音楽を置かない練習をするみたいに。",
+        "ネルは事実を渡し、紙は渡さない。事実はあとで拒める。紙は、渡した瞬間から、持っている人のものになり始める。"
+      ]
+    },
+    "B19_10": {
+      "en": [
+        "Behind her, Cass does not call a second time. Nell counts that as a kind of manners the station does not always have."
+      ],
+      "ja": [
+        "後ろで、キャスは二度目を呼ばない。ネルはそれを、局がいつも持っているとは限らない礼儀として数える。"
+      ]
+    },
+    "B19_11": {
+      "en": [
+        "The key ring has more keys than a memorial night should need. Nell looks at the cold-store key without knowing which one it is. Not knowing is safer than guessing.",
+        "Ned's lost is a small word. It tries to make her a tourist on her own pier."
+      ],
+      "ja": [
+        "鍵束は、慰霊の夜が必要とするより多い。ネルは、どれがそうか分からないまま冷蔵室の鍵を見る。当て推量より、分からないほうが安全だ。",
+        "ネッドの迷ったかは小さな語だ。自分の桟橋で、彼女を観光客にしようとする。"
+      ]
+    },
+    "B19_12": {
+      "en": [
+        "The oven heat finds the place in her coat where the stub sits. She moves a step back. Paper and ovens are a bad pair.",
+        "Under the till, 1147 looks like a price. She leaves it there anyway. A price can be a reminder."
+      ],
+      "ja": [
+        "窯の熱が、コートの半券のある場所を見つける。一歩下がる。紙と窯は悪い組み合わせだ。",
+        "レジの下で、1147は値段に見える。それでもそこに残す。値段は、覚え書きにもなる。"
+      ]
+    },
+    "B19_BE1": {
+      "en": [
+        "The store is ordinary only while the door is open. Nell understands that one second too late.",
+        "She does not scream at once. Screaming would make the lock into a story Ned could tell first. By the time she decides, the signal is already gone."
+      ],
+      "ja": [
+        "部屋が普通なのは、扉が開いているあいだだけだ。ネルはそれを一秒遅れて知る。",
+        "すぐには叫ばない。叫べば、錠はネッドが先に語れる話になる。決める頃には、電波はもうない。"
+      ]
+    },
+    "B19_END": {
+      "en": [
+        "The library windows are yellow. Yellow windows look like permission. Nell knows better. A shelf keeps paper. It does not keep a night."
+      ],
+      "ja": [
+        "図書館の窓は黄色い。黄色い窓は許可に見える。ネルはそうは思わない。棚は紙を守る。夜は守らない。"
+      ]
+    }
+  }
+}

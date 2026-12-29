@@ -1,0 +1,259 @@
+{
+  "id": "B18",
+  "protagonist": "B",
+  "hour": 18,
+  "title": {
+    "en": "Unpunched",
+    "ja": "穴のない切符"
+  },
+  "summary": {
+    "en": "A stub falls out of a donated book. Nell has to decide who is allowed to see it.",
+    "ja": "寄付の本から半券が落ちる。ネルは、誰に見せるかを決めなければならない。"
+  },
+  "start": "B18_01",
+  "nodes": {
+    "B18_01": {
+      "bg": "cg_stub",
+      "bgm": "calm",
+      "cast": [],
+      "place": {
+        "en": "Bell & Salt",
+        "ja": "ベル＆ソルト"
+      },
+      "text": {
+        "en": [
+          "The library sends its unsold donations in a flour sack. Ivy cuts the string. Nell takes the books that will wrap fish.",
+          "The night counter is already open. Two customers want rolls. The memorial has made the town hungry for small ordinary things.",
+          "A tide table opens by itself. The stub slides to the counter. It stops against a heel of brown bread, as if it had chosen the least ceremonial place in the shop.",
+          "[[sailing 1147]]. Eli's name is not on it. Tickets from that year did not carry names. The number is enough.",
+          "The punch square is clean. Nell has seen punched tickets. They look used. This one looks as if the night never touched it.",
+          "The tide table is swollen at the edges from years of damp. The stub was dry. Someone kept the paper better than the book.",
+          "Nell turns the stub once. No name. No hole. The printed minute is 11:47, which is the minute the town has practiced until it sounds like weather.",
+          "She serves the rolls. Her hands know the price. The rest of her is standing on a pier that is six years away.",
+          "Nell knows the [[return half]] in her own drawer. She has never had the going half. Until now."
+        ],
+        "ja": [
+          "図書館は、売れ残りの寄付本を粉袋に入れてよこす。アイビーが紐を切る。ネルは、魚を包む本を取る。",
+          "夜のカウンターはもう開いている。客が二人、ロールを欲しがる。慰霊が、町を小さな普通のものへ飢えさせている。",
+          "潮汐表がひとりでに開く。半券がカウンターへ滑る。黒パンの踵に当たって止まる。店でいちばん式典らしくない場所を選んだみたいに。",
+          "[[sailing 1147]]。イーライの名はない。あの年の切符に名は入らなかった。番号で足りる。",
+          "パンチの枠はきれいだ。ネルはパンチされた切符を見たことがある。使われた顔をしている。これは、夜に触れられなかったみたいだ。",
+          "潮汐表は、何年もの湿りで端が腫れている。半券は乾いていた。誰かが本より紙をよく守った。",
+          "ネルは半券を一度返す。名はない。穴もない。刷られた一分は十一時四十七分で、町が天気のように聞こえるまで練習した一分だ。",
+          "ロールを出す。手は値段を知っている。ほかの彼女は、六年先の桟橋に立っている。",
+          "ネルは、自分の引き出しにある[[return half]]を知っている。行きの半分は、持ったことがなかった。いままで。"
+        ]
+      },
+      "next": "B18_02"
+    },
+    "B18_02": {
+      "bg": "bakery",
+      "cast": [
+        "nell",
+        "ivy"
+      ],
+      "text": {
+        "en": [
+          "Ivy sees her face and stops cutting.",
+          "\"If that is what I think it is,\" Ivy says, \"it does not belong on this counter.\"",
+          "The shop bell rings and no one comes in. Even the door seems to wait.",
+          "Nell could hide the stub in the flour. Flour keeps secrets until someone sifts them. She does not want a secret that needs sifting.",
+          "The customers are still waiting. Nell has to decide what the stub is, before the shop decides for her."
+        ],
+        "ja": [
+          "アイビーはネルの顔を見て、切る手を止める。",
+          "「それがわたしの思うものなら」とアイビーは言う。「このカウンターに置くものじゃない」",
+          "店の鈴が鳴り、誰も入ってこない。扉まで待っているみたいだ。",
+          "半券を粉に隠すこともできる。粉は、誰かがふるうまで秘密を守る。ふるいの要る秘密は、ほしくない。",
+          "客はまだ待っている。店が先に決める前に、ネルは半券が何なのかを決めなければならない。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Tell Ivy what it is",
+            "ja": "アイビーに正体を言う"
+          },
+          "next": "B18_03",
+          "set": {
+            "B18.toldIvy": true,
+            "B18.keptStub": true
+          }
+        },
+        {
+          "text": {
+            "en": "Say it is a bookmark",
+            "ja": "栞だと言う"
+          },
+          "next": "B18_04",
+          "set": {
+            "B18.toldIvy": false,
+            "B18.keptStub": true
+          }
+        }
+      ]
+    },
+    "B18_03": {
+      "text": {
+        "en": [
+          "Ivy turns the stub over with a floury finger and does not touch the printed number.",
+          "\"He came in that night for two rolls. He said he would eat them on the far side.\"",
+          "\"The punch should have bitten this. Ned was on the window. I remember because he overcharged a tourist and laughed.\"",
+          "Ivy remembers the two rolls because Eli paid in coins and counted them twice. He was always exact with small money and careless with goodbyes.",
+          "Nell thanks her. The thanks is for the rolls, and for Ned's name, and for the finger that did not smear the number.",
+          "Ivy puts the stub back in Nell's hand. \"Keep it off the counter. Counters talk.\""
+        ],
+        "ja": [
+          "アイビーは粉のついた指で半券を裏返し、印刷された番号には触れない。",
+          "「あの夜、彼はロールを二つ買いに来た。向こう岸で食べると言った」",
+          "「パンチは、これを噛んでいるはずだ。窓口はネッドだった。覚えている。観光客から取りすぎて、笑ったから」",
+          "アイビーがロール二つを覚えているのは、イーライが硬貨で払い、二度数えたからだ。彼は小さい金にはいつも正確で、別れにはぞんざいだった。",
+          "ネルは礼を言う。ロールへの礼であり、ネッドの名への礼であり、番号を汚さなかった指への礼だ。",
+          "アイビーは半券をネルの手に戻す。「カウンターから離して。カウンターはしゃべる」"
+        ]
+      },
+      "next": "B18_05"
+    },
+    "B18_04": {
+      "text": {
+        "en": [
+          "Ivy looks at the stub, then at Nell, and accepts the lie the way bakers accept a late oven.",
+          "\"Then keep your bookmark off the dough,\" she says.",
+          "The lie sits between them like a tray that has been set down too hard.",
+          "Nell wraps the next fish as if paper could cover a number. Ivy goes back to the string. Some kindnesses are only the refusal to ask again.",
+          "She does not ask a second question. Nell is grateful, and does not like being grateful for a lie."
+        ],
+        "ja": [
+          "アイビーは半券を見て、ネルを見て、パン職人が遅れた窯を受け入れるように嘘を受け入れる。",
+          "「なら、その栞を生地から離しておきな」と彼女は言う。",
+          "嘘は、強く置かれすぎた盆のように、二人のあいだにある。",
+          "ネルは、紙が番号を覆えるみたいに次の魚を包む。アイビーは紐へ戻る。親切の中には、もう聞かないことだけの親切がある。",
+          "二度目の問いはしない。ネルは感謝する。嘘のために感謝するのは、好きではない。"
+        ]
+      },
+      "next": "B18_05"
+    },
+    "B18_05": {
+      "bg": "window",
+      "cast": [
+        "nell"
+      ],
+      "place": {
+        "en": "Ticket window",
+        "ja": "切符窓口"
+      },
+      "text": {
+        "en": [
+          "The window is thirty steps from the bakery. Nell counts them without meaning to. Thirty is close enough to be seen, and far enough to turn back.",
+          "Memorial cards hang in the glass. A bell, a date, a price. Ned Pike is selling them with the smile he uses for weather and for grief.",
+          "The punch sits beside the cards. It is the same kind of tool as six years ago. Nell does not know if it is the same punch. She knows the hole is the point.",
+          "He sees Nell and brightens, which is worse than if he had looked away.",
+          "Thirty steps is also the distance between a shop that knows her and a window that knew her brother.",
+          "Ned's question about a card is a kind of punch. It tries to put Eli into the memorial inventory, priced and available.",
+          "\"Come to buy a card for the brother?\" he asks."
+        ],
+        "ja": [
+          "窓口はパン屋から三十歩だ。ネルはつもりもなく数える。三十歩は、見られるには近く、引き返すには遠い。",
+          "硝子に慰霊カードが掛かっている。鐘、日付、値段。ネッド・パイクは、天気にも喪にも使う笑みで売っている。",
+          "カードの横にパンチがある。六年前と同じ種類の道具だ。同じパンチかどうかは分からない。分かるのは、穴が要点だということだ。",
+          "ネルを見て顔を明るくする。目を逸らされるより悪い。",
+          "三十歩は、彼女を知る店と、兄を知っていた窓口との距離でもある。",
+          "カードについてのネッドの問いは、パンチの一種だ。イーライを慰霊の在庫に入れようとする。値段がつき、買えるものとして。",
+          "「兄さんのカードを買いに来たのか」と彼は聞く。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Show him the stub",
+            "ja": "半券を見せる"
+          },
+          "next": "B18_BE1"
+        },
+        {
+          "text": {
+            "en": "Buy nothing and leave",
+            "ja": "何も買わずに離れる"
+          },
+          "next": "B18_06"
+        }
+      ]
+    },
+    "B18_06": {
+      "bg": "bakery",
+      "cast": [
+        "nell"
+      ],
+      "sfx": "phone",
+      "text": {
+        "en": [
+          "She walks back with the stub still unpunched. Her hand is steady. That annoys her.",
+          "Ned does not call after her. A man who does not call after you has either lost interest or decided to wait.",
+          "On the bakery phone, the library answers. The tide table came from a box marked WARD, held six years, released this month because the holding fee ran out.",
+          "Eli returned nothing. Someone else put the book in the box. Someone else paid to make the box ordinary again.",
+          "The library clerk asks if she wants the rest of the Ward box. Nell says no. A box that waited six years can wait one more night for a person who is allowed to open it.",
+          "She hangs up and writes HOLDING FEE on the flour ticket, then crosses out the amount. Money is not the point. The wish to make the book ordinary is the point.",
+          "Nell writes the library sentence on a flour ticket. She does not write who paid."
+        ],
+        "ja": [
+          "半券は穴のないまま、彼女は戻る。手は震えない。それが癪だ。",
+          "ネッドは呼び止めない。呼び止めない男は、興味を失ったか、待つと決めたかだ。",
+          "パン屋の電話に、図書館が出る。潮汐表はウォードと書かれた箱から来た。六年預かり、保管料が尽きたので今月出された。",
+          "イーライは何も返していない。本を箱に入れたのは、別の誰かだ。箱をまた普通のものにしたのも、別の誰かだ。",
+          "図書館の係は、ウォードの箱の残りが要るかと聞く。ネルはいいえと言う。六年待った箱は、開ける資格のある人のために、もう一夜待てる。",
+          "電話を切り、粉の伝票に保管料と書き、金額を消す。金が要点ではない。本を普通のものにしたかった意志が要点だ。",
+          "ネルは図書館の文を粉の伝票に書く。誰が払ったかは書かない。"
+        ]
+      },
+      "next": "B18_END"
+    },
+    "B18_BE1": {
+      "bg": "window",
+      "bgm": "tense",
+      "cast": [
+        "nell",
+        "ned"
+      ],
+      "text": {
+        "en": [
+          "Ned takes the stub before she has finished holding it out. He smiles with only his mouth.",
+          "\"Souvenirs,\" he says. \"People fake these.\"",
+          "He puts it under the counter. The window light stays warm. The punch stays where it is.",
+          "The stub disappears under the wood with a small dry sound. Nell hears the punch more loudly than the disappearance. The tool is still ready. The paper is not hers.",
+          "On the walk back the thirty steps feel longer. A ticket can be taken without a struggle if the hand that takes it is already smiling.",
+          "Nell leaves with an empty hand and the sudden knowledge that the night has already chosen a side."
+        ],
+        "ja": [
+          "差し出し終わる前に、ネッドが半券を取る。口だけで笑う。",
+          "「土産物だ」と彼は言う。「偽造する人がいる」",
+          "カウンターの下へ入れる。窓口の灯は暖かいままだ。パンチは、そこに残る。",
+          "半券は小さく乾いた音で木の下へ消える。ネルには、消える音よりパンチのほうが大きく聞こえる。道具はまだ用意ができている。紙は、もう彼女のものではない。",
+          "戻る三十歩は、より長く感じる。取る手がすでに笑っていれば、切符は争わずに取られる。",
+          "ネルは空手で離れ、この夜がすでに側を選んだことを知る。"
+        ]
+      },
+      "badEnd": true,
+      "hint": {
+        "en": "Do not hand an unpunched ticket to the man who should have punched it.",
+        "ja": "穴を開けるはずだった男に、穴のない切符を渡してはいけない。"
+      }
+    },
+    "B18_END": {
+      "text": {
+        "en": [
+          "18:52. The pier lights come on one by one.",
+          "Nell puts the stub in the same drawer as the return half. Two pieces of one crossing. Neither of them used.",
+          "In the drawer the two halves do not touch. Nell leaves a finger of space between them. A crossing that never happened does not need to be forced into a pair.",
+          "She shuts the drawer. The bakery bell on the door rings for a late customer. Ordinary sound. She answers it."
+        ],
+        "ja": [
+          "十八時五十二分。桟橋の灯が一つずつ点く。",
+          "ネルは半券を、帰り半分と同じ引き出しに入れる。一つの横断の、二つの欠片。どちらも使われていない。",
+          "引き出しの中で、二つの半分は触れない。ネルは指一本ぶんの隙間を残す。起きなかった横断を、無理に対にする必要はない。",
+          "引き出しを閉める。遅い客に、扉の鈴が鳴る。普通の音だ。彼女はそれに答える。"
+        ]
+      },
+      "end": true
+    }
+  }
+}

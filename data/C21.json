@@ -1,0 +1,206 @@
+{
+  "id": "C21",
+  "protagonist": "C",
+  "hour": 21,
+  "title": {
+    "en": "What she signed",
+    "ja": "署名したもの"
+  },
+  "summary": {
+    "en": "Mara decides whether she will read the correction herself.",
+    "ja": "マラは、訂正を自分で読むかを決める。"
+  },
+  "start": "C21_01",
+  "nodes": {
+    "C21_01": {
+      "bg": "dispatch",
+      "bgm": "sad",
+      "cast": [
+        "mara"
+      ],
+      "place": {
+        "en": "Dispatch room",
+        "ja": "通信室"
+      },
+      "text": {
+        "en": [
+          "The reading card is on the desk. 23:47. Mara has copied it so often the numbers look like furniture.",
+          "The far-shore boat is listed on the old board by the stair. 21:30. A person can still leave.",
+          "The 21:30 boat is a real departure. Mara can hear its earlier horn from the stair if the wind is right. Leaving would be easy to describe afterward as fatigue.",
+          "The reading card waits. A card can be read by someone who did not write the minute. That is why leaving is tempting, and why it fails.",
+          "She can leave town on the 21:30 boat to the far shore and let someone else read. The Star is not the only hull in the bay."
+        ],
+        "ja": [
+          "朗読のカードが机にある。二十三時四十七分。何度も写したので、数字は家具のように見える。",
+          "階段脇の古い掲示に、向こう岸の船がある。二十一時三十分。人はまだ出られる。",
+          "二十一時三十分の船は、本当の出港だ。風がよければ、階段からその前の汽笛が聞こえる。去ることは、あとから疲れとして説明しやすい。",
+          "朗読のカードが待つ。カードは、その一分を書かなかった人にも読める。だから去ることは誘惑で、だから失敗する。",
+          "二十一時三十分の向こう岸行きに乗って町を出、誰かに読ませることもできる。湾にある船体は、スターだけではない。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Take the 21:30 boat",
+            "ja": "二十一時三十分の船に乗る"
+          },
+          "next": "C21_BE1"
+        },
+        {
+          "text": {
+            "en": "Stay for the reading",
+            "ja": "朗読のために残る"
+          },
+          "next": "C21_02"
+        }
+      ]
+    },
+    "C21_02": {
+      "if": "C20.showedPencil",
+      "then": "C21_03",
+      "else": "C21_05"
+    },
+    "C21_03": {
+      "text": {
+        "en": [
+          "Rowan has seen the pencil. The choice is no longer whether the truth exists. It is whether Mara will be the one to say it.",
+          "A constable can carry a page. A dispatcher who wrote the page is the person the town will hear as the writer.",
+          "Rowan has the pencil in his notebook now, as a copy. A copy is not the carbon. The town will still want the person who wrote the first line.",
+          "Mara can hide behind a constable's mouth. Hiding would keep her pension of silence one more night. One more night is how six years were made."
+        ],
+        "ja": [
+          "ローワンは鉛筆を見た。選択は、真実があるかどうかではない。それを言うのがマラかどうかだ。",
+          "巡査は頁を運べる。頁を書いた通信士は、町が書き手として聞く人だ。",
+          "ローワンの手帳には、いま鉛筆が写しとしてある。写しはカーボンではない。町はそれでも、最初の行を書いた人を欲しがる。",
+          "マラは巡査の口の後ろに隠れられる。隠れれば、沈黙という年金をもう一夜守れる。もう一夜、が六年を作った。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "I will read the correction",
+            "ja": "訂正を読む"
+          },
+          "next": "C21_04",
+          "set": {
+            "C21.willRead": true
+          }
+        },
+        {
+          "text": {
+            "en": "Let the constable read it",
+            "ja": "巡査に読ませる"
+          },
+          "next": "C21_06",
+          "set": {
+            "C21.willRead": false
+          }
+        }
+      ]
+    },
+    "C21_04": {
+      "text": {
+        "en": [
+          "She writes a second card. 23:41. Then the ink line, crossed once.",
+          "Her hand is steady. She dislikes that less than she did at eighteen hundred.",
+          "The second card is not neat. Neatness belonged to the public minute. The correction is allowed to look like a hand that finally stopped copying.",
+          "She puts both cards where a crowd can see her choose, even if they cannot read the numbers yet.",
+          "She puts both cards in her coat. The public book stays on the shelf until she decides which card the crowd will hear first."
+        ],
+        "ja": [
+          "二枚目のカードを書く。二十三時四十一分。それからインクの行に、一度線を引く。",
+          "手は安定している。十八時のときほど、それを嫌ってはいない。",
+          "二枚目のカードは整っていない。整いは公表の一分のものだった。訂正は、ようやく写すのをやめた手に見えてよい。",
+          "両方のカードを、人混みがまだ数字を読めなくても、選ぶところは見える場所に入れる。",
+          "両方のカードをコートに入れる。人混みが先に聞くカードを決めるまで、公表の帳簿は棚に残る。"
+        ]
+      },
+      "next": "C21_END"
+    },
+    "C21_05": {
+      "set": {
+        "C21.willRead": false
+      },
+      "text": {
+        "en": [
+          "She never showed the pencil. There is no correction she is willing to invent from memory alone.",
+          "Memory can keep a horn. A memorial needs a page.",
+          "Memory of a horn is not a page. Mara will not invent a correction from sound alone. If the pencil was never shown, the public book remains the only book she can hold up.",
+          "She still intends to stand at the rope. Absence would be another kind of false minute.",
+          "She will read the book as it stands, or she will read nothing. Tonight she still intends to stand there."
+        ],
+        "ja": [
+          "鉛筆は見せなかった。記憶だけで作る訂正は、したくない。",
+          "記憶は汽笛を保てる。慰霊には頁が要る。",
+          "汽笛の記憶は頁ではない。マラは音だけで訂正を作らない。鉛筆を一度も見せていないなら、掲げられる帳簿は公表の帳簿だけだ。",
+          "それでも綱のところに立つつもりでいる。不在は、偽の一分の別の形になる。",
+          "帳簿をそのまま読むか、何も読まないかだ。今夜は、まだそこに立つつもりでいる。"
+        ]
+      },
+      "next": "C21_END"
+    },
+    "C21_06": {
+      "text": {
+        "en": [
+          "\"I signed it,\" Mara says. \"That does not make me the only mouth.\"",
+          "Rowan can carry the page. She will stand beside him or she will not. She has not decided that smaller thing.",
+          "Letting Rowan read does not unwrite her signature. It only changes who the crowd hears first.",
+          "Mara has not decided whether she will stand beside him. Standing is a sentence. She wants one more hour before she signs it with her body.",
+          "The smaller thing still matters. A town watches who stands where."
+        ],
+        "ja": [
+          "「署名したのはわたし」とマラは言う。「だからといって、口がわたしだけになるわけではない」",
+          "ローワンが頁を運べる。彼女は隣に立つか、立たないかだ。その小さいことは、まだ決めていない。",
+          "ローワンに読ませても、署名は消えない。人混みが先に聞く人が変わるだけだ。",
+          "隣に立つかは、まだ決めていない。立つことは一文だ。体で署名する前に、もう一時間が欲しい。",
+          "小さいことも、まだ大事だ。町は、誰がどこに立つかを見る。"
+        ]
+      },
+      "next": "C21_END"
+    },
+    "C21_BE1": {
+      "bg": "ferry",
+      "bgm": "tense",
+      "text": {
+        "en": [
+          "The 21:30 boat leaves on time. Mara watches Marrow Bay become lights.",
+          "She has the coat, the quiet, and no card that the town can hear.",
+          "At 23:47 someone else will read her old line. The carbon, if it still exists, will have no reader who wrote it.",
+          "The far shore is only lights and then a street. Mara has the quiet she thought she wanted. Quiet, without the card, is only absence.",
+          "At the memorial minute someone else will use her old voice's numbers. The numbers will sound finished. She will not be there to make them unfinished.",
+          "Leaving is a kind of signature."
+        ],
+        "ja": [
+          "二十一時三十分の船は定刻に出る。マラは、マロウ湾が灯になるのを見る。",
+          "手元にあるのはコートと静けさで、町が聞けるカードはない。",
+          "二十三時四十七分に、誰かが彼女の古い行を読む。カーボンがまだあるとしても、それを書いた読み手はいない。",
+          "向こう岸は灯になり、それから通りになる。マラは、欲しいと思っていた静けさを持つ。カードのない静けさは、不在でしかない。",
+          "慰霊の一分に、誰かが彼女の古い声の数字を使う。数字は終わったように聞こえる。終わっていないものにする彼女は、そこにいない。",
+          "去ることは、署名の一種だ。"
+        ]
+      },
+      "badEnd": true,
+      "hint": {
+        "en": "The person who wrote the minute has to be on the pier when the minute is read.",
+        "ja": "その一分を書いた人は、一分が読まれるとき、桟橋にいなければならない。"
+      }
+    },
+    "C21_END": {
+      "text": {
+        "en": [
+          "21:56. The memorial path fills.",
+          "Mara puts the carbon in her coat, or leaves the public book under her arm, according to what she has already chosen.",
+          "The path fills with coats and memorial cards. Mara walks into that ordinary crowd carrying either a carbon or a public book. The tide clock does not care which. The night will.",
+          "The tide clock keeps its minute. People will have to keep theirs."
+        ],
+        "ja": [
+          "二十一時五十六分。慰霊の道が埋まる。",
+          "マラは、すでに選んだことに従って、カーボンをコートに入れるか、公表の帳簿を脇に抱える。",
+          "道がコートと慰霊カードで埋まる。マラは、カーボンか公表の帳簿かを持って、その普通の人混みへ入る。潮時計はどちらでも気にしない。夜は気にする。",
+          "潮時計は自分の分を守る。人は、自分の分を守らなければならない。"
+        ]
+      },
+      "end": true
+    }
+  }
+}

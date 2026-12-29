@@ -1,0 +1,183 @@
+{
+  "id": "B21",
+  "protagonist": "B",
+  "hour": 21,
+  "title": {
+    "en": "Shoulder height",
+    "ja": "肩の高さ"
+  },
+  "summary": {
+    "en": "If the store is open, Nell can see what Eli left on the wall.",
+    "ja": "部屋が開いていれば、ネルはイーライが壁に残したものを見られる。"
+  },
+  "start": "B21_01",
+  "keepOut": {
+    "cond": "A21.openedStore",
+    "hint": {
+      "en": "The store is still locked. Rowan's hour has to open it first.",
+      "ja": "部屋はまだ施錠されている。先にローワンの時間が開けなければならない。"
+    }
+  },
+  "after": [
+    "A21"
+  ],
+  "nodes": {
+    "B21_01": {
+      "bg": "store_in",
+      "bgm": "sad",
+      "cast": [
+        "nell",
+        "rowan"
+      ],
+      "sfx": "door",
+      "place": {
+        "en": "Cold store",
+        "ja": "冷蔵室"
+      },
+      "text": {
+        "en": [
+          "Rowan stands outside. He does not narrate. Nell goes in because the door is open and because six years of other people's sentences have been enough.",
+          "The room is colder than the pier and smaller than the story the town told. There is no rail in here.",
+          "The scratch is at her shoulder. 23:41.",
+          "The cold comes through the coat at once. Nell does not rub her arms. Rubbing would look like fear, and she has spent fear already, years ago, in public.",
+          "Rowan stays in the doorway as promised. His lamp makes a pale square on the floor. The wall is outside that square until she steps closer.",
+          "She finds the marks without being pointed to them. A sister knows the height of a brother who used to reach the top shelf and pretend it was easy.",
+          "Eli's height. Eli's impatience with neat numbers."
+        ],
+        "ja": [
+          "ローワンは外に立つ。説明はしない。ネルが入る。扉が開いているからであり、他人の言葉が六年続いたからでもある。それで足りた。",
+          "部屋は桟橋より冷たく、町が語った話より小さい。ここに手すりはない。",
+          "傷は彼女の肩の高さにある。二十三時四十一分。",
+          "冷たさはすぐにコートを通る。ネルは腕をこすらない。こすれば恐れに見える。恐れは、何年も前に人前で使い切っている。",
+          "ローワンは約束どおり戸口に残る。彼の灯が床に白い四角を作る。彼女が近づくまで、壁はその四角の外にある。",
+          "指し示されずに印を見つける。妹は、上の棚に手が届いて、簡単だという顔をしていた兄の高さを知っている。",
+          "イーライの背丈。きれいな数字への、イーライの苛立ち。"
+        ]
+      },
+      "next": "B21_02"
+    },
+    "B21_02": {
+      "bg": "cg_scratch",
+      "cast": [],
+      "set": {
+        "B21.sawScratch": true
+      },
+      "text": {
+        "en": [
+          "She puts her fingers near the marks and does not touch them.",
+          "The strokes lean the way his sevens leaned. She knows that lean from school papers she was not supposed to keep.",
+          "The sevens lean. She almost smiles, and then does not. A smile in this room would be the wrong size.",
+          "He wrote the true minute where a dispatcher would not look, and where a sister, years later, would. That is not comfort. It is a message that waited.",
+          "Nell memorizes the spacing of the digits. Memory is hers. The wall can stay for the record.",
+          "He was not on the rail. He was here, writing the true minute where a dispatcher would not look."
+        ],
+        "ja": [
+          "指を印の近くへ寄せ、触れない。",
+          "線は、彼の七の字が傾いたように傾いている。残すなと言われていた学校の紙で、その傾きを知っている。",
+          "七が傾いている。危うく笑い、やめる。この部屋の笑みは、寸法が違う。",
+          "彼は、通信士が見ない場所に、そして何年もあとの妹が見る場所に、本当の一分を書いた。慰めではない。待っていた伝言だ。",
+          "ネルは数字の間隔を覚える。記憶は彼女のものだ。壁は記録のために残れる。",
+          "彼は手すりにいなかった。ここにいて、通信士が見ない場所に、本当の一分を書いていた。"
+        ]
+      },
+      "next": "B21_03"
+    },
+    "B21_03": {
+      "bg": "store_in",
+      "cast": [
+        "nell"
+      ],
+      "text": {
+        "en": [
+          "Outside, the memorial volunteers test the bell rope. Nell has to decide whether her brother's name will be spoken with the true minute, or kept out of the public hour.",
+          "The stub is still in her coat. The wall does not need the stub to be true. The town might.",
+          "The test pull on the bell rope is small. The real pull will be louder. Nell listens and decides what kind of loud her brother's name is allowed to become.",
+          "If she speaks, the town will hear a sister. If she does not, the town may still hear a corrected minute. Both choices keep something. Neither keeps everything."
+        ],
+        "ja": [
+          "外で、慰霊の手伝いが鐘の綱を試す。ネルは、兄の名を本当の一分とともに言うか、公の時間から外すかを決めなければならない。",
+          "半券はまだコートにある。壁が本当であるために、半券は要らない。町には、要るかもしれない。",
+          "鐘の綱の試し引きは小さい。本番の引きは、より大きい。ネルは聞き、兄の名がどれほどの大きさになってよいかを決める。",
+          "話せば、町は妹を聞く。話さなければ、町はそれでも訂正された一分を聞くかもしれない。どちらの選択も何かを守る。どちらも全部は守らない。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "I will speak at the bell",
+            "ja": "鐘のときに話す"
+          },
+          "next": "B21_04",
+          "set": {
+            "B21.willSpeak": true
+          }
+        },
+        {
+          "text": {
+            "en": "Do not put his name on the air",
+            "ja": "彼の名を電波に乗せない"
+          },
+          "next": "B21_05",
+          "set": {
+            "B21.willSpeak": false
+          }
+        }
+      ]
+    },
+    "B21_04": {
+      "text": {
+        "en": [
+          "She tells Rowan she will speak. Not a speech. A correction.",
+          "\"He wrote the time. I can say that much.\"",
+          "She practices the two sentences under her breath. He wrote the time. He was not on the rail. Anything more would spend him.",
+          "Rowan writes CONSENTED and the minute. He does not write brave. She is glad of that.",
+          "Rowan writes that she consented. Consent, he says, is part of the record."
+        ],
+        "ja": [
+          "ローワンに、話すと言う。演説ではない。訂正だ。",
+          "「彼が時刻を書いた。それくらいは言える」",
+          "二つの文を、息の下で練習する。彼が時刻を書いた。手すりにはいなかった。それ以上は、彼を使うことになる。",
+          "ローワンは同意した、と一分を書く。勇敢とは書かない。彼女はそれに安堵する。",
+          "ローワンは、彼女が同意したと書く。同意は記録の一部だ、と彼は言う。"
+        ]
+      },
+      "next": "B21_END"
+    },
+    "B21_05": {
+      "text": {
+        "en": [
+          "\"Correct the log,\" she says. \"Leave him out of the microphone. He already wrote what he could.\"",
+          "Rowan nods. Consent is a fact. He records it.",
+          "Keeping his name off the microphone is not the same as hiding the wall. She wants that distinction written down. Rowan writes it.",
+          "Outside, the pier air feels almost warm. Almost is enough to walk.",
+          "Nell steps back into the pier air. The wall stays behind her, still written."
+        ],
+        "ja": [
+          "「帳簿を直して」と彼女は言う。「マイクから彼を外して。書けることは、もう書いた」",
+          "ローワンは頷く。同意は事実だ。記録する。",
+          "マイクから名を外すことと、壁を隠すことは同じではない。その区別を書いてほしい。ローワンは書く。",
+          "外の桟橋の空気は、ほとんど暖かく感じる。ほとんどで、歩くには足りる。",
+          "ネルは桟橋の空気へ戻る。壁は後ろに残り、書かれたまま。"
+        ]
+      },
+      "next": "B21_END"
+    },
+    "B21_END": {
+      "text": {
+        "en": [
+          "21:58. Nell walks back toward the bakery with both ticket halves in one hand.",
+          "The bell is still scheduled for 11:47. The wall disagrees.",
+          "The bakery will still be there. Ovens do not care which minute the town prefers. Nell walks toward that ordinary heat with both halves of a ticket that never completed a crossing.",
+          "She does not look back at the store. Looking back would make the wall into a ceremony."
+        ],
+        "ja": [
+          "二十一時五十八分。ネルは切符の両方を片手に、パン屋のほうへ戻る。",
+          "鐘はまだ十一時四十七分の予定だ。壁は、それに同意しない。",
+          "パン屋はまだそこにある。窯は、町がどちらの一分を好むかを気にしない。ネルは、横断を終えなかった切符の両方を持って、その普通の熱へ歩く。",
+          "冷蔵室を振り返らない。振り返れば、壁が式になる。"
+        ]
+      },
+      "end": true
+    }
+  }
+}

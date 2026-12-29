@@ -1,0 +1,318 @@
+{
+  "id": "C18",
+  "protagonist": "C",
+  "hour": 18,
+  "title": {
+    "en": "The carbon",
+    "ja": "カーボン"
+  },
+  "summary": {
+    "en": "Mara is asked to read the log. The true page is still under the ink.",
+    "ja": "マラは帳簿を読むよう頼まれる。本当の頁は、まだインクの下にある。"
+  },
+  "start": "C18_01",
+  "nodes": {
+    "C18_01": {
+      "bg": "dispatch",
+      "bgm": "sad",
+      "cast": [
+        "mara",
+        "pike"
+      ],
+      "place": {
+        "en": "Dispatch room",
+        "ja": "通信室"
+      },
+      "text": {
+        "en": [
+          "Harlan Pike stands as if the room still belongs to the company. In a way it does. The town only borrows it for memorials.",
+          "The public log is already on the shelf, open to a clean page. Someone has put a ribbon in it. Ribbons are for readings.",
+          "\"You will read the [[dispatch log]],\" he says. \"The published times. People need a clean minute.\"",
+          "Mara Quinn nods. Nodding is not the same as agreeing. She learned that at this desk.",
+          "The ribbon is company blue. Mara notices the color and does not mention it. Colors are how a reading is dressed before anyone has heard a number.",
+          "Pike's shoes leave dry prints on the old linoleum. He has not been on the wet pier. Owners often arrive already clean.",
+          "Pike looks at the drawer once, then at the tide clock, as if both were furniture he still owned."
+        ],
+        "ja": [
+          "ハーラン・パイクは、部屋がまだ会社のものだという立ち方をする。ある意味ではそうだ。町は慰霊のときだけ借りる。",
+          "公表の帳簿はすでに棚にあり、きれいな頁で開いている。誰かがリボンを挟んだ。リボンは朗読のためだ。",
+          "「[[dispatch log]]を読んでもらう」と彼は言う。「公表された時刻だ。人には、きれいな一分が要る」",
+          "マラ・クインは頷く。頷くことと同意は同じではない。この机で、それを覚えた。",
+          "リボンは会社の青だ。マラは色に気づき、口にはしない。色は、誰も数字を聞く前に朗読が着せられる服だ。",
+          "パイクの靴は古いリノリウムに乾いた跡を残す。濡れた桟橋には出ていない。持ち主は、しばしばすでにきれいで着く。",
+          "パイクは引き出しを一度見て、それから潮時計を見る。どちらも、まだ自分の家具であるかのように。"
+        ]
+      },
+      "next": "C18_02"
+    },
+    "C18_02": {
+      "text": {
+        "en": [
+          "When he leaves, the drawer key is where she left it, taped under the tide clock.",
+          "The tape is older than the memorial rope. Mara touches it and does not peel it yet.",
+          "The tape under the clock has yellowed. Mara put it there the week after the finding, when keeping the key on a ring felt like leaving a door open.",
+          "Opening the drawer would not change the public book. It would only change what she is willing to know again with her hands.",
+          "She can open the drawer. She can leave it shut and read what the town already believes."
+        ],
+        "ja": [
+          "彼が去ると、引き出しの鍵は置いた場所にある。潮時計の裏に、テープで留めてある。",
+          "テープは、慰霊の綱より古い。マラは触れ、まだ剥がさない。",
+          "時計の裏のテープは黄ばんでいる。所見の翌週に貼った。鍵を束にしていると、扉を開けたままにしているように感じた。",
+          "引き出しを開けても、公表の帳簿は変わらない。変わるのは、手がもう一度知ることを、自分が許すかどうかだけだ。",
+          "引き出しを開けられる。閉じたまま、町がすでに信じていることを読むこともできる。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Open the drawer",
+            "ja": "引き出しを開ける"
+          },
+          "next": "C18_03",
+          "set": {
+            "C18.openedLog": true
+          }
+        },
+        {
+          "text": {
+            "en": "Leave the carbon shut",
+            "ja": "カーボンを閉じたままにする"
+          },
+          "next": "C18_04",
+          "set": {
+            "C18.openedLog": false
+          }
+        }
+      ]
+    },
+    "C18_03": {
+      "bg": "cg_log",
+      "sfx": "page",
+      "cast": [],
+      "text": {
+        "en": [
+          "The carbon is yellow. Ink on top. Pencil beneath.",
+          "23:47. Then, if she tilts the page, 23:41.",
+          "The pencil line is lighter. It is also earlier. A boat cannot leave twice. A book can say that it did.",
+          "WARD, ELI. ABOARD. The pencil did not write that line. She did, in ink, after the call.",
+          "The pencil is faint enough that a careless reader would miss it. Mara was not careless when she wrote it. She was only earlier than the call.",
+          "She does not copy the pencil onto the reading card. Not yet. A private seeing is not a public reading. The distinction is thin. She keeps it anyway.",
+          "When the page goes back into the drawer, the ink is on top again. Ink has been on top for six years. That is not the same as being true.",
+          "Mara puts the page back. Her hands remember the night better than she wants."
+        ],
+        "ja": [
+          "カーボンは黄色い。上がインク。下が鉛筆。",
+          "二十三時四十七分。頁を傾けると、二十三時四十一分。",
+          "鉛筆の行は薄い。早いのも、鉛筆だ。船は二度出られない。帳簿は、出たと言える。",
+          "ウォード、イーライ。乗船。鉛筆はその行を書いていない。電話のあと、彼女がインクで書いた。",
+          "鉛筆は薄く、不注意な読み手なら見逃す。書いたとき、マラは不注意ではなかった。電話より早かっただけだ。",
+          "鉛筆を朗読カードには写さない。まだだ。私的に見ることは、公に読むことではない。区別は薄い。それでも守る。",
+          "頁が引き出しへ戻ると、インクがまた上になる。インクは六年、上にあった。上にあることと、本当であることは同じではない。",
+          "マラは頁を戻す。手は、彼女が望むよりよく、あの夜を覚えている。"
+        ]
+      },
+      "next": "C18_05"
+    },
+    "C18_04": {
+      "text": {
+        "en": [
+          "She leaves the key where it is. The log on the shelf is enough for a public reading. That is what she tells the empty room.",
+          "The tide clock ticks. It is never six minutes wrong. People are.",
+          "The shut drawer is a weight she knows how to carry. She has carried it through other memorials, smaller ones, when no one asked her to read.",
+          "Tonight someone has asked. The weight has not changed. The hour has.",
+          "Mara copies nothing yet. A shut drawer is also a decision, and decisions leave no carbon."
+        ],
+        "ja": [
+          "鍵はそのままにする。棚の帳簿で、公の朗読には足りる。空いた部屋に、そう言う。",
+          "潮時計が刻む。六分狂ったことはない。狂うのは人だ。",
+          "閉じた引き出しは、持ち方を知っている重さだ。読まれなかった、より小さな慰霊も、それで越えてきた。",
+          "今夜は、誰かが頼んだ。重さは変わっていない。時間が変わった。",
+          "マラはまだ何も写さない。閉じた引き出しも決定だ。決定は、カーボンを残さない。"
+        ]
+      },
+      "next": "C18_05"
+    },
+    "C18_05": {
+      "bg": "dispatch",
+      "cast": [
+        "mara"
+      ],
+      "text": {
+        "en": [
+          "Nell Ward's number is still in the old call book, from the week the town stopped calling it a search.",
+          "The number is in Mara's own hand. She wrote it the morning the jacket was found, and then she did not dial.",
+          "The call book still has Nell's number because Mara never tore the page. Tearing would have been a decision. Not dialing was a slower one.",
+          "Six years late is not an apology. Mara does not plan to offer one on the telephone.",
+          "Mara can ring her. She can also decide that a sister does not need a dispatcher six years late."
+        ],
+        "ja": [
+          "ネル・ウォードの番号は、古い通話簿に残っている。町がそれを捜索と呼ばなくなった週のものだ。",
+          "番号はマラ自身の字だ。上着が見つかった朝に書き、それからかけなかった。",
+          "通話簿にネルの番号が残っているのは、マラが頁を破らなかったからだ。破ることは決定だった。かけないことは、より遅い決定だった。",
+          "六年遅れは謝罪ではない。マラは電話で謝罪を差し出すつもりはない。",
+          "マラはかけられる。妹に、六年遅れた通信士は要らない、と決めることもできる。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Call Nell",
+            "ja": "ネルに電話する"
+          },
+          "next": "C18_06",
+          "set": {
+            "C18.calledNell": true
+          }
+        },
+        {
+          "text": {
+            "en": "Do not call",
+            "ja": "電話しない"
+          },
+          "next": "C18_07",
+          "set": {
+            "C18.calledNell": false
+          }
+        }
+      ]
+    },
+    "C18_06": {
+      "sfx": "phone",
+      "text": {
+        "en": [
+          "Nell answers on the fourth ring. Bakery noise behind her.",
+          "Mara says only, \"If anyone asks you about the log, come to me before you answer.\"",
+          "She does not say what the log contains. A warning is not a reading.",
+          "Bakery noise makes the warning sound smaller. Mara prefers small. Small warnings can be carried without becoming a scene.",
+          "When she hangs up, the dispatch room is very quiet. Quiet, after a true sentence, is not peace. It is only the next minute.",
+          "Nell is silent long enough to make the warning real. Then she says, \"Who is anyone?\" Mara hangs up before she can invent a smaller truth."
+        ],
+        "ja": [
+          "四度目の呼び鈴でネルが出る。後ろでパン屋の音がする。",
+          "マラはそれだけ言う。「帳簿のことを誰かに聞かれたら、答える前にわたしのところへ来て」",
+          "帳簿に何があるかは言わない。警告は、朗読ではない。",
+          "パン屋の音が、警告を小さく聞かせる。マラは小さいほうを好む。小さい警告は、場面にならずに運べる。",
+          "切ると、通信室はとても静かだ。本当の文のあとの静かさは、平和ではない。次の一分でしかない。",
+          "ネルの沈黙が、警告を本物にする。それから言う。「誰って、誰」。マラは、もっと小さな真実を作る前に切る。"
+        ]
+      },
+      "next": "C18_08"
+    },
+    "C18_07": {
+      "text": {
+        "en": [
+          "She writes Nell's name on a scrap and does not dial. The scrap goes under the clock, next to the key.",
+          "Not calling is also a kind of record.",
+          "The scrap under the clock is not a record anyone else can read. Mara knows that. She writes the name anyway. Some records are only for the person who failed to act.",
+          "The bakery is thirty steps from the ticket window. Mara knows the distance. She does not walk it."
+        ],
+        "ja": [
+          "紙切れにネルの名を書き、かけない。紙切れは時計の下、鍵の隣へ行く。",
+          "かけないことも、記録の一種だ。",
+          "時計の下の紙切れは、他人が読める記録ではない。マラは知っている。それでも名を書く。記録の中には、動けなかった本人のためだけの記録がある。",
+          "パン屋は切符窓口から三十歩だ。マラはその距離を知っている。歩かない。"
+        ]
+      },
+      "next": "C18_08"
+    },
+    "C18_08": {
+      "cast": [
+        "mara",
+        "pike"
+      ],
+      "text": {
+        "en": [
+          "Pike returns for the spare key to the memorial rope. His eyes go to the drawer, then to her face.",
+          "\"The town will want you steady,\" he says. \"A reader who hesitates makes a crowd invent.\"",
+          "Pike asks for the rope key as if keys were the only objects in the room. His eyes say otherwise.",
+          "Mara keeps her hands on the desk. Hands that go to a drawer answer a question that has not been asked aloud.",
+          "\"If you have kept any old papers,\" he says, \"tonight is a poor night to become proud of them.\""
+        ],
+        "ja": [
+          "パイクが、慰霊の綱の予備鍵を取りに戻る。目は引き出しへ行き、それから彼女の顔へ行く。",
+          "「町は、あなたに落ち着いていてほしい」と彼は言う。「ためらう読み手は、人混みに作り話をさせる」",
+          "パイクは、部屋にある物が鍵だけであるかのように綱の鍵を求める。目は、そうは言っていない。",
+          "マラは手を机に置く。引き出しへ行く手は、声に出されていない問いに答えてしまう。",
+          "「古い紙を持っているなら」と彼は言う。「今夜は、それを誇りにするには悪い夜だ」"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Offer him the carbon",
+            "ja": "カーボンを差し出す"
+          },
+          "next": "C18_BE1"
+        },
+        {
+          "text": {
+            "en": "Give him only the rope key",
+            "ja": "綱の鍵だけ渡す"
+          },
+          "next": "C18_09"
+        }
+      ]
+    },
+    "C18_09": {
+      "text": {
+        "en": [
+          "He takes the key. He thanks her as if thanks were a receipt.",
+          "He does not ask again about papers. A man who does not ask again is counting on the room to stay obedient.",
+          "After he goes, Mara copies the public line onto a card for the reading. 23:47. SAILED. 1147.",
+          "The rope key is ordinary brass. Mara puts the public line on the card in the same hand she used six years ago. The hand has not improved. It has only become more careful about which line it copies.",
+          "The card is clean. The night is not."
+        ],
+        "ja": [
+          "彼は鍵を取る。礼を、領収のように言う。",
+          "紙のことは、もう聞かない。もう聞かない男は、部屋が従順なままでいることに賭けている。",
+          "彼が去ったあと、マラは朗読用のカードに公表の行を写す。二十三時四十七分。出港。1147。",
+          "綱の鍵は普通の真鍮だ。マラは、六年前と同じ手で公表の行をカードに書く。手は上手くなっていない。どの行を写すかについて、より慎重になっただけだ。",
+          "カードはきれいだ。夜は、そうではない。"
+        ]
+      },
+      "next": "C18_END"
+    },
+    "C18_BE1": {
+      "bgm": "tense",
+      "text": {
+        "en": [
+          "She opens the drawer to prove she is not afraid. Pike does not snatch. He waits until she has put the carbon in his hand.",
+          "\"Thank you,\" he says. \"I will keep this with the company papers.\"",
+          "Pike's thanks is soft. Soft thanks is how a room is emptied without a raised voice.",
+          "Mara looks at the empty drawer and understands that a reader without the disagreeing page can still be useful to a memorial. Usefulness is not the same as truth.",
+          "The drawer is empty. The memorial still has a reader. The page that could have corrected the minute is gone."
+        ],
+        "ja": [
+          "怖くないことを示すために、引き出しを開ける。パイクは奪わない。カーボンが自分の手に乗るまで待つ。",
+          "「ありがとう」と彼は言う。「会社の書類と一緒に預かる」",
+          "パイクの礼は柔らかい。柔らかい礼は、声を上げずに部屋を空にするやり方だ。",
+          "マラは空の引き出しを見て、食い違う頁のない読み手も、慰霊にはまだ使えると分かる。使えることと、真実であることは同じではない。",
+          "引き出しは空だ。慰霊には、まだ読み手がいる。一分を訂正できた頁は、ない。"
+        ]
+      },
+      "badEnd": true,
+      "hint": {
+        "en": "A carbon copy is only a witness while it stays in the room where it was written.",
+        "ja": "カーボンが証人でいられるのは、書かれた部屋に残っているあいだだけだ。"
+      }
+    },
+    "C18_END": {
+      "text": {
+        "en": [
+          "18:58. The horn on the far point tests itself, one short note.",
+          "The note is the old cough. Mara knows it without turning her head.",
+          "The test horn is not the ferry. Mara knows the difference. She also knows that a town can be trained to hear any horn as the published one.",
+          "Mara hears 23:41 inside the sound, whether she opened the drawer or not."
+        ],
+        "ja": [
+          "十八時五十八分。遠い岬の汽笛が、短い一音で試し鳴きする。",
+          "その音は、古い咳だ。マラは顔を向けずに、それを知る。",
+          "試しの汽笛は船ではない。マラはその違いを知っている。町が、どの汽笛も公表の汽笛として聞くよう訓練されうることも、知っている。",
+          "引き出しを開けたかどうかにかかわらず、マラはその音の中に二十三時四十一分を聞く。"
+        ]
+      },
+      "sfx": "horn",
+      "end": true
+    }
+  }
+}

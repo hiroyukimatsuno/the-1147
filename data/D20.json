@@ -1,0 +1,190 @@
+{
+  "id": "D20",
+  "protagonist": "D",
+  "hour": 20,
+  "title": {
+    "en": "Hold",
+    "ja": "保留"
+  },
+  "summary": {
+    "en": "Cass can spend the clip early, or keep it for the bell.",
+    "ja": "キャスはクリップを早く使うか、鐘まで残すかを選べる。"
+  },
+  "start": "D20_01",
+  "nodes": {
+    "D20_01": {
+      "bg": "booth",
+      "bgm": "radio",
+      "cast": [
+        "cass"
+      ],
+      "place": {
+        "en": "Marrow FM",
+        "ja": "マロウFM"
+      },
+      "text": {
+        "en": [
+          "Night Signal will carry the memorial. The owner wants warmth. June wants levels.",
+          "The rundown already has weather, names, and a gap where a minute might go. Cass has not filled the gap.",
+          "Warmth is what the owner sells to sponsors. Levels are what June sells to the ear. Cass has to sell a minute to a town that has practiced another one.",
+          "The gap in the rundown is two lines wide. She leaves it two lines wide.",
+          "Cass wants a minute that can survive a lawyer."
+        ],
+        "ja": [
+          "[[Night Signal]]が慰霊を運ぶ。持ち主は温かさを欲しがる。ジューンはレベルを欲しがる。",
+          "進行表にはすでに天候と名と、一分が入るかもしれない空きがある。キャスは空きを埋めていない。",
+          "温かさは、持ち主がスポンサーに売るものだ。レベルは、ジューンが耳に売るものだ。キャスは、別の一分を練習してきた町に、一分を売らなければならない。",
+          "進行表の空きは二行分ある。二行分のまま残す。",
+          "キャスは、弁護士に耐える一分が欲しい。"
+        ]
+      },
+      "next": "D20_02"
+    },
+    "D20_02": {
+      "if": "D18.keptClip",
+      "then": "D20_03",
+      "else": "D20_05"
+    },
+    "D20_03": {
+      "if": "D19.matchedHorn",
+      "then": "D20_04",
+      "else": "D20_05"
+    },
+    "D20_04": {
+      "text": {
+        "en": [
+          "The horn is six minutes early. Cass has the match. She can hold the file until the bell, or send it to Pike \"for comment\" and call that journalism.",
+          "June says comment is how a file leaves a booth. Cass knows that. Knowing does not make the choice smaller.",
+          "Sending the file for comment would look like procedure. Procedure is how a clip becomes someone else's property before the bell.",
+          "Cass has the match. A match held is still a match. A match sent away is a story the company can edit."
+        ],
+        "ja": [
+          "汽笛は六分早い。キャスには一致がある。ファイルを鐘まで保留することも、「コメントのため」とパイクへ送り、それを報道と呼ぶこともできる。",
+          "ジューンは、コメントとはファイルがブースを出るやり方だと言う。キャスは知っている。知っていても、選択は小さくならない。",
+          "コメントのためにファイルを送ることは、手続きに見える。手続きは、鐘の前にクリップが他人の物になるやり方だ。",
+          "キャスには一致がある。保留した一致は、まだ一致だ。手放した一致は、会社が編集できる話になる。"
+        ]
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Hold the clip for the bell",
+            "ja": "クリップを鐘まで残す"
+          },
+          "next": "D20_06",
+          "set": {
+            "D20.heldClip": true
+          }
+        },
+        {
+          "text": {
+            "en": "Send the file to Pike for comment",
+            "ja": "コメントのためファイルをパイクへ送る"
+          },
+          "next": "D20_BE1"
+        }
+      ]
+    },
+    "D20_05": {
+      "set": {
+        "D20.heldClip": false
+      },
+      "text": {
+        "en": [
+          "There is no matched clip to hold. Cass builds a memorial program out of weather, names, and the published time.",
+          "If the clip was wiped, she still has the order of sounds in her head. A program cannot air a memory.",
+          "A memorial program without the horn can still be competent. Competence is not the same as the minute she counted at eighteen hundred.",
+          "Cass leaves the gap. If the night produces a better fact later, the rundown will have a place for it.",
+          "She leaves a gap in the rundown anyway. Gaps are honest."
+        ],
+        "ja": [
+          "保留できる、一致したクリップはない。キャスは天候と名と公表の時刻で慰霊番組を組む。",
+          "クリップを消していても、音の順はまだ頭にある。番組は記憶を流せない。",
+          "汽笛のない慰霊番組も、有能ではありうる。有能であることと、十八時に数えた一分は同じではない。",
+          "キャスは空きを残す。夜があとでもっとよい事実を出せば、進行表にはその場所がある。",
+          "それでも進行表に空きを残す。空きは正直だ。"
+        ]
+      },
+      "next": "D20_07"
+    },
+    "D20_06": {
+      "text": {
+        "en": [
+          "She writes HOLD until 23:40. June copies the file to the playout machine and labels it FOG, not WARD.",
+          "\"If we are wrong,\" June says, \"we have played weather.\"",
+          "\"If we are right,\" Cass says, \"we have played a minute.\"",
+          "FOG is a dull label. Dull labels survive curious hands. Cass initials the hold time and does not initial a name.",
+          "June checks the playout path twice. A held file that cannot play is only a private conviction.",
+          "The label is a kindness to the file. It is also a way to keep a name off a machine that other people can open."
+        ],
+        "ja": [
+          "二十三時四十分まで保留、と書く。ジューンはファイルを送出機へ写し、ウォードではなく霧とラベルする。",
+          "「間違っていたら」とジューンは言う。「天候を流したことになる」",
+          "「合っていたら」とキャスは言う。「一分を流したことになる」",
+          "霧は退屈なラベルだ。退屈なラベルは、好奇心の手を生き残る。キャスは保留時刻にイニシャルを入れ、名には入れない。",
+          "ジューンは送出の経路を二度確かめる。再生できない保留ファイルは、私的な確信でしかない。",
+          "ラベルはファイルへの親切だ。他人が開ける機械から、名を外しておくやり方でもある。"
+        ]
+      },
+      "next": "D20_07"
+    },
+    "D20_07": {
+      "text": {
+        "en": [
+          "The owner leans in. \"No surprises.\"",
+          "Cass nods at the clock. The clock is not Pike Line.",
+          "No surprises is another company phrase. Cass nods at the clock instead of at the phrase. Start times are public. Surprises are only what a false minute calls a correction.",
+          "She does not promise the owner a feeling. She promises him a start time. Start times are easier to keep."
+        ],
+        "ja": [
+          "持ち主が身を乗り出す。「驚かせるな」",
+          "キャスは時計に頷く。時計はパイク・ラインではない。",
+          "驚かせるな、も会社の言い方だ。キャスはその言い方ではなく時計に頷く。開始時刻は公だ。驚きとは、偽の一分が訂正を呼ぶときの言葉でしかない。",
+          "持ち主に気持ちは約束しない。開始時刻を約束する。開始時刻のほうが守りやすい。"
+        ]
+      },
+      "next": "D20_END"
+    },
+    "D20_BE1": {
+      "bgm": "tense",
+      "text": {
+        "en": [
+          "Pike replies within ten minutes. The file is a private harbor recording. Playing it will be theft. The station owner agrees before Cass can answer.",
+          "The playout machine is wiped. Comment, in this town, means confiscation.",
+          "The owner's agreement is quick. Quick agreement is how a station stays in a company's good weather.",
+          "Cass still has the question. A question without the file is a private weather of her own.",
+          "Cass still has the question. The file that could have answered it is no longer hers to hold."
+        ],
+        "ja": [
+          "パイクは十分以内に返す。ファイルは港の私的な録音だ。流せば窃盗になる。キャスが答える前に、局の持ち主が同意する。",
+          "送出機は消される。この町でコメントとは、没収のことだ。",
+          "持ち主の同意は早い。早い同意は、局が会社のよい天気に残るやり方だ。",
+          "キャスにはまだ問いがある。ファイルのない問いは、彼女自身の私的な天気だ。",
+          "キャスにはまだ問いがある。答えられたはずのファイルは、もう彼女が保留できるものではない。"
+        ]
+      },
+      "badEnd": true,
+      "hint": {
+        "en": "Asking the company for comment is how a clip leaves your hands.",
+        "ja": "会社にコメントを求めることが、クリップが手を離れるやり方だ。"
+      }
+    },
+    "D20_END": {
+      "text": {
+        "en": [
+          "20:55. From the booth window the cold store is a dark door.",
+          "Cass writes one question for 21:00: who has the key, and who had it six years ago.",
+          "The cold store from this height is a dark rectangle. Cass writes KEY under the gap in the rundown. A key is smaller than a horn and may be the thing that lets the horn become a minute.",
+          "A key is a smaller object than a horn. It may be the object that makes the horn usable."
+        ],
+        "ja": [
+          "二十時五十五分。ブースの窓から、冷蔵室は暗い扉だ。",
+          "キャスは二十一時のための問いを一つ書く。鍵を持っているのは誰か。六年前に持っていたのは誰か。",
+          "この高さから、冷蔵室は暗い長方形だ。キャスは進行表の空きの下に鍵と書く。鍵は汽笛より小さく、汽笛を一分にできる物かもしれない。",
+          "鍵は汽笛より小さい物だ。汽笛を使える物にするのは、その物かもしれない。"
+        ]
+      },
+      "end": true
+    }
+  }
+}
