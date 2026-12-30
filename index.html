@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#071018">
 <title>THE 11:47</title>
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body data-font="1">
 <div id="app">
@@ -48,8 +48,10 @@
       <div class="reader-line"><b id="place"></b><span id="page-number"></span></div>
       <div id="choices"></div>
       <div id="nameplate"></div>
-      <div id="textbox" tabindex="0"><div id="text"></div></div>
-      <button id="adv" aria-label="Next"><span></span></button>
+      <div class="textbox-wrap">
+        <div id="textbox" tabindex="0"><div id="text"></div></div>
+        <button id="adv" aria-label="Next"><span></span></button>
+      </div>
     </div>
   </section>
 
@@ -69,10 +71,10 @@
   <div id="overlay" role="dialog" aria-modal="true"></div>
   <div id="toast" role="status"></div>
 </div>
-<script src="i18n.js?v=5"></script>
+<script src="i18n.js?v=8"></script>
 <script src="art.js?v=7"></script>
 <script src="story.js?v=5"></script>
 <script src="audio.js?v=5"></script>
-<script src="engine.js?v=7"></script>
+<script src="engine.js?v=8"></script>
 </body>
 </html>

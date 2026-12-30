@@ -61,7 +61,8 @@ window.I18N = {
     finale: "Finale",
     prologue: "Prologue",
     playPrologue: "Begin",
-    beginHour: "Click to begin",
+    next: "Next",
+    beginHour: "Begin",
     langToggle: "日本語"
   },
   ja: {
@@ -126,7 +127,8 @@ window.I18N = {
     finale: "終章",
     prologue: "序章",
     playPrologue: "はじめる",
-    beginHour: "クリックして始める",
+    next: "次へ",
+    beginHour: "はじめる",
     langToggle: "English"
   }
 };

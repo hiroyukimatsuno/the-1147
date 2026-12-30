@@ -123,6 +123,8 @@
       el.innerHTML = t(key);
     });
     document.body.dataset.font = String(S.settings.font);
+    const adv = $("#adv");
+    if (adv) adv.setAttribute("aria-label", t("next"));
   }
   function show(name) {
     document.querySelectorAll(".screen").forEach((el) => el.classList.toggle("active", el.id === "screen-" + name));
@@ -178,9 +180,16 @@
       .replace(/\[\[(.+?)\]\]/g, (_, term) => `<span class="tip" data-tip="${term}">${loc(TIP_LABEL[term]) || term}</span>`);
   }
   function speed() { return [0, 18, 36][S.settings.speed] || 0; }
+  function scrollText() {
+    const box = $("#textbox");
+    if (!box) return;
+    box.scrollTop = box.scrollHeight;
+    box.classList.toggle("more-above", box.scrollTop > 4);
+  }
   function finishTyping() {
     if (!typing) return;
     clearInterval(typing.timer); typing.el.textContent = typing.full; typing.el.classList.remove("typing"); typing = null;
+    scrollText();
   }
   function appendPara(text, instant) {
     String(text).replace(/\[\[(.+?)\]\]/g, (_, term) => { S.tipsFound[term] = true; return _; });
@@ -188,13 +197,15 @@
     $("#text").appendChild(el);
     S.log.push({ t: text, c: false }); if (S.log.length > 300) S.log.shift();
     const plain = text.replace(/\[\[|\]\]/g, "");
-    if (instant || speed() === 0 || mode === "skip") { el.innerHTML = fmt(text); return; }
+    if (instant || speed() === 0 || mode === "skip") { el.innerHTML = fmt(text); scrollText(); return; }
     el.classList.add("typing");
     let i = 0;
     typing = { el, full: plain, timer: setInterval(() => {
       i++; el.textContent = plain.slice(0, i);
-      if (i >= plain.length) { clearInterval(typing.timer); el.innerHTML = fmt(text); el.classList.remove("typing"); typing = null; afterPara(); }
+      scrollText();
+      if (i >= plain.length) { clearInterval(typing.timer); el.innerHTML = fmt(text); el.classList.remove("typing"); typing = null; scrollText(); afterPara(); }
     }, speed()) };
+    scrollText();
   }
   function afterPara() {
     if (paraIndex >= paras.length) showChoicesOrNext();
@@ -236,6 +247,7 @@
     paraIndex = shown;
     if (waiting) showChoicesOrNext();
     setNameplate(node);
+    scrollText();
   }
   function showNode(id, instant) {
     const ch = chapter(S.current.chapter);
@@ -276,6 +288,7 @@
         b.onclick = () => choose(i, c);
         box.appendChild(b);
       });
+      scrollText();
       return;
     }
     if (node.badEnd) { fail(node); return; }
@@ -393,27 +406,38 @@
     };
     card.onclick = dismiss;
   }
+  function cellClass(id, hour) {
+    const ch = chapter(id);
+    const hold = ch && ch.keepOut && !evalCond(ch.keepOut.cond);
+    const locked = id === "F22" ? !hourOpen(22) : (!hourOpen(hour) || waitingFor(id).length);
+    return ["fl-cell", locked ? "locked" : "", S.status[id] === "cleared" ? "cleared" : "", S.status[id] === "bad" ? "bad" : "", S.stale[id] ? "stale" : "", hold ? "hold" : ""].join(" ");
+  }
+  function cellHtml(id, hour, who) {
+    const ch = chapter(id);
+    const title = id === "F22" ? t("finale") : (ch ? loc(ch.title) : "");
+    return `<div class="${cellClass(id, hour)}" data-ch="${id}"><small>${who ? who + " · " : ""}${id}</small><b>${title}</b></div>`;
+  }
   function openChart() {
     show("flow");
     const grid = $("#flow-grid");
-    grid.innerHTML = `<div></div>` + HOURS.map((h) => `<div class="fl-h">${String(h).padStart(2, "0")}:00</div>`).join("") + `<div class="fl-h">${t("finale")}</div>`;
+    let board = `<div></div>` + HOURS.map((h) => `<div class="fl-h">${String(h).padStart(2, "0")}:00</div>`).join("") + `<div class="fl-h">${t("finale")}</div>`;
     ORDER.forEach((p) => {
-      grid.innerHTML += `<div class="fl-name"><b>${loc(PROT[p].short)}</b></div>`;
-      HOURS.forEach((h) => {
-        const id = chId(p, h);
-        const open = hourOpen(h) && !waitingFor(id).length;
-        const ch = chapter(id);
-        const hold = ch && ch.keepOut && !evalCond(ch.keepOut.cond);
-        const cls = ["fl-cell", !hourOpen(h) ? "locked" : "", S.status[id] === "cleared" ? "cleared" : "", S.status[id] === "bad" ? "bad" : "", S.stale[id] ? "stale" : "", hold ? "hold" : ""].join(" ");
-        grid.innerHTML += `<div class="${cls}" data-ch="${id}"><small>${id}</small>${ch ? loc(ch.title) : ""}</div>`;
-      });
-      if (p === "A") {
-        const open = hourOpen(22);
-        grid.innerHTML += `<div class="fl-cell fin ${open ? "" : "locked"}" data-ch="F22">${t("finale")}<br>22:00</div>`;
-      }
+      board += `<div class="fl-name"><b>${loc(PROT[p].short)}</b></div>`;
+      HOURS.forEach((h) => { board += cellHtml(chId(p, h), h); });
+      if (p === "A") board += `<div class="${cellClass("F22", 22)} fin" data-ch="F22">${t("finale")}<br>22:00</div>`;
     });
+    let stack = HOURS.map((h) => `<section class="fl-hour"><h3>${String(h).padStart(2, "0")}:00</h3>` + ORDER.map((p) => cellHtml(chId(p, h), h, loc(PROT[p].short))).join("") + `</section>`).join("");
+    stack += `<section class="fl-hour"><h3>22:00</h3><div class="${cellClass("F22", 22)} fl-cell fin" data-ch="F22"><small>F22</small><b>${t("finale")}</b></div></section>`;
+    grid.innerHTML = board;
+    let mobile = grid.parentElement.querySelector(".fl-stack");
+    if (!mobile) {
+      mobile = document.createElement("div");
+      mobile.className = "fl-stack";
+      grid.parentElement.appendChild(mobile);
+    }
+    mobile.innerHTML = stack;
     $("#flow-sub").textContent = "";
-    grid.querySelectorAll("[data-ch]").forEach((el) => {
+    grid.parentElement.querySelectorAll("[data-ch]").forEach((el) => {
       el.onclick = () => {
         const id = el.getAttribute("data-ch");
         if (id === "F22" && !hourOpen(22)) { toast(t("needHour")); return; }
@@ -491,12 +515,12 @@
   function openArchive() {
     const ends = ENDINGS.filter((e) => S.endings[e.key]).map((e) => `<p>${loc(e.name)}</p>`).join("") || `<p>${t("noneYet")}</p>`;
     const bads = Object.keys(S.badEnds).map((k) => `<p>${k}</p>`).join("") || `<p>${t("noneYet")}</p>`;
-    const tips = Object.keys(S.tipsFound).map((k) => `<p>${k}</p>`).join("") || `<p>${t("noneYet")}</p>`;
+    const tips = Object.keys(S.tipsFound).map((k) => `<p>${loc(TIP_LABEL[k]) || k}</p>`).join("") || `<p>${t("noneYet")}</p>`;
     overlay(`<div class="ov-title">${t("archive")}</div><h3>${t("archiveEnds")}</h3>${ends}<h3>${t("archiveBad")}</h3>${bads}<h3>${t("archiveTips")}</h3>${tips}<button class="ov-btn" id="ov-close">${t("close")}</button>`);
     $("#ov-close").onclick = closeOverlay;
   }
   function openLog() {
-    overlay(`<div class="ov-title">${t("log")}</div>` + S.log.map((l) => `<p class="log-p ${l.c ? "choice" : ""}">${l.t}</p>`).join("") + `<button class="ov-btn" id="ov-close">${t("close")}</button>`);
+    overlay(`<div class="ov-title">${t("log")}</div>` + S.log.map((l) => `<p class="log-p ${l.c ? "choice" : ""}">${fmt(l.t)}</p>`).join("") + `<button class="ov-btn" id="ov-close">${t("close")}</button>`);
     $("#ov-close").onclick = closeOverlay;
   }
   function bootTitle() {
@@ -540,9 +564,32 @@
     $("#btn-log").onclick = openLog;
     $("#btn-auto").onclick = () => { mode = mode === "auto" ? null : "auto"; $("#btn-auto").classList.toggle("on", mode === "auto"); if (mode === "auto") scheduleAuto(); };
     $("#btn-skip").onclick = () => { mode = mode === "skip" ? null : "skip"; $("#btn-skip").classList.toggle("on", mode === "skip"); if (mode === "skip") advance(); };
-    $("#btn-hide").onclick = () => $("#reading").style.visibility = $("#reading").style.visibility === "hidden" ? "" : "hidden";
-    $("#textbox").onclick = () => { window.GameAudio.sfx("click"); advance(); };
+    $("#btn-hide").onclick = () => {
+      const reading = $("#reading");
+      reading.style.visibility = reading.style.visibility === "hidden" ? "" : "hidden";
+    };
+    $("#bg").onclick = () => {
+      if ($("#reading").style.visibility === "hidden") $("#reading").style.visibility = "";
+    };
+    let press = null;
+    const textbox = $("#textbox");
+    textbox.addEventListener("pointerdown", (e) => {
+      press = { x: e.clientX, y: e.clientY, top: textbox.scrollTop };
+    });
+    textbox.addEventListener("pointerup", (e) => {
+      if (!press) return;
+      const moved = Math.hypot(e.clientX - press.x, e.clientY - press.y) > 10;
+      const scrolled = Math.abs(textbox.scrollTop - press.top) > 2;
+      press = null;
+      if (moved || scrolled || e.target.closest(".tip")) return;
+      window.GameAudio.sfx("click");
+      advance();
+    });
+    textbox.addEventListener("scroll", () => {
+      textbox.classList.toggle("more-above", textbox.scrollTop > 4);
+    });
     $("#adv").onclick = () => { window.GameAudio.sfx("click"); advance(); };
+    $("#adv").setAttribute("aria-label", t("next"));
     document.addEventListener("keydown", (e) => {
       if (e.key === " " || e.key === "Enter") {
         e.preventDefault();
